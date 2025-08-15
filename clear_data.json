@@ -1,0 +1,7672 @@
+[
+  {
+    "id": 1,
+    "nghia": "Kéo",
+    "kanji": "引",
+    "reading": "ひく"
+  },
+  {
+    "id": 2,
+    "nghia": "Đổ (nước,…)",
+    "kanji": "注",
+    "reading": "つぐ"
+  },
+  {
+    "id": 3,
+    "nghia": "Đổ ra, rót, dồn hết",
+    "kanji": "注",
+    "reading": "そそぐ"
+  },
+  {
+    "id": 4,
+    "nghia": "- Gieo (hạt), tưới (nước) - Phân phát",
+    "kanji_raw": "まく",
+    "variants": []
+  },
+  {
+    "id": 5,
+    "nghia": "- Say rượu - Say (tàu, xe) - Say sưa, chìm trong",
+    "kanji": "酔",
+    "reading": "よう"
+  },
+  {
+    "id": 6,
+    "nghia": "- Lõm - Buồn, suy sụp",
+    "kanji": "凹",
+    "reading": "へこむ"
+  },
+  {
+    "id": 7,
+    "nghia": "- Cắn, gặm - (Làm, biết,...) Sơ sơ, không chuyên sâu",
+    "kanji": "齧",
+    "reading": "かじる"
+  },
+  {
+    "id": 8,
+    "nghia": "- Ngã, vấp ngã - Thất bại",
+    "kanji": "躓",
+    "reading": "つまずく"
+  },
+  {
+    "id": 9,
+    "nghia": "Gật đầu",
+    "kanji": "頷",
+    "reading": "うなずく"
+  },
+  {
+    "id": 10,
+    "nghia": "Ngồi xổm",
+    "kanji_raw": "しゃがむ",
+    "variants": []
+  },
+  {
+    "id": 11,
+    "nghia": "Tràn, đầy",
+    "kanji": "溢",
+    "reading": "あふれる"
+  },
+  {
+    "id": 12,
+    "nghia": "- Chết đuối - Ngập vào, chìm vào (tệ nạn)",
+    "kanji": "溺",
+    "reading": "おぼれる"
+  },
+  {
+    "id": 13,
+    "nghia": "Yêu mến",
+    "kanji": "可愛",
+    "reading": "かわいがる"
+  },
+  {
+    "id": 14,
+    "nghia": "Thất vọng",
+    "kanji_raw": "がっかりする",
+    "variants": []
+  },
+  {
+    "id": 15,
+    "nghia": "Dẹp, tránh qua một bên (V 自 )",
+    "kanji_raw": "どく",
+    "variants": []
+  },
+  {
+    "id": 16,
+    "nghia": "Dẹp qua một bên (V 他 )",
+    "kanji_raw": "どける",
+    "variants": []
+  },
+  {
+    "id": 17,
+    "nghia": "Có lợi nhuận",
+    "kanji": "儲",
+    "reading": "もうかる"
+  },
+  {
+    "id": 18,
+    "nghia": "Kiếm lời",
+    "kanji": "儲",
+    "reading": "もうける"
+  },
+  {
+    "id": 19,
+    "nghia": "- Tuột, được cởi bỏ - Được giải phóng",
+    "kanji": "解",
+    "reading": "ほどける"
+  },
+  {
+    "id": 20,
+    "nghia": "Cởi bỏ, tháo (chỉ các vật có mối thắt nút)",
+    "kanji": "解",
+    "reading": "ほどく"
+  },
+  {
+    "id": 21,
+    "nghia": "- Đội (mũ) - Tràn, đổ - Chịu, nhận (trách nhiệm)",
+    "kanji": "被",
+    "reading": "かぶる"
+  },
+  {
+    "id": 22,
+    "nghia": "- Che - Đổ (nước,…) - Quy, đổ, vu (trách nhiệm, tội)",
+    "kanji": "被",
+    "reading": "かぶせる"
+  },
+  {
+    "id": 23,
+    "nghia": "- Bẹp, nát/ Hỏng, đổ vỡ - Phá sản (công ty) - Lãng phí (thời gian)",
+    "kanji": "潰",
+    "reading": "つぶれる"
+  },
+  {
+    "id": 24,
+    "nghia": "- Nghiền nát, phá hỏng - Làm phá sản - Làm lãng phí",
+    "kanji": "潰",
+    "reading": "つぶす"
+  },
+  {
+    "id": 25,
+    "nghia": "Đào, khai quật",
+    "kanji": "掘",
+    "reading": "ほる"
+  },
+  {
+    "id": 26,
+    "nghia": "Đập, tung/ Bắn",
+    "kanji": "打撃",
+    "reading": "うつうつ"
+  },
+  {
+    "id": 27,
+    "nghia": "Chèo, lái, đạp (thuyền, xe)",
+    "kanji": "漕",
+    "reading": "こぐ"
+  },
+  {
+    "id": 28,
+    "nghia": "Trải ra",
+    "kanji": "敷",
+    "reading": "しく"
+  },
+  {
+    "id": 29,
+    "nghia": "Khởi hành, rời khỏi",
+    "kanji": "発",
+    "reading": "たつ"
+  },
+  {
+    "id": 30,
+    "nghia": "- Chọc, đâm - Đóng dấu",
+    "kanji": "突",
+    "reading": "つく"
+  },
+  {
+    "id": 31,
+    "nghia": "Thở ra, nôn ra",
+    "kanji": "吐",
+    "reading": "はく"
+  },
+  {
+    "id": 32,
+    "nghia": "Chẩn đoán",
+    "kanji": "診",
+    "reading": "みる"
+  },
+  {
+    "id": 33,
+    "nghia": "Đau",
+    "kanji": "痛",
+    "reading": "いたむ"
+  },
+  {
+    "id": 34,
+    "nghia": "Hư, hỏng (đồ ăn)",
+    "kanji": "傷",
+    "reading": "いたむ"
+  },
+  {
+    "id": 35,
+    "nghia": "- Đi thăm bệnh - Gặp phải",
+    "kanji": "見舞",
+    "reading": "みまう"
+  },
+  {
+    "id": 36,
+    "nghia": "Ngã",
+    "kanji": "転",
+    "reading": "ころぶ"
+  },
+  {
+    "id": 37,
+    "nghia": "Đo, đo đạc, tính",
+    "kanji_raw": "測はかる・計はかる量はかる",
+    "variants": [
+      {
+        "kanji": "測はかる",
+        "reading": "はかる"
+      },
+      {
+        "kanji": "計はかる",
+        "reading": "はかる"
+      },
+      {
+        "kanji": "量はかる",
+        "reading": "はかる"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "nghia": "Phân phát",
+    "kanji": "配",
+    "reading": "くばる"
+  },
+  {
+    "id": 39,
+    "nghia": "Ném, bỏ mặc",
+    "kanji": "放",
+    "reading": "ほうる"
+  },
+  {
+    "id": 40,
+    "nghia": "Yêu thích",
+    "kanji": "好",
+    "reading": "このむ"
+  },
+  {
+    "id": 41,
+    "nghia": "Ghét, không thích",
+    "kanji": "嫌",
+    "reading": "きらう"
+  },
+  {
+    "id": 42,
+    "nghia": "Kiêu ngạo, hợm hĩnh",
+    "kanji": "威張",
+    "reading": "いばる"
+  },
+  {
+    "id": 43,
+    "nghia": "Hét lên, quát",
+    "kanji": "怒鳴",
+    "reading": "どなる"
+  },
+  {
+    "id": 44,
+    "nghia": "Ước, yêu cầu, mong muốn",
+    "kanji": "願",
+    "reading": "ねがう"
+  },
+  {
+    "id": 45,
+    "nghia": "Nhận ra",
+    "kanji": "気",
+    "reading": "きづく"
+  },
+  {
+    "id": 46,
+    "nghia": "Kiếm tiền Câu giờ",
+    "kanji": "稼",
+    "reading": "かせぐ"
+  },
+  {
+    "id": 47,
+    "nghia": "- Thái, xắt - Khắc",
+    "kanji": "刻",
+    "reading": "きざむ"
+  },
+  {
+    "id": 48,
+    "nghia": "- Nũng nịu, dựa dẫm - Nghe lời",
+    "kanji": "甘",
+    "reading": "あまえる"
+  },
+  {
+    "id": 49,
+    "nghia": "Nghi ngờ",
+    "kanji": "疑",
+    "reading": "うたがう"
+  },
+  {
+    "id": 50,
+    "nghia": "Khổ, chịu đựng",
+    "kanji": "苦",
+    "reading": "くるしむ"
+  },
+  {
+    "id": 51,
+    "nghia": "Buồn",
+    "kanji": "悲",
+    "reading": "かなしむ"
+  },
+  {
+    "id": 52,
+    "nghia": "Động viên, cổ vũ",
+    "kanji": "励",
+    "reading": "はげます"
+  },
+  {
+    "id": 53,
+    "nghia": "Hăm hở, làm việc chăm chỉ",
+    "kanji": "張切",
+    "reading": "はりきる"
+  },
+  {
+    "id": 54,
+    "nghia": "Quậy phá Dự đoán, bói",
+    "kanji": "暴",
+    "reading": "あばれるうらなう"
+  },
+  {
+    "id": 55,
+    "nghia": "Kéo, lôi kéo",
+    "kanji": "引張",
+    "reading": "ひっぱる"
+  },
+  {
+    "id": 56,
+    "nghia": "Tiếp cận, tới gần",
+    "kanji": "近寄",
+    "reading": "ちかよる"
+  },
+  {
+    "id": 57,
+    "nghia": "Băng qua",
+    "kanji": "横切",
+    "reading": "よこぎる"
+  },
+  {
+    "id": 58,
+    "nghia": "- Đâm vào - Đi hết (con đường) - Vấp phải (vấn đề, khó khăn)",
+    "kanji": "突当",
+    "reading": "つきあたる"
+  },
+  {
+    "id": 59,
+    "nghia": "Dừng lại",
+    "kanji": "立止",
+    "reading": "たちどまる"
+  },
+  {
+    "id": 60,
+    "nghia": "- Đối xử/ Xử lý - Sử dụng/ Bán - Nêu lên",
+    "kanji": "扱",
+    "reading": "あつかう"
+  },
+  {
+    "id": 61,
+    "nghia": "Nhắm tới, đặt mục tiêu",
+    "kanji": "目指",
+    "reading": "めざす"
+  },
+  {
+    "id": 62,
+    "nghia": "Hủy bỏ",
+    "kanji": "取消",
+    "reading": "とりけす"
+  },
+  {
+    "id": 63,
+    "nghia": "Còn sót lại, dư ra",
+    "kanji": "余",
+    "reading": "あまる"
+  },
+  {
+    "id": 64,
+    "nghia": "Nổi bật",
+    "kanji": "目立",
+    "reading": "めだつ"
+  },
+  {
+    "id": 65,
+    "nghia": "Nhìn xuống",
+    "kanji": "見下",
+    "reading": "みおろす"
+  },
+  {
+    "id": 66,
+    "nghia": "Chiến đấu, tranh đấu",
+    "kanji": "戦闘",
+    "reading": "たたかうたたかう"
+  },
+  {
+    "id": 67,
+    "nghia": "Tỏa sáng, rạng rỡ",
+    "kanji": "輝",
+    "reading": "かがやく"
+  },
+  {
+    "id": 68,
+    "nghia": "Trả tiền",
+    "kanji": "支払",
+    "reading": "しはらう"
+  },
+  {
+    "id": 69,
+    "nghia": "Nhận Tiếp nhận",
+    "kanji": "受取",
+    "reading": "うけとる"
+  },
+  {
+    "id": 70,
+    "nghia": "Đóng (tiền)",
+    "kanji": "払込",
+    "reading": "はらいこむ"
+  },
+  {
+    "id": 71,
+    "nghia": "Trả lại tiền",
+    "kanji": "払戻",
+    "reading": "いもどす"
+  },
+  {
+    "id": 72,
+    "nghia": "Rút ra, tìm ra",
+    "kanji": "引出",
+    "reading": "ひきす"
+  },
+  {
+    "id": 73,
+    "nghia": "- Buồn chán, chán nản, suy sụp - Giảm/ Rơi",
+    "kanji": "落込",
+    "reading": "おちこむ"
+  },
+  {
+    "id": 74,
+    "nghia": "Bán sạch, hết hàng",
+    "kanji": "売切",
+    "reading": "うりきれる"
+  },
+  {
+    "id": 75,
+    "nghia": "Kẹp vào, chen vào (giữa)",
+    "kanji": "挟",
+    "reading": "はさむ"
+  },
+  {
+    "id": 76,
+    "nghia": "- Bị kẹp - Kẹt vào (tình huống khó xử)",
+    "kanji": "挟",
+    "reading": "はさまる"
+  },
+  {
+    "id": 77,
+    "nghia": "Bị co lại",
+    "kanji": "縮",
+    "reading": "ちぢむ"
+  },
+  {
+    "id": 78,
+    "nghia": "Bị ngắn lại",
+    "kanji": "縮",
+    "reading": "ちぢまる"
+  },
+  {
+    "id": 79,
+    "nghia": "- Làm cho ngắn lại - Rút ngắn khoảng cách",
+    "kanji": "縮",
+    "reading": "ちぢめる"
+  },
+  {
+    "id": 80,
+    "nghia": "Chìm, lặn/ Bị nhấn xuống",
+    "kanji": "沈",
+    "reading": "しずむ"
+  },
+  {
+    "id": 81,
+    "nghia": "Làm chìm",
+    "kanji": "沈",
+    "reading": "しずめる"
+  },
+  {
+    "id": 82,
+    "nghia": "Đi kèm, dính liền, bám dính theo (V 自 )",
+    "kanji": "付",
+    "reading": "つく"
+  },
+  {
+    "id": 83,
+    "nghia": "Để gần, cạnh nhau, dính vào, gắn liền vào (V 他 )",
+    "kanji": "付",
+    "reading": "ける"
+  },
+  {
+    "id": 84,
+    "nghia": "- Cứng lại - Tập trung, tụ lại - Chắc chắn, vững chắc",
+    "kanji": "固",
+    "reading": "かたまる"
+  },
+  {
+    "id": 85,
+    "nghia": "- Làm cứng - Gom lại, tập trung lại - Củng cố",
+    "kanji": "固",
+    "reading": "める"
+  },
+  {
+    "id": 86,
+    "nghia": "- Có thể cầm, mang - Thu hút, được yêu thích, có duyên",
+    "kanji": "持",
+    "reading": "もてる"
+  },
+  {
+    "id": 87,
+    "nghia": "Ví như, so với",
+    "kanji": "例",
+    "reading": "たとえる"
+  },
+  {
+    "id": 88,
+    "nghia": "Nỗ lực, cố gắng",
+    "kanji": "努",
+    "reading": "つとめる"
+  },
+  {
+    "id": 89,
+    "nghia": "Phục vụ, làm",
+    "kanji": "務",
+    "reading": "つとめる"
+  },
+  {
+    "id": 90,
+    "nghia": "Phù hợp/ Đảm đương được",
+    "kanji": "務",
+    "reading": "つとまる"
+  },
+  {
+    "id": 91,
+    "nghia": "Kêu gọi",
+    "kanji": "呼",
+    "reading": "よびかける"
+  },
+  {
+    "id": 92,
+    "nghia": "Gọi, triệu tập",
+    "kanji": "呼出",
+    "reading": "びす"
+  },
+  {
+    "id": 93,
+    "nghia": "Bị héo, bị tàn",
+    "kanji": "枯",
+    "reading": "かれる"
+  },
+  {
+    "id": 94,
+    "nghia": "Làm héo, phơi khô",
+    "kanji": "枯",
+    "reading": "らす"
+  },
+  {
+    "id": 95,
+    "nghia": "Bị ẩm",
+    "kanji": "湿",
+    "reading": "しめる"
+  },
+  {
+    "id": 96,
+    "nghia": "Đông cứng",
+    "kanji": "凍",
+    "reading": "こおる"
+  },
+  {
+    "id": 97,
+    "nghia": "Run rẩy",
+    "kanji": "震",
+    "reading": "ふるえる"
+  },
+  {
+    "id": 98,
+    "nghia": "- Khớp - Mắc vào - Nghiện",
+    "kanji_raw": "はまる",
+    "variants": []
+  },
+  {
+    "id": 99,
+    "nghia": "- Thắt, đặt lên - Lọt vào/ Đặt vào - Lừa, đặt bẫy",
+    "kanji_raw": "はめる",
+    "variants": []
+  },
+  {
+    "id": 100,
+    "nghia": "Bị đánh bại",
+    "kanji": "敗",
+    "reading": "やぶれる"
+  },
+  {
+    "id": 101,
+    "nghia": "Chạy trốn",
+    "kanji": "逃",
+    "reading": "にげる"
+  },
+  {
+    "id": 102,
+    "nghia": "- Thả ra / Để chạy thoát - Lỡ mất, tuột mất",
+    "kanji": "逃",
+    "reading": "がす"
+  },
+  {
+    "id": 103,
+    "nghia": "(tự) Lăn",
+    "kanji": "転",
+    "reading": "ころがる"
+  },
+  {
+    "id": 104,
+    "nghia": "Lăn (vật gì đó)",
+    "kanji": "転",
+    "reading": "がす"
+  },
+  {
+    "id": 105,
+    "nghia": "- Nghiêng/ Lặn (mặt trời) - Ngả về phía/ Đi xuống, xấu đi (tình hình,...)",
+    "kanji": "傾",
+    "reading": "かたむく"
+  },
+  {
+    "id": 106,
+    "nghia": "- Làm nghiêng, ngả - Cống hiến, hết mình vì điều gì đó",
+    "kanji": "傾",
+    "reading": "かたむける"
+  },
+  {
+    "id": 107,
+    "nghia": "Lật úp, ngược",
+    "kanji": "裏返",
+    "reading": "うらがえす"
+  },
+  {
+    "id": 108,
+    "nghia": "Bừa bộn, trong mớ hỗn độn",
+    "kanji": "散",
+    "reading": "ちらかる"
+  },
+  {
+    "id": 109,
+    "nghia": "Làm lung tung, vương vãi",
+    "kanji": "散",
+    "reading": "ちらかす"
+  },
+  {
+    "id": 110,
+    "nghia": "Vương vãi, phân tán, tản mát",
+    "kanji": "散",
+    "reading": "ちらばる"
+  },
+  {
+    "id": 111,
+    "nghia": "Nhạt đi",
+    "kanji": "薄",
+    "reading": "うすまる"
+  },
+  {
+    "id": 112,
+    "nghia": "Làm cho nhạt đi",
+    "kanji": "薄",
+    "reading": "うすめる"
+  },
+  {
+    "id": 113,
+    "nghia": "Mờ đi, nhạt dần",
+    "kanji": "薄",
+    "reading": "うすれる"
+  },
+  {
+    "id": 114,
+    "nghia": "Trong suốt",
+    "kanji": "透通",
+    "reading": "すきとおる"
+  },
+  {
+    "id": 115,
+    "nghia": "Nở ra, phình ra",
+    "kanji": "膨",
+    "reading": "ふくれる"
+  },
+  {
+    "id": 116,
+    "nghia": "- Sưng, phình, to ra - Lớn hơn, tăng lên",
+    "kanji": "膨",
+    "reading": "ふくらむ"
+  },
+  {
+    "id": 117,
+    "nghia": "- Phồng (má) - Làm nở, phình, to ra",
+    "kanji": "膨",
+    "reading": "ふくらます"
+  },
+  {
+    "id": 118,
+    "nghia": "Thêm vào, tăng lên",
+    "kanji": "加",
+    "reading": "くわわる"
+  },
+  {
+    "id": 119,
+    "nghia": "Cho thêm, cộng vào",
+    "kanji": "加",
+    "reading": "くわえる"
+  },
+  {
+    "id": 120,
+    "nghia": "Được kết thúc, được hoàn thành",
+    "kanji": "仕上",
+    "reading": "しあがる"
+  },
+  {
+    "id": 121,
+    "nghia": "Hoàn thành, kết thúc",
+    "kanji": "仕上",
+    "reading": "しあげる"
+  },
+  {
+    "id": 122,
+    "nghia": "- Ngập, ngâm - Hoàn toàn chìm đắm, cuốn vào",
+    "kanji": "浸",
+    "reading": "つかる"
+  },
+  {
+    "id": 123,
+    "nghia": "Ngâm",
+    "kanji": "浸",
+    "reading": "つける"
+  },
+  {
+    "id": 124,
+    "nghia": "- Nổi - Nảy ra, hiện ra",
+    "kanji": "浮",
+    "reading": "うかぶ"
+  },
+  {
+    "id": 125,
+    "nghia": "- Thả nổi - Bộc lộ",
+    "kanji": "浮",
+    "reading": "うかべる"
+  },
+  {
+    "id": 126,
+    "nghia": "- Trôi nổi, lềnh bềnh - Tách biệt - Tiết kiệm, giảm đi",
+    "kanji": "浮",
+    "reading": "く"
+  },
+  {
+    "id": 127,
+    "nghia": "- Mắc vào, vướng vào - Làm bận tâm, vướng mắc - Bị lừa",
+    "kanji": "引掛",
+    "reading": "ひっかかる"
+  },
+  {
+    "id": 128,
+    "nghia": "- Treo, mắc, vướng vào - Bắn, hắt vào - Lừa",
+    "kanji": "引掛",
+    "reading": "ひっかける"
+  },
+  {
+    "id": 129,
+    "nghia": "Bị xoay lại, lật ngược",
+    "kanji": "返",
+    "reading": "かえる"
+  },
+  {
+    "id": 130,
+    "nghia": "Lật lại, lật ngược lại",
+    "kanji": "返",
+    "reading": "かえす"
+  },
+  {
+    "id": 131,
+    "nghia": "Nhặt lên, lấy, chọn",
+    "kanji": "取上",
+    "reading": "とりあげる"
+  },
+  {
+    "id": 132,
+    "nghia": "- Lấy vào, đưa vào - Thu nhận, tiếp nhận",
+    "kanji": "取入",
+    "reading": "りいれる"
+  },
+  {
+    "id": 133,
+    "nghia": "Có đầy đủ, được trang bị, được ban cho, sở hữu",
+    "kanji": "備",
+    "reading": "そなわる"
+  },
+  {
+    "id": 134,
+    "nghia": "Chuẩn bị, trang bị, cung cấp",
+    "kanji": "備",
+    "reading": "そなえる"
+  },
+  {
+    "id": 135,
+    "nghia": "Thừa nhận, đồng ý",
+    "kanji": "認",
+    "reading": "みとめる"
+  },
+  {
+    "id": 136,
+    "nghia": "Xem lại, suy xét",
+    "kanji": "見直",
+    "reading": "みなおす"
+  },
+  {
+    "id": 137,
+    "nghia": "Quen, nhẵn mặt",
+    "kanji": "見慣",
+    "reading": "みなれる"
+  },
+  {
+    "id": 138,
+    "nghia": "Trở nên yên lặng/ Bình tĩnh lại",
+    "kanji": "静鎮",
+    "reading": "しずまるしずまる"
+  },
+  {
+    "id": 139,
+    "nghia": "Yên tĩnh, hạ hỏa, giải tỏa",
+    "kanji": "静鎮",
+    "reading": "しずめるしずめる"
+  },
+  {
+    "id": 140,
+    "nghia": "Đã sẵn sàng, được chuẩn bị",
+    "kanji": "整",
+    "reading": "ととのう"
+  },
+  {
+    "id": 141,
+    "nghia": "Chuẩn bị/ Sửa, điều chỉnh, tóm tắt",
+    "kanji": "整調",
+    "reading": "ととのえるととのえる"
+  },
+  {
+    "id": 142,
+    "nghia": "Chạy theo, đuổi theo",
+    "kanji": "追",
+    "reading": "おいかける"
+  },
+  {
+    "id": 143,
+    "nghia": "Đuổi kịp",
+    "kanji": "追",
+    "reading": "おいつく"
+  },
+  {
+    "id": 144,
+    "nghia": "Vượt qua",
+    "kanji": "追越",
+    "reading": "おいこす"
+  },
+  {
+    "id": 145,
+    "nghia": "- Lên (lịch,...) - Khoanh tay/ Khoác tay - Hợp tác",
+    "kanji": "組",
+    "reading": "くむ"
+  },
+  {
+    "id": 146,
+    "nghia": "Lắp ráp",
+    "kanji": "組立",
+    "reading": "くみたてる"
+  },
+  {
+    "id": 147,
+    "nghia": "Trượt, đi chệch",
+    "kanji_raw": "ずれる",
+    "variants": []
+  },
+  {
+    "id": 148,
+    "nghia": "Dịch chuyển, làm lệch",
+    "kanji_raw": "ずらす",
+    "variants": []
+  },
+  {
+    "id": 149,
+    "nghia": "bị sụp đổ, bị hỏng",
+    "kanji": "崩",
+    "reading": "くずれる"
+  },
+  {
+    "id": 150,
+    "nghia": "- Đổi (tiền) - Sụp, vỡ, phá hủy (sức khỏe, sự cân bằng)",
+    "kanji": "崩",
+    "reading": "くずす"
+  },
+  {
+    "id": 151,
+    "nghia": "- Bão táp, sóng gió; thời tiết xấu - Hoang tàn, bị tàn phá",
+    "kanji": "荒",
+    "reading": "あれる"
+  },
+  {
+    "id": 152,
+    "nghia": "Tàn phá",
+    "kanji": "荒",
+    "reading": "あらす"
+  },
+  {
+    "id": 153,
+    "nghia": "Bị rò rỉ, lộ ra Bị bỏ sót",
+    "kanji": "漏",
+    "reading": "もれる"
+  },
+  {
+    "id": 154,
+    "nghia": "- Tràn - Bỏ lỡ - Làm lộ",
+    "kanji": "漏",
+    "reading": "もらす"
+  },
+  {
+    "id": 155,
+    "nghia": "Chiếu sáng",
+    "kanji": "照",
+    "reading": "てる"
+  },
+  {
+    "id": 156,
+    "nghia": "Chiếu sáng vào",
+    "kanji": "照",
+    "reading": "てらす"
+  },
+  {
+    "id": 157,
+    "nghia": "- Được nhuộm - Bị ảnh hưởng bởi",
+    "kanji": "染",
+    "reading": "そまる"
+  },
+  {
+    "id": 158,
+    "nghia": "- Nhuộm - Đỏ mặt",
+    "kanji": "染",
+    "reading": "そめる"
+  },
+  {
+    "id": 159,
+    "nghia": "- Lặn xuống/ Chui vào/ Rúc xuống - Giấu mình, trốn",
+    "kanji": "潜",
+    "reading": "もぐる"
+  },
+  {
+    "id": 160,
+    "nghia": "- Bắn - Nhảy",
+    "kanji": "跳",
+    "reading": "はねる"
+  },
+  {
+    "id": 161,
+    "nghia": "- Mang vác - Chịu",
+    "kanji": "背負",
+    "reading": "せおう"
+  },
+  {
+    "id": 162,
+    "nghia": "Đuổi, theo đuổi",
+    "kanji": "追",
+    "reading": "おう"
+  },
+  {
+    "id": 163,
+    "nghia": "- ( V 他 ) nhìn lại, nhìn quanh - ( V 自 ) chú ý, để ý",
+    "kanji": "振向",
+    "reading": "ふりむく"
+  },
+  {
+    "id": 164,
+    "nghia": "- Bắt/ Hái - Tuyển dụng - Xử lí, thi hành",
+    "kanji_raw": "捕とる・採とる執とる",
+    "variants": [
+      {
+        "kanji": "捕とる",
+        "reading": "とる"
+      },
+      {
+        "kanji": "採とる",
+        "reading": "とる"
+      },
+      {
+        "kanji": "執とる",
+        "reading": "とる"
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "nghia": "- Gọt, cắt nhọn - Cắt giảm, bỏ đi",
+    "kanji": "削",
+    "reading": "けずる"
+  },
+  {
+    "id": 166,
+    "nghia": "Trói buộc/ Cột, buộc",
+    "kanji": "縛",
+    "reading": "しばる"
+  },
+  {
+    "id": 167,
+    "nghia": "Vắt, bóp",
+    "kanji": "絞搾",
+    "reading": "しぼるしぼる"
+  },
+  {
+    "id": 168,
+    "nghia": "Chia, ngắt",
+    "kanji": "区切",
+    "reading": "くぎる"
+  },
+  {
+    "id": 169,
+    "nghia": "Lườm",
+    "kanji_raw": "にらむ",
+    "variants": []
+  },
+  {
+    "id": 170,
+    "nghia": "Đổ lỗi",
+    "kanji": "責",
+    "reading": "せめる"
+  },
+  {
+    "id": 171,
+    "nghia": "Phản bội, phụ",
+    "kanji": "裏切",
+    "reading": "うらぎる"
+  },
+  {
+    "id": 172,
+    "nghia": "Dựa dẫm, dựa vào",
+    "kanji": "頼",
+    "reading": "たよる"
+  },
+  {
+    "id": 173,
+    "nghia": "Gặp (điều xấu)",
+    "kanji": "遭",
+    "reading": "あう"
+  },
+  {
+    "id": 174,
+    "nghia": "- Mong ước - Ngưỡng mộ",
+    "kanji": "憧",
+    "reading": "あこがれる"
+  },
+  {
+    "id": 175,
+    "nghia": "Đố kỵ, ghen tị",
+    "kanji_raw": "うらやむ",
+    "variants": []
+  },
+  {
+    "id": 176,
+    "nghia": "Từ bỏ",
+    "kanji_raw": "あきらめる",
+    "variants": []
+  },
+  {
+    "id": 177,
+    "nghia": "Bị shock, không còn gì để nói",
+    "kanji_raw": "あきれる",
+    "variants": []
+  },
+  {
+    "id": 178,
+    "nghia": "Sợ",
+    "kanji": "恐",
+    "reading": "おそれる"
+  },
+  {
+    "id": 179,
+    "nghia": "Hận, căm thù",
+    "kanji": "恨",
+    "reading": "うらむ"
+  },
+  {
+    "id": 180,
+    "nghia": "An ủi, động viên",
+    "kanji": "慰",
+    "reading": "なぐさめる"
+  },
+  {
+    "id": 181,
+    "nghia": "Trùng lặp",
+    "kanji_raw": "ダブる",
+    "variants": []
+  },
+  {
+    "id": 182,
+    "nghia": "- Tìm kiếm - Yêu cầu, đòi",
+    "kanji": "求",
+    "reading": "もとめる"
+  },
+  {
+    "id": 183,
+    "nghia": "Thì thầm, thì thào",
+    "kanji_raw": "つぶやく",
+    "variants": []
+  },
+  {
+    "id": 184,
+    "nghia": "Đưa ra",
+    "kanji": "述",
+    "reading": "のべる"
+  },
+  {
+    "id": 185,
+    "nghia": "- Thức giấc, mở mắt - Quan tâm, có hứng thú",
+    "kanji": "目覚",
+    "reading": "めざめる"
+  },
+  {
+    "id": 186,
+    "nghia": "Giới hạn",
+    "kanji": "限",
+    "reading": "かぎる"
+  },
+  {
+    "id": 187,
+    "nghia": "Thiên lệch về một phía, nghiêng hẳn về một bên",
+    "kanji_raw": "片かた寄よる偏かたよる",
+    "variants": [
+      {
+        "kanji": "片かた",
+        "reading": "かた"
+      },
+      {
+        "kanji": "寄よる",
+        "reading": "よる"
+      },
+      {
+        "kanji": "偏かたよる",
+        "reading": "かたよる"
+      }
+    ]
+  },
+  {
+    "id": 188,
+    "nghia": "Ra (quả, cành,...)",
+    "kanji_raw": "なる",
+    "variants": []
+  },
+  {
+    "id": 189,
+    "nghia": "Bị cháy",
+    "kanji": "焦",
+    "reading": "こげる"
+  },
+  {
+    "id": 190,
+    "nghia": "Trái lại",
+    "kanji": "反",
+    "reading": "はんする"
+  },
+  {
+    "id": 191,
+    "nghia": "Nhọn, sắc",
+    "kanji_raw": "とがる",
+    "variants": []
+  },
+  {
+    "id": 192,
+    "nghia": "- Xoay quanh, di chuyển quanh - Lặp lại",
+    "kanji": "巡",
+    "reading": "めぐる"
+  },
+  {
+    "id": 193,
+    "nghia": "Thêm, bổ sung",
+    "kanji": "補",
+    "reading": "おぎなう"
+  },
+  {
+    "id": 194,
+    "nghia": "Phòng, chống",
+    "kanji": "防",
+    "reading": "ふせぐ"
+  },
+  {
+    "id": 195,
+    "nghia": "Cứu, giúp",
+    "kanji": "救",
+    "reading": "すくう"
+  },
+  {
+    "id": 196,
+    "nghia": "- Lấy đi - Ngoại trừ",
+    "kanji": "除",
+    "reading": "のぞく"
+  },
+  {
+    "id": 197,
+    "nghia": "Loại bỏ, tiết kiệm",
+    "kanji": "省",
+    "reading": "はぶく"
+  },
+  {
+    "id": 198,
+    "nghia": "Mắc lỗi",
+    "kanji": "誤",
+    "reading": "あやまる"
+  },
+  {
+    "id": 199,
+    "nghia": "Cướp đoạt, trấn lột",
+    "kanji": "奪",
+    "reading": "うばう"
+  },
+  {
+    "id": 200,
+    "nghia": "Cất đi",
+    "kanji_raw": "しまう",
+    "variants": []
+  },
+  {
+    "id": 201,
+    "nghia": "Lười biếng",
+    "kanji": "怠",
+    "reading": "なまける"
+  },
+  {
+    "id": 202,
+    "nghia": "Mất",
+    "kanji": "失",
+    "reading": "うしなう"
+  },
+  {
+    "id": 203,
+    "nghia": "Tấn công",
+    "kanji": "攻",
+    "reading": "せめる"
+  },
+  {
+    "id": 204,
+    "nghia": "- Mời - Gây ra - Dẫn đến",
+    "kanji": "招",
+    "reading": "まねく"
+  },
+  {
+    "id": 205,
+    "nghia": "Áp dụng, phù hợp",
+    "kanji": "当",
+    "reading": "あてはまる"
+  },
+  {
+    "id": 206,
+    "nghia": "- Nắm giữ, tiếp nhận (chức vụ) - Chìm vào",
+    "kanji": "就",
+    "reading": "つく"
+  },
+  {
+    "id": 207,
+    "nghia": "Đảm nhận",
+    "kanji": "受持",
+    "reading": "うけもつ"
+  },
+  {
+    "id": 208,
+    "nghia": "Do đó, theo",
+    "kanji": "従",
+    "reading": "したがう"
+  },
+  {
+    "id": 209,
+    "nghia": "Giỏi, ưu tú, hoàn hảo",
+    "kanji": "優",
+    "reading": "すぐれる"
+  },
+  {
+    "id": 210,
+    "nghia": "Bình tĩnh/ Ổn định/ Thoải mái",
+    "kanji": "落着",
+    "reading": "おちつく"
+  },
+  {
+    "id": 211,
+    "nghia": "Được kéo dài",
+    "kanji": "長引",
+    "reading": "ながびく"
+  },
+  {
+    "id": 212,
+    "nghia": "Trở nên yếu",
+    "kanji": "衰",
+    "reading": "おとろえる"
+  },
+  {
+    "id": 213,
+    "nghia": "- Tiết kiệm - Có trữ lượng lớn - Nuôi, để (râu)",
+    "kanji": "蓄",
+    "reading": "たくわえる"
+  },
+  {
+    "id": 214,
+    "nghia": "Phủ, bao bọc",
+    "kanji": "覆",
+    "reading": "おおう"
+  },
+  {
+    "id": 215,
+    "nghia": "Đi ngang qua",
+    "kanji": "通",
+    "reading": "とおりかかる"
+  },
+  {
+    "id": 216,
+    "nghia": "- Bay quanh, lòng vòng - Hối hả đi hết chỗ này chỗ kia",
+    "kanji": "飛回",
+    "reading": "とびまわる"
+  },
+  {
+    "id": 217,
+    "nghia": "- (Mặt trời) lặn - Hết (ngày, năm) - Rơi vào trạng thái ~",
+    "kanji": "暮",
+    "reading": "くれる"
+  },
+  {
+    "id": 218,
+    "nghia": "Kém hơn",
+    "kanji": "劣",
+    "reading": "おとる"
+  },
+  {
+    "id": 219,
+    "nghia": "Khác",
+    "kanji": "異",
+    "reading": "ことなる"
+  },
+  {
+    "id": 220,
+    "nghia": "Bị rỉ sét",
+    "kanji_raw": "さびる",
+    "variants": []
+  },
+  {
+    "id": 221,
+    "nghia": "- Gắn với - Tiếp xúc, gặp",
+    "kanji": "接",
+    "reading": "せっする"
+  },
+  {
+    "id": 222,
+    "nghia": "Thuộc về",
+    "kanji": "属",
+    "reading": "ぞくする"
+  },
+  {
+    "id": 223,
+    "nghia": "Mỉm cười",
+    "kanji_raw": "ほほえむ",
+    "variants": []
+  },
+  {
+    "id": 224,
+    "nghia": "Đùa cợt, nghịch",
+    "kanji_raw": "ふざける",
+    "variants": []
+  },
+  {
+    "id": 225,
+    "nghia": "Chiếm",
+    "kanji": "占",
+    "reading": "しめる"
+  },
+  {
+    "id": 226,
+    "nghia": "Bị mệt, bị chán",
+    "kanji_raw": "くたびれる",
+    "variants": []
+  },
+  {
+    "id": 227,
+    "nghia": "Được ban phước, may mắn, tốt",
+    "kanji": "恵",
+    "reading": "めぐまれる"
+  },
+  {
+    "id": 228,
+    "nghia": "- Vươn ra/ Trào ra - Trỗi dậy,",
+    "kanji": "湧",
+    "reading": "わく"
+  },
+  {
+    "id": 229,
+    "nghia": "Hối tiếc",
+    "kanji": "悔",
+    "reading": "くやむ"
+  },
+  {
+    "id": 230,
+    "nghia": "Sờ, chạm",
+    "kanji": "触",
+    "reading": "さわる"
+  },
+  {
+    "id": 231,
+    "nghia": "- Chạm, chạm vào - Vi phạm (pháp luật, quy tắc)",
+    "kanji": "触",
+    "reading": "ふれる"
+  },
+  {
+    "id": 232,
+    "nghia": "- Được sửa đổi, cải tiến - Câu nệ, hình thức, khách sáo",
+    "kanji": "改",
+    "reading": "あらたまる"
+  },
+  {
+    "id": 233,
+    "nghia": "Cải tiến, thay đổi",
+    "kanji": "改",
+    "reading": "あらためる"
+  },
+  {
+    "id": 234,
+    "nghia": "- Lắng xuống, được giải quyết, - (Để) Vừa",
+    "kanji_raw": "収おさまる・納おさまる・治おさまる",
+    "variants": [
+      {
+        "kanji": "収おさまる",
+        "reading": "おさまる"
+      },
+      {
+        "kanji": "納おさまる",
+        "reading": "おさまる"
+      },
+      {
+        "kanji": "治おさまる",
+        "reading": "おさまる"
+      }
+    ]
+  },
+  {
+    "id": 235,
+    "nghia": "- Cất, giữ - Chi trả - Điều hành",
+    "kanji_raw": "収おさめる・納おさめる・治おさめる",
+    "variants": [
+      {
+        "kanji": "収おさめる",
+        "reading": "おさめる"
+      },
+      {
+        "kanji": "納おさめる",
+        "reading": "おさめる"
+      },
+      {
+        "kanji": "治おさめる",
+        "reading": "おさめる"
+      }
+    ]
+  },
+  {
+    "id": 236,
+    "nghia": "Né, tránh",
+    "kanji": "避",
+    "reading": "さける"
+  },
+  {
+    "id": 237,
+    "nghia": "Né tránh (va chạm)",
+    "kanji_raw": "よける",
+    "variants": []
+  },
+  {
+    "id": 238,
+    "nghia": "Chệch hướng, lạc lối",
+    "kanji_raw": "それる",
+    "variants": []
+  },
+  {
+    "id": 239,
+    "nghia": "Lảng tránh, rời",
+    "kanji_raw": "そらす",
+    "variants": []
+  },
+  {
+    "id": 240,
+    "nghia": "Đi qua, rời đi",
+    "kanji": "去",
+    "reading": "さる"
+  },
+  {
+    "id": 241,
+    "nghia": "- Húp - Khịt mũi",
+    "kanji_raw": "すする",
+    "variants": []
+  },
+  {
+    "id": 242,
+    "nghia": "- Nếm, thưởng thức - Trải nghiệm",
+    "kanji": "味",
+    "reading": "あじわう"
+  },
+  {
+    "id": 243,
+    "nghia": "Hỗ trợ, giúp đỡ, ~ là chỗ dựa",
+    "kanji": "支",
+    "reading": "ささえる"
+  },
+  {
+    "id": 244,
+    "nghia": "Hỗn loạn, rối loạn/ Mất bình tĩnh",
+    "kanji": "乱",
+    "reading": "みだれる"
+  },
+  {
+    "id": 245,
+    "nghia": "Làm lộn xộn, đảo lộn",
+    "kanji": "乱",
+    "reading": "みだす"
+  },
+  {
+    "id": 246,
+    "nghia": "Nới lỏng, được thư giãn",
+    "kanji": "緩",
+    "reading": "ゆるむ"
+  },
+  {
+    "id": 247,
+    "nghia": "- Lỏng, thư giãn - Hạ xuống",
+    "kanji": "緩",
+    "reading": "ゆるめる"
+  },
+  {
+    "id": 248,
+    "nghia": "- Nhìn nhau - Bị hoãn, bị hủy",
+    "kanji": "見合",
+    "reading": "みあわせる"
+  },
+  {
+    "id": 249,
+    "nghia": "- Đi tiễn (khách) - Lỡ chuyến",
+    "kanji": "見送",
+    "reading": "みおくる"
+  },
+  {
+    "id": 250,
+    "nghia": "Nhìn chằm chằm",
+    "kanji": "見",
+    "reading": "つめる"
+  },
+  {
+    "id": 251,
+    "nghia": "Ngắm nhìn",
+    "kanji": "眺",
+    "reading": "ながめる"
+  },
+  {
+    "id": 252,
+    "nghia": "Hỏi về, yêu cầu",
+    "kanji": "問",
+    "reading": "とう"
+  },
+  {
+    "id": 253,
+    "nghia": "Kể về",
+    "kanji": "語",
+    "reading": "かたる"
+  },
+  {
+    "id": 254,
+    "nghia": "Thề, hứa",
+    "kanji": "誓",
+    "reading": "ちかう"
+  },
+  {
+    "id": 255,
+    "nghia": "Tiêu hao, tiêu tốn (thời gian, tiền,...)",
+    "kanji": "費",
+    "reading": "ついやす"
+  },
+  {
+    "id": 256,
+    "nghia": "Sử dụng, tận dụng",
+    "kanji": "用",
+    "reading": "もちいる"
+  },
+  {
+    "id": 257,
+    "nghia": "- Theo, men theo - Ở bên cạnh",
+    "kanji": "沿添",
+    "reading": "そうそう"
+  },
+  {
+    "id": 258,
+    "nghia": "- Đính, kèm gửi - Trang trí",
+    "kanji": "添",
+    "reading": "そえる"
+  },
+  {
+    "id": 259,
+    "nghia": "Tương đương",
+    "kanji": "相当",
+    "reading": "そうとうする"
+  },
+  {
+    "id": 260,
+    "nghia": "Kèm theo, cùng với",
+    "kanji": "伴",
+    "reading": "ともなう"
+  },
+  {
+    "id": 261,
+    "nghia": "Có mùi, có gì đó đằng sau",
+    "kanji": "匂",
+    "reading": "におう"
+  },
+  {
+    "id": 262,
+    "nghia": "Đói lả, thèm, khao khát",
+    "kanji": "飢",
+    "reading": "うえる"
+  },
+  {
+    "id": 263,
+    "nghia": "Đến thăm, đến",
+    "kanji": "訪",
+    "reading": "おとずれる"
+  },
+  {
+    "id": 264,
+    "nghia": "Quay lại",
+    "kanji": "引返",
+    "reading": "ひきかえす"
+  },
+  {
+    "id": 265,
+    "nghia": "Đan",
+    "kanji": "編",
+    "reading": "あむ"
+  },
+  {
+    "id": 266,
+    "nghia": "May, khâu lại",
+    "kanji": "縫",
+    "reading": "ぬう"
+  },
+  {
+    "id": 267,
+    "nghia": "- Ôm - Mang, giữ",
+    "kanji": "抱",
+    "reading": "いだく"
+  },
+  {
+    "id": 268,
+    "nghia": "- Bị vỡ - (Cách nói) thân mật, suồng sã",
+    "kanji": "砕",
+    "reading": "くだける"
+  },
+  {
+    "id": 269,
+    "nghia": "Đập tan, đập nát",
+    "kanji": "砕",
+    "reading": "くだく"
+  },
+  {
+    "id": 270,
+    "nghia": "- Kín (phòng, ghế, lịch...) - Bị chặn, bị chiếm, - Se lại, lành lại (vết thương)",
+    "kanji_raw": "ふさがる",
+    "variants": []
+  },
+  {
+    "id": 271,
+    "nghia": "- Chiếm, chặn - U buồn",
+    "kanji_raw": "ふさぐ",
+    "variants": []
+  },
+  {
+    "id": 272,
+    "nghia": "Chỉ",
+    "kanji": "指",
+    "reading": "さす"
+  },
+  {
+    "id": 273,
+    "nghia": "Chỉ ra, biểu thị",
+    "kanji": "示",
+    "reading": "しめす"
+  },
+  {
+    "id": 274,
+    "nghia": "Rửa, súc",
+    "kanji_raw": "すすぐ",
+    "variants": []
+  },
+  {
+    "id": 275,
+    "nghia": "- Mang, vác - Tin vào",
+    "kanji": "担",
+    "reading": "かつぐ"
+  },
+  {
+    "id": 276,
+    "nghia": "Tháo, bóc, gỡ",
+    "kanji": "剥",
+    "reading": "はがす"
+  },
+  {
+    "id": 277,
+    "nghia": "Vẽ, miêu tả",
+    "kanji": "描",
+    "reading": "えがく"
+  },
+  {
+    "id": 278,
+    "nghia": "Bắt nạt, đe dọa",
+    "kanji": "脅",
+    "reading": "おどす"
+  },
+  {
+    "id": 279,
+    "nghia": "Hù dọa",
+    "kanji": "脅",
+    "reading": "おどかす"
+  },
+  {
+    "id": 280,
+    "nghia": "Phạm phải ~, vi phạm (hành vi phạm tội)",
+    "kanji": "犯",
+    "reading": "おかす"
+  },
+  {
+    "id": 281,
+    "nghia": "Xâm chiếm",
+    "kanji": "侵",
+    "reading": "おかす"
+  },
+  {
+    "id": 282,
+    "nghia": "- Đương đầu - Ảnh hưởng, mạo phạm - Đe dọa",
+    "kanji": "冒",
+    "reading": "おかす"
+  },
+  {
+    "id": 283,
+    "nghia": "Dính bùn, đục",
+    "kanji": "濁",
+    "reading": "にごる"
+  },
+  {
+    "id": 284,
+    "nghia": "Nhập nhằng (nói)",
+    "kanji": "濁",
+    "reading": "にごす"
+  },
+  {
+    "id": 285,
+    "nghia": "Sứt/ Thiếu",
+    "kanji": "欠",
+    "reading": "かける"
+  },
+  {
+    "id": 286,
+    "nghia": "Thiếu/ Lỡ",
+    "kanji": "欠",
+    "reading": "かかす"
+  },
+  {
+    "id": 287,
+    "nghia": "- Đạt đến - Lan ra - Tương đương",
+    "kanji": "及",
+    "reading": "およぶ"
+  },
+  {
+    "id": 288,
+    "nghia": "- Ảnh hưởng - Gây nên",
+    "kanji": "及",
+    "reading": "およぼす"
+  },
+  {
+    "id": 289,
+    "nghia": "- Cả hai, bao gồm cả - Sẵn tiện làm ~",
+    "kanji": "兼",
+    "reading": "かねる"
+  },
+  {
+    "id": 290,
+    "nghia": "Hợp, xứng đáng",
+    "kanji": "適",
+    "reading": "てきする"
+  },
+  {
+    "id": 291,
+    "nghia": "Lượt bớt, tóm gọn/ Viết tắt,",
+    "kanji": "略",
+    "reading": "りゃくす"
+  },
+  {
+    "id": 292,
+    "nghia": "- Đến sát, tiến gần - Thúc giục",
+    "kanji": "迫",
+    "reading": "せまる"
+  },
+  {
+    "id": 293,
+    "nghia": "Nhắm đến",
+    "kanji": "狙",
+    "reading": "ねらう"
+  },
+  {
+    "id": 294,
+    "nghia": "- Nhào, trộn - Hoạch định",
+    "kanji": "練",
+    "reading": "ねる"
+  },
+  {
+    "id": 295,
+    "nghia": "- Bị (bỏng, thương,...) - Mang, vác",
+    "kanji": "負",
+    "reading": "おう"
+  },
+  {
+    "id": 296,
+    "nghia": "Trong trẻo, trong lành, trong sạch",
+    "kanji": "澄",
+    "reading": "すむ"
+  },
+  {
+    "id": 297,
+    "nghia": "Tăng lên",
+    "kanji": "増",
+    "reading": "ます"
+  },
+  {
+    "id": 298,
+    "nghia": "- Vang, vọng - Rung động",
+    "kanji": "響",
+    "reading": "ひびく"
+  },
+  {
+    "id": 299,
+    "nghia": "Tiếp theo, sau",
+    "kanji": "次",
+    "reading": "つぐ"
+  },
+  {
+    "id": 300,
+    "nghia": "Hiểu, rõ rồi",
+    "kanji": "承",
+    "reading": "うけたまわる"
+  },
+  {
+    "id": 301,
+    "nghia": "Nhận",
+    "kanji": "頂戴",
+    "reading": "ちょうだいする"
+  },
+  {
+    "id": 302,
+    "nghia": "Học",
+    "kanji": "学",
+    "reading": "まなぶ"
+  },
+  {
+    "id": 303,
+    "nghia": "Hoàn thành",
+    "kanji": "果",
+    "reading": "はたす"
+  },
+  {
+    "id": 304,
+    "nghia": "Đảm nhận, đảm trách",
+    "kanji": "引受",
+    "reading": "ひきうける"
+  },
+  {
+    "id": 305,
+    "nghia": "- Phản đối, không tuân theo - Ngược",
+    "kanji": "逆",
+    "reading": "さからう"
+  },
+  {
+    "id": 306,
+    "nghia": "Gây cản trở",
+    "kanji": "妨",
+    "reading": "さまたげる"
+  },
+  {
+    "id": 307,
+    "nghia": "Phủ nhận, xóa bỏ",
+    "kanji": "打消",
+    "reading": "うちけす"
+  },
+  {
+    "id": 308,
+    "nghia": "Ứng với",
+    "kanji": "応",
+    "reading": "おうじる"
+  },
+  {
+    "id": 309,
+    "nghia": "Phát sinh",
+    "kanji": "生",
+    "reading": "しょうじる"
+  },
+  {
+    "id": 310,
+    "nghia": "Đến, khắp",
+    "kanji": "至",
+    "reading": "いたる"
+  },
+  {
+    "id": 311,
+    "nghia": "Đến/ Đạt tới",
+    "kanji": "達",
+    "reading": "たっする"
+  },
+  {
+    "id": 312,
+    "nghia": "Chần chừ, ngại",
+    "kanji_raw": "ためらう",
+    "variants": []
+  },
+  {
+    "id": 313,
+    "nghia": "Tôn trọng",
+    "kanji": "敬",
+    "reading": "うやまう"
+  },
+  {
+    "id": 314,
+    "nghia": "- Chín - Mang lại kết quả tốt",
+    "kanji": "実",
+    "reading": "みのる"
+  },
+  {
+    "id": 315,
+    "nghia": "Giảm giá",
+    "kanji": "割引",
+    "reading": "わりびき"
+  },
+  {
+    "id": 316,
+    "nghia": "Chi phí, chi tiêu",
+    "kanji": "支出",
+    "reading": "ししゅつ"
+  },
+  {
+    "id": 317,
+    "nghia": "Quyên tiền, gây quỹ",
+    "kanji": "募金",
+    "reading": "ぼきん"
+  },
+  {
+    "id": 318,
+    "nghia": "Tổng cộng",
+    "kanji": "合計",
+    "reading": "ごうけい"
+  },
+  {
+    "id": 319,
+    "nghia": "Quà tặng kèm",
+    "kanji_raw": "おまけ",
+    "variants": []
+  },
+  {
+    "id": 320,
+    "nghia": "Thanh toán, kiểm toán",
+    "kanji": "勘定",
+    "reading": "かんじょう"
+  },
+  {
+    "id": 321,
+    "nghia": "Bồi thường, đền bù",
+    "kanji": "弁償",
+    "reading": "べんしょう"
+  },
+  {
+    "id": 322,
+    "nghia": "Đi làm",
+    "kanji": "出勤",
+    "reading": "しゅっきん"
+  },
+  {
+    "id": 323,
+    "nghia": "Thành đạt",
+    "kanji": "出世",
+    "reading": "しゅっせ"
+  },
+  {
+    "id": 324,
+    "nghia": "Khó khăn, vất vả",
+    "kanji": "苦労",
+    "reading": "くろう"
+  },
+  {
+    "id": 325,
+    "nghia": "Tuyển dụng",
+    "kanji": "募集",
+    "reading": "ぼしゅう"
+  },
+  {
+    "id": 326,
+    "nghia": "Chuyên ngành",
+    "kanji": "専攻",
+    "reading": "せんこう"
+  },
+  {
+    "id": 327,
+    "nghia": "Sinh đẻ",
+    "kanji": "出産",
+    "reading": "しゅっさん"
+  },
+  {
+    "id": 328,
+    "nghia": "Di truyền",
+    "kanji": "遺伝",
+    "reading": "いでん"
+  },
+  {
+    "id": 329,
+    "nghia": "Tôn trọng, tôn kính, kính trọng",
+    "kanji": "尊敬",
+    "reading": "そんけい"
+  },
+  {
+    "id": 330,
+    "nghia": "Khiên tốn, khiêm nhường",
+    "kanji": "謙遜",
+    "reading": "けんそん"
+  },
+  {
+    "id": 331,
+    "nghia": "Chuẩn bị",
+    "kanji": "支度",
+    "reading": "したく"
+  },
+  {
+    "id": 332,
+    "nghia": "Bạn bè, đồng minh, người ủng hộ",
+    "kanji": "味方",
+    "reading": "みかた"
+  },
+  {
+    "id": 333,
+    "nghia": "Động tác, hoạt động",
+    "kanji": "動作",
+    "reading": "どうさ"
+  },
+  {
+    "id": 334,
+    "nghia": "Bắt chước, copy",
+    "kanji": "真似",
+    "reading": "まね"
+  },
+  {
+    "id": 335,
+    "nghia": "Chăm sóc, điều dưỡng",
+    "kanji": "介護",
+    "reading": "かいご"
+  },
+  {
+    "id": 336,
+    "nghia": "Đỗ xe",
+    "kanji": "駐車",
+    "reading": "ちゅうしゃ"
+  },
+  {
+    "id": 337,
+    "nghia": "Vi phạm",
+    "kanji": "違反",
+    "reading": "いはん"
+  },
+  {
+    "id": 338,
+    "nghia": "Cảm thông, đồng cảm",
+    "kanji": "同情",
+    "reading": "どうじょう"
+  },
+  {
+    "id": 339,
+    "nghia": "Đồng cảm, cùng ý kiến",
+    "kanji": "同感",
+    "reading": "どうかん"
+  },
+  {
+    "id": 340,
+    "nghia": "Đồng ý",
+    "kanji": "同意",
+    "reading": "どうい"
+  },
+  {
+    "id": 341,
+    "nghia": "Cảm kích, xúc động",
+    "kanji": "感激",
+    "reading": "かんげき"
+  },
+  {
+    "id": 342,
+    "nghia": "Ý thức, nhận thức",
+    "kanji": "意識",
+    "reading": "いしき"
+  },
+  {
+    "id": 343,
+    "nghia": "Ký ức, trí nhớ",
+    "kanji": "記憶",
+    "reading": "きおく"
+  },
+  {
+    "id": 344,
+    "nghia": "Hồi phục",
+    "kanji": "回復",
+    "reading": "かいふく"
+  },
+  {
+    "id": 345,
+    "nghia": "Tập trung",
+    "kanji": "集中",
+    "reading": "しゅうちゅう"
+  },
+  {
+    "id": 346,
+    "nghia": "Sự khô khan, khô hạn",
+    "kanji": "乾燥",
+    "reading": "かんそう"
+  },
+  {
+    "id": 347,
+    "nghia": "Nổ, bộc phát",
+    "kanji": "爆発",
+    "reading": "ばくはつ"
+  },
+  {
+    "id": 348,
+    "nghia": "Đối lập",
+    "kanji": "対立",
+    "reading": "たいりつ"
+  },
+  {
+    "id": 349,
+    "nghia": "Thêm vào",
+    "kanji": "追加",
+    "reading": "ついか"
+  },
+  {
+    "id": 350,
+    "nghia": "Trì hoãn",
+    "kanji": "延期",
+    "reading": "えんき"
+  },
+  {
+    "id": 351,
+    "nghia": "Kéo dài",
+    "kanji": "延長",
+    "reading": "えんちょう"
+  },
+  {
+    "id": 352,
+    "nghia": "Rút ngắn",
+    "kanji": "短縮",
+    "reading": "たんしゅく"
+  },
+  {
+    "id": 353,
+    "nghia": "Yêu cầu",
+    "kanji": "要求",
+    "reading": "ようきゅう"
+  },
+  {
+    "id": 354,
+    "nghia": "Quan sát, dự đoán",
+    "kanji": "観測",
+    "reading": "かんそく"
+  },
+  {
+    "id": 355,
+    "nghia": "Viện trợ, giúp đỡ",
+    "kanji": "援助",
+    "reading": "えんじょ"
+  },
+  {
+    "id": 356,
+    "nghia": "Ứng dụng",
+    "kanji": "応用",
+    "reading": "おうよう"
+  },
+  {
+    "id": 357,
+    "nghia": "Trả lời, đáp án",
+    "kanji": "解答",
+    "reading": "かいとう"
+  },
+  {
+    "id": 358,
+    "nghia": "Quan điểm, khẳng định",
+    "kanji": "主張",
+    "reading": "しゅちょう"
+  },
+  {
+    "id": 359,
+    "nghia": "Phân biệt",
+    "kanji": "区別",
+    "reading": "くべつ"
+  },
+  {
+    "id": 360,
+    "nghia": "Phân biệt đối xử",
+    "kanji": "差別",
+    "reading": "さべつ"
+  },
+  {
+    "id": 361,
+    "nghia": "Hành động",
+    "kanji": "行動",
+    "reading": "こうどう"
+  },
+  {
+    "id": 362,
+    "nghia": "Sử dụng",
+    "kanji": "使用",
+    "reading": "しよう"
+  },
+  {
+    "id": 363,
+    "nghia": "Nộp, trình bày",
+    "kanji": "提出",
+    "reading": "ていしゅつ"
+  },
+  {
+    "id": 364,
+    "nghia": "Quay phim, chụp ảnh",
+    "kanji": "撮影",
+    "reading": "さつえい"
+  },
+  {
+    "id": 365,
+    "nghia": "Trúng cử, trúng giải",
+    "kanji": "当選",
+    "reading": "とうせん"
+  },
+  {
+    "id": 366,
+    "nghia": "Rút thăm",
+    "kanji": "抽選",
+    "reading": "ちゅうせん"
+  },
+  {
+    "id": 367,
+    "nghia": "Ủng hộ",
+    "kanji": "支持",
+    "reading": "しじ"
+  },
+  {
+    "id": 368,
+    "nghia": "Bỏ phiếu",
+    "kanji": "投票",
+    "reading": "とうひょう"
+  },
+  {
+    "id": 369,
+    "nghia": "Phân phát",
+    "kanji": "配布",
+    "reading": "はいふ"
+  },
+  {
+    "id": 370,
+    "nghia": "Bị loại, bị tước quyền, mất tư cách",
+    "kanji": "失格",
+    "reading": "しっかく"
+  },
+  {
+    "id": 371,
+    "nghia": "Trải nghiệm",
+    "kanji": "体験",
+    "reading": "たいけん"
+  },
+  {
+    "id": 372,
+    "nghia": "Mơ mộng, ảo tưởng",
+    "kanji": "空想",
+    "reading": "くうそう"
+  },
+  {
+    "id": 373,
+    "nghia": "Sự cho phép",
+    "kanji": "許可",
+    "reading": "許可"
+  },
+  {
+    "id": 374,
+    "nghia": "Di chuyển",
+    "kanji": "移動",
+    "reading": "いどう"
+  },
+  {
+    "id": 375,
+    "nghia": "Dừng lại, tạm dừng",
+    "kanji": "停止",
+    "reading": "ていし"
+  },
+  {
+    "id": 376,
+    "nghia": "Giảm xuống",
+    "kanji": "低下",
+    "reading": "ていか"
+  },
+  {
+    "id": 377,
+    "nghia": "Vượt quá",
+    "kanji": "超過",
+    "reading": "ちょうか"
+  },
+  {
+    "id": 378,
+    "nghia": "Phóng đại, mở rộng",
+    "kanji": "拡大",
+    "reading": "かくだい"
+  },
+  {
+    "id": 379,
+    "nghia": "Co nhỏ, nén lại",
+    "kanji": "縮小",
+    "reading": "しゅくしょう"
+  },
+  {
+    "id": 380,
+    "nghia": "Tập hợp",
+    "kanji": "集合",
+    "reading": "しゅうごう"
+  },
+  {
+    "id": 381,
+    "nghia": "Độc lập",
+    "kanji": "独立",
+    "reading": "どくりつ"
+  },
+  {
+    "id": 382,
+    "nghia": "Hiện thực",
+    "kanji": "実現",
+    "reading": "じつげん"
+  },
+  {
+    "id": 383,
+    "nghia": "Thực thi",
+    "kanji": "実施",
+    "reading": "じっし"
+  },
+  {
+    "id": 384,
+    "nghia": "Thống nhất",
+    "kanji": "統一",
+    "reading": "とういつ"
+  },
+  {
+    "id": 385,
+    "nghia": "Sự đi qua, vượt qua",
+    "kanji": "通過",
+    "reading": "つうか"
+  },
+  {
+    "id": 386,
+    "nghia": "Thảm họa, tai nạn",
+    "kanji": "遭難",
+    "reading": "そうなん"
+  },
+  {
+    "id": 387,
+    "nghia": "Thắng thua, cuộc đấu",
+    "kanji": "勝負",
+    "reading": "しょうぶ"
+  },
+  {
+    "id": 388,
+    "nghia": "Xuất hiện",
+    "kanji": "登場",
+    "reading": "とうじょう"
+  },
+  {
+    "id": 389,
+    "nghia": "Sự làm việc, tác vụ",
+    "kanji": "作業",
+    "reading": "さぎょう"
+  },
+  {
+    "id": 390,
+    "nghia": "Chú trọng, làm một cách công phu",
+    "kanji": "工夫",
+    "reading": "くふう"
+  },
+  {
+    "id": 391,
+    "nghia": "Chế tạo, sản xuất",
+    "kanji": "製造",
+    "reading": "せいぞう"
+  },
+  {
+    "id": 392,
+    "nghia": "Thiết kế",
+    "kanji": "設計",
+    "reading": "せっけい"
+  },
+  {
+    "id": 393,
+    "nghia": "Chế tác, sản xuất",
+    "kanji": "製作",
+    "reading": "せいさく"
+  },
+  {
+    "id": 394,
+    "nghia": "Cài đặt, lắp",
+    "kanji": "設置",
+    "reading": "せっち"
+  },
+  {
+    "id": 395,
+    "nghia": "Thiết lập",
+    "kanji": "設定",
+    "reading": "せってい"
+  },
+  {
+    "id": 396,
+    "nghia": "Tiến lên, tăng lên",
+    "kanji": "上昇",
+    "reading": "じょうしょう"
+  },
+  {
+    "id": 397,
+    "nghia": "Thừa nhận, hiểu",
+    "kanji": "承知",
+    "reading": "しょうち"
+  },
+  {
+    "id": 398,
+    "nghia": "Điều chỉnh, điều tiết",
+    "kanji": "調節",
+    "reading": "ちょうせつ"
+  },
+  {
+    "id": 399,
+    "nghia": "Điều chỉnh",
+    "kanji": "調整",
+    "reading": "ちょうせい"
+  },
+  {
+    "id": 400,
+    "nghia": "Phân chia, phân bổ",
+    "kanji": "分担",
+    "reading": "ぶんたん"
+  },
+  {
+    "id": 401,
+    "nghia": "Chịu trách nhiệm, đảm đương",
+    "kanji": "担当",
+    "reading": "たんとう"
+  },
+  {
+    "id": 402,
+    "nghia": "Phỏng đoán",
+    "kanji": "推測",
+    "reading": "すいそく"
+  },
+  {
+    "id": 403,
+    "nghia": "Khẳng định, đồng tình",
+    "kanji": "肯定",
+    "reading": "こうてい"
+  },
+  {
+    "id": 404,
+    "nghia": "Thay phiên, thay đổi",
+    "kanji": "交代",
+    "reading": "こうたい"
+  },
+  {
+    "id": 405,
+    "nghia": "Tin tưởng, tín nhiệm",
+    "kanji": "信用",
+    "reading": "しんよう"
+  },
+  {
+    "id": 406,
+    "nghia": "Tin tưởng (để nhờ vả)",
+    "kanji": "信頼",
+    "reading": "しんらい"
+  },
+  {
+    "id": 407,
+    "nghia": "Bỏ qua, ngó lơ",
+    "kanji": "無視",
+    "reading": "むし"
+  },
+  {
+    "id": 408,
+    "nghia": "Bị thuyết phục, tiếp thu",
+    "kanji": "納得",
+    "reading": "なっとく"
+  },
+  {
+    "id": 409,
+    "nghia": "Đánh giá, bình phẩm",
+    "kanji": "評価",
+    "reading": "ひょうか"
+  },
+  {
+    "id": 410,
+    "nghia": "Chỉ dẫn, chỉ thị",
+    "kanji": "指示",
+    "reading": "しじ"
+  },
+  {
+    "id": 411,
+    "nghia": "Huấn luyện viên",
+    "kanji": "監督",
+    "reading": "かんとく"
+  },
+  {
+    "id": 412,
+    "nghia": "Dự đoán",
+    "kanji": "予測",
+    "reading": "よそく"
+  },
+  {
+    "id": 413,
+    "nghia": "Mong đợi, lường trước",
+    "kanji": "予期",
+    "reading": "よき"
+  },
+  {
+    "id": 414,
+    "nghia": "Phán xét",
+    "kanji": "判断",
+    "reading": "はんだん"
+  },
+  {
+    "id": 415,
+    "nghia": "Đánh giá, bình phẩm",
+    "kanji": "批評",
+    "reading": "ひひょう"
+  },
+  {
+    "id": 416,
+    "nghia": "Tiến cử, giới thiệu",
+    "kanji": "推薦",
+    "reading": "すいせん"
+  },
+  {
+    "id": 417,
+    "nghia": "Tôn trọng",
+    "kanji": "尊重",
+    "reading": "そんちょう"
+  },
+  {
+    "id": 418,
+    "nghia": "Mở cửa, tự do hóa, giải phóng",
+    "kanji": "解放",
+    "reading": "かいほう"
+  },
+  {
+    "id": 419,
+    "nghia": "Liên tục",
+    "kanji": "連続",
+    "reading": "れんぞく"
+  },
+  {
+    "id": 420,
+    "nghia": "Kéo dài",
+    "kanji": "持続",
+    "reading": "じぞく"
+  },
+  {
+    "id": 421,
+    "nghia": "Ổn định",
+    "kanji": "安定",
+    "reading": "あんてい"
+  },
+  {
+    "id": 422,
+    "nghia": "Hỗn độn, hỗn loạn",
+    "kanji": "混乱",
+    "reading": "こんらん"
+  },
+  {
+    "id": 423,
+    "nghia": "Gián đoạn",
+    "kanji": "中断",
+    "reading": "ちゅうだん"
+  },
+  {
+    "id": 424,
+    "nghia": "Thành tựu, đạt được",
+    "kanji": "達成",
+    "reading": "たっせい"
+  },
+  {
+    "id": 425,
+    "nghia": "Kích thích, khích lệ, khiêu khích",
+    "kanji": "刺激",
+    "reading": "しげき"
+  },
+  {
+    "id": 426,
+    "nghia": "Ma sát",
+    "kanji": "摩擦",
+    "reading": "まさつ"
+  },
+  {
+    "id": 427,
+    "nghia": "Tiêu hóa, xử lý",
+    "kanji": "消化",
+    "reading": "しょうか"
+  },
+  {
+    "id": 428,
+    "nghia": "Tiếp thu, hấp thụ",
+    "kanji": "吸収",
+    "reading": "きゅうしゅう"
+  },
+  {
+    "id": 429,
+    "nghia": "Trồng trọt, canh tác",
+    "kanji": "栽培",
+    "reading": "さいばい"
+  },
+  {
+    "id": 430,
+    "nghia": "Thu hoạch, Thu được, có được",
+    "kanji": "収穫",
+    "reading": "しゅうかく"
+  },
+  {
+    "id": 431,
+    "nghia": "Thu thập, sưu tầm",
+    "kanji": "収集",
+    "reading": "しゅうしゅう"
+  },
+  {
+    "id": 432,
+    "nghia": "Sở hữu",
+    "kanji": "所有",
+    "reading": "しょゆう"
+  },
+  {
+    "id": 433,
+    "nghia": "Ở lại, lưu lại",
+    "kanji": "滞在",
+    "reading": "たいざい"
+  },
+  {
+    "id": 434,
+    "nghia": "Hoan nghênh, tiếp đón",
+    "kanji": "歓迎",
+    "reading": "かんげい"
+  },
+  {
+    "id": 435,
+    "nghia": "Phát triển",
+    "kanji": "発展",
+    "reading": "はってん"
+  },
+  {
+    "id": 436,
+    "nghia": "Kiểm tra, điều tra, xem xét",
+    "kanji": "検討",
+    "reading": "けんとう"
+  },
+  {
+    "id": 437,
+    "nghia": "Lựa chọn",
+    "kanji": "選択",
+    "reading": "せんたく"
+  },
+  {
+    "id": 438,
+    "nghia": "Xem xét, suy tính",
+    "kanji": "考慮",
+    "reading": "こうりょ"
+  },
+  {
+    "id": 439,
+    "nghia": "Đính chính, hiệu đính, sửa lại",
+    "kanji": "訂正",
+    "reading": "ていせい"
+  },
+  {
+    "id": 440,
+    "nghia": "Chỉnh sửa, sửa đổi",
+    "kanji": "修正",
+    "reading": "しゅうせい"
+  },
+  {
+    "id": 441,
+    "nghia": "Biện pháp, xử lý, điều trị",
+    "kanji": "処置",
+    "reading": "しょち"
+  },
+  {
+    "id": 442,
+    "nghia": "Xử lý, biện pháp",
+    "kanji": "処分",
+    "reading": "しょぶん"
+  },
+  {
+    "id": 443,
+    "nghia": "Xử lý, giải quyết",
+    "kanji": "処理",
+    "reading": "しょり"
+  },
+  {
+    "id": 444,
+    "nghia": "Lan tràn, phổ biến",
+    "kanji": "普及",
+    "reading": "ふきゅう"
+  },
+  {
+    "id": 445,
+    "nghia": "Hạn chế",
+    "kanji": "制限",
+    "reading": "せいげん"
+  },
+  {
+    "id": 446,
+    "nghia": "Coi trọng",
+    "kanji": "重視",
+    "reading": "じゅうし"
+  },
+  {
+    "id": 447,
+    "nghia": "Thao tác, vận hành",
+    "kanji": "操作",
+    "reading": "操作"
+  },
+  {
+    "id": 448,
+    "nghia": "Phát huy, thể hiện",
+    "kanji": "発揮",
+    "reading": "はっき"
+  },
+  {
+    "id": 449,
+    "nghia": "Phản đối, phản kháng",
+    "kanji": "反抗",
+    "reading": "はんこう"
+  },
+  {
+    "id": 450,
+    "nghia": "Đề kháng, kháng",
+    "kanji": "抵抗",
+    "reading": "ていこう"
+  },
+  {
+    "id": 451,
+    "nghia": "Phân tích",
+    "kanji": "分析",
+    "reading": "ぶんせき"
+  },
+  {
+    "id": 452,
+    "nghia": "Duy trì",
+    "kanji": "維持",
+    "reading": "いじ"
+  },
+  {
+    "id": 453,
+    "nghia": "Quản lý, điều hành, điều khiển",
+    "kanji": "管理",
+    "reading": "かんり"
+  },
+  {
+    "id": 454,
+    "nghia": "Triệt để, kỹ lưỡng",
+    "kanji": "徹底",
+    "reading": "てってい"
+  },
+  {
+    "id": 455,
+    "nghia": "Tổ chức, Thành lập",
+    "kanji": "組織",
+    "reading": "そしき"
+  },
+  {
+    "id": 456,
+    "nghia": "Cấu trúc",
+    "kanji": "構成",
+    "reading": "こうせい"
+  },
+  {
+    "id": 457,
+    "nghia": "Tiêu thụ, tiêu hao Kiệt quệ",
+    "kanji": "消耗",
+    "reading": "しょうもう"
+  },
+  {
+    "id": 458,
+    "nghia": "Đi, đính kèm theo",
+    "kanji": "付属",
+    "reading": "ふぞく"
+  },
+  {
+    "id": 459,
+    "nghia": "Cung cấp",
+    "kanji": "供給",
+    "reading": "きょうきゅう"
+  },
+  {
+    "id": 460,
+    "nghia": "Liên quan, Sự kết nối",
+    "kanji": "関連",
+    "reading": "かんれん"
+  },
+  {
+    "id": 461,
+    "nghia": "Phụ cấp, chuẩn bị, chữa trị",
+    "kanji": "手当",
+    "reading": "てあて"
+  },
+  {
+    "id": 462,
+    "nghia": "Ô nhiễm",
+    "kanji": "汚染",
+    "reading": "おせん"
+  },
+  {
+    "id": 463,
+    "nghia": "Truyền nhiễm",
+    "kanji": "伝染",
+    "reading": "でんせん"
+  },
+  {
+    "id": 464,
+    "nghia": "Lồi lõm, ổ gà",
+    "kanji_raw": "でこぼこ",
+    "variants": []
+  },
+  {
+    "id": 465,
+    "nghia": "Phân phối, Phân bố",
+    "kanji": "分布",
+    "reading": "ぶんぷ"
+  },
+  {
+    "id": 466,
+    "nghia": "Mặt, mặt phẳng, diện mạo",
+    "kanji": "面",
+    "reading": "めん"
+  },
+  {
+    "id": 467,
+    "nghia": "Giá trị",
+    "kanji": "価値",
+    "reading": "かち"
+  },
+  {
+    "id": 468,
+    "nghia": "Giá niêm yết",
+    "kanji": "定価",
+    "reading": "ていか"
+  },
+  {
+    "id": 469,
+    "nghia": "(Uống) một ngụm; (ăn) một miếng",
+    "kanji": "一口",
+    "reading": "ひとくち"
+  },
+  {
+    "id": 470,
+    "nghia": "Nhân vật chính, vai chính",
+    "kanji": "主役",
+    "reading": "しゅやく"
+  },
+  {
+    "id": 471,
+    "nghia": "Ngân sách, dự toán",
+    "kanji": "予算",
+    "reading": "よさん"
+  },
+  {
+    "id": 472,
+    "nghia": "Kinh phí, chi phí",
+    "kanji": "経費",
+    "reading": "けいひ"
+  },
+  {
+    "id": 473,
+    "nghia": "Sự hoà nhập, hoà đồng",
+    "kanji": "乗",
+    "reading": "のり"
+  },
+  {
+    "id": 474,
+    "nghia": "Cả hai bên; song phương",
+    "kanji": "互",
+    "reading": "たがい"
+  },
+  {
+    "id": 475,
+    "nghia": "Lợi nhuận",
+    "kanji": "利益",
+    "reading": "りえき"
+  },
+  {
+    "id": 476,
+    "nghia": "Lỗ, thâm hụt",
+    "kanji": "赤字",
+    "reading": "あかじ"
+  },
+  {
+    "id": 477,
+    "nghia": "Kinh tế",
+    "kanji": "景気",
+    "reading": "けいき"
+  },
+  {
+    "id": 478,
+    "nghia": "Nhân sự",
+    "kanji": "人事",
+    "reading": "じんじ"
+  },
+  {
+    "id": 479,
+    "nghia": "Nhân lực",
+    "kanji": "人手",
+    "reading": "ひとで"
+  },
+  {
+    "id": 480,
+    "nghia": "Người có năng lực",
+    "kanji": "人材",
+    "reading": "じんざい"
+  },
+  {
+    "id": 481,
+    "nghia": "Dư thừa",
+    "kanji": "余裕",
+    "reading": "よゆう"
+  },
+  {
+    "id": 482,
+    "nghia": "Vợ chồng cùng làm việc",
+    "kanji": "共働",
+    "reading": "ともばたらき"
+  },
+  {
+    "id": 483,
+    "nghia": "Địa vị, vị trí",
+    "kanji": "地位",
+    "reading": "ちい"
+  },
+  {
+    "id": 484,
+    "nghia": "Lễ nghi, quy tắc ứng xử",
+    "kanji": "作法",
+    "reading": "さほう"
+  },
+  {
+    "id": 485,
+    "nghia": "Nịnh, ca tụng",
+    "kanji": "世辞",
+    "reading": "せじ"
+  },
+  {
+    "id": 486,
+    "nghia": "Hoa màu, nông sản",
+    "kanji": "作物",
+    "reading": "さくもつ"
+  },
+  {
+    "id": 487,
+    "nghia": "Ý chí",
+    "kanji": "意志",
+    "reading": "いし"
+  },
+  {
+    "id": 488,
+    "nghia": "Lịch trình, kế hoạch",
+    "kanji": "日程",
+    "reading": "にってい"
+  },
+  {
+    "id": 489,
+    "nghia": "Đi về trong ngày",
+    "kanji": "日帰",
+    "reading": "ひがえり"
+  },
+  {
+    "id": 490,
+    "nghia": "Vết sẹo",
+    "kanji": "傷跡",
+    "reading": "きずあと"
+  },
+  {
+    "id": 491,
+    "nghia": "Sự cho phép, giấy phép",
+    "kanji": "免許",
+    "reading": "めんきょ"
+  },
+  {
+    "id": 492,
+    "nghia": "Tạm thời",
+    "kanji": "臨時",
+    "reading": "りんじ"
+  },
+  {
+    "id": 493,
+    "nghia": "Danh sách",
+    "kanji": "名簿",
+    "reading": "めいぼ"
+  },
+  {
+    "id": 494,
+    "nghia": "Tuần tự, trình tự",
+    "kanji": "順序",
+    "reading": "じゅんじょ"
+  },
+  {
+    "id": 495,
+    "nghia": "Tổ tiên",
+    "kanji": "祖先",
+    "reading": "そせん"
+  },
+  {
+    "id": 496,
+    "nghia": "Người thân, họ hàng",
+    "kanji": "親戚",
+    "reading": "しんせき"
+  },
+  {
+    "id": 497,
+    "nghia": "Cuộc sống, cuộc đời",
+    "kanji": "人生",
+    "reading": "じんせい"
+  },
+  {
+    "id": 498,
+    "nghia": "Con người, nhân loại",
+    "kanji": "人間",
+    "reading": "にんげん"
+  },
+  {
+    "id": 499,
+    "nghia": "Tuổi thọ",
+    "kanji": "寿命",
+    "reading": "じゅみょう"
+  },
+  {
+    "id": 500,
+    "nghia": "Nhà hát; rạp hát",
+    "kanji": "劇場",
+    "reading": "げきじょう"
+  },
+  {
+    "id": 501,
+    "nghia": "Ngủ, giấc ngủ",
+    "kanji": "睡眠",
+    "reading": "すいみん"
+  },
+  {
+    "id": 502,
+    "nghia": "Tương lai",
+    "kanji": "将来",
+    "reading": "しょうらい"
+  },
+  {
+    "id": 503,
+    "nghia": "Tài năng",
+    "kanji": "才能",
+    "reading": "さいのう"
+  },
+  {
+    "id": 504,
+    "nghia": "Sự thèm ăn, ngon miệng",
+    "kanji": "食欲",
+    "reading": "しょくよく"
+  },
+  {
+    "id": 505,
+    "nghia": "Việc nhà",
+    "kanji": "家事",
+    "reading": "かじ"
+  },
+  {
+    "id": 506,
+    "nghia": "Sự bói toán",
+    "kanji": "占",
+    "reading": "うらない"
+  },
+  {
+    "id": 507,
+    "nghia": "Sở trường, điểm mạnh",
+    "kanji": "長所",
+    "reading": "ちょうしょ"
+  },
+  {
+    "id": 508,
+    "nghia": "Cá tính",
+    "kanji": "個性",
+    "reading": "こせい"
+  },
+  {
+    "id": 509,
+    "nghia": "Lý lịch",
+    "kanji": "履歴",
+    "reading": "りれき"
+  },
+  {
+    "id": 510,
+    "nghia": "Chủ trì, điều hành, dẫn (chương trình, hội nghị)",
+    "kanji": "司会",
+    "reading": "しかい"
+  },
+  {
+    "id": 511,
+    "nghia": "Nguy cơ",
+    "kanji": "危機",
+    "reading": "きき"
+  },
+  {
+    "id": 512,
+    "nghia": "Bồn địa, cao nguyên",
+    "kanji": "台地",
+    "reading": "だいち"
+  },
+  {
+    "id": 513,
+    "nghia": "Chủ đề, đề tài được nhiều người nhắc đến",
+    "kanji": "話題",
+    "reading": "わだい"
+  },
+  {
+    "id": 514,
+    "nghia": "Thời gian rảnh (tranh thủ) giữa 2 hay nhiều sự vật sự việc",
+    "kanji": "合間",
+    "reading": "あいま"
+  },
+  {
+    "id": 515,
+    "nghia": "Chất lượng",
+    "kanji": "品質",
+    "reading": "ひんしつ"
+  },
+  {
+    "id": 516,
+    "nghia": "Duy nhất",
+    "kanji": "唯一",
+    "reading": "ゆいいつ"
+  },
+  {
+    "id": 517,
+    "nghia": "Quê quán, nguyên quán",
+    "kanji": "地元",
+    "reading": "じもと"
+  },
+  {
+    "id": 518,
+    "nghia": "Ánh hoàng hôn, ráng chiều",
+    "kanji": "夕焼",
+    "reading": "ゆうやけ"
+  },
+  {
+    "id": 519,
+    "nghia": "Bí mật",
+    "kanji": "秘密",
+    "reading": "ひみつ"
+  },
+  {
+    "id": 520,
+    "nghia": "Đi bộ",
+    "kanji": "徒歩",
+    "reading": "とほ"
+  },
+  {
+    "id": 521,
+    "nghia": "Rạng sáng",
+    "kanji": "夜明",
+    "reading": "よあけ"
+  },
+  {
+    "id": 522,
+    "nghia": "Ban đêm",
+    "kanji": "夜間",
+    "reading": "やかん"
+  },
+  {
+    "id": 523,
+    "nghia": "Tác giả",
+    "kanji": "筆者",
+    "reading": "ひっしゃ"
+  },
+  {
+    "id": 524,
+    "nghia": "Cặp song sinh",
+    "kanji": "双子",
+    "reading": "ふたご"
+  },
+  {
+    "id": 525,
+    "nghia": "Trẻ bị lạc",
+    "kanji": "迷子",
+    "reading": "まいご"
+  },
+  {
+    "id": 526,
+    "nghia": "Toàn bộ cơ thể, toàn thân",
+    "kanji": "全身",
+    "reading": "ぜんしん"
+  },
+  {
+    "id": 527,
+    "nghia": "Quan tâm",
+    "kanji": "関心",
+    "reading": "かんしん"
+  },
+  {
+    "id": 528,
+    "nghia": "Doanh nghiệp lớn , công ty đầu ngành",
+    "kanji": "大手",
+    "reading": "おおて"
+  },
+  {
+    "id": 529,
+    "nghia": "Không khí",
+    "kanji": "大気",
+    "reading": "たいき"
+  },
+  {
+    "id": 530,
+    "nghia": "Uỷ viên, cán sự",
+    "kanji": "委員",
+    "reading": "いいん"
+  },
+  {
+    "id": 531,
+    "nghia": "Thực tế",
+    "kanji": "実際",
+    "reading": "じっさい"
+  },
+  {
+    "id": 532,
+    "nghia": "Cảm giác",
+    "kanji": "感覚",
+    "reading": "かんかく"
+  },
+  {
+    "id": 533,
+    "nghia": "Ý chí, sự khát khao",
+    "kanji": "意欲",
+    "reading": "いよく"
+  },
+  {
+    "id": 534,
+    "nghia": "Nghiêm túc, thật sự",
+    "kanji": "本気",
+    "reading": "ほんき"
+  },
+  {
+    "id": 535,
+    "nghia": "Tâm trạng",
+    "kanji": "機嫌",
+    "reading": "きげん"
+  },
+  {
+    "id": 536,
+    "nghia": "Đồ đựng, vật chứa nói chung",
+    "kanji": "容器",
+    "reading": "ようき"
+  },
+  {
+    "id": 537,
+    "nghia": "Vai trò, trách nhiệm",
+    "kanji": "役目",
+    "reading": "やくめ"
+  },
+  {
+    "id": 538,
+    "nghia": "Diễn viên",
+    "kanji": "役者",
+    "reading": "やくしゃ"
+  },
+  {
+    "id": 539,
+    "nghia": "Ngày hôm sau",
+    "kanji": "後日",
+    "reading": "ごじつ"
+  },
+  {
+    "id": 540,
+    "nghia": "Thần kinh",
+    "kanji": "神経",
+    "reading": "しんけい"
+  },
+  {
+    "id": 541,
+    "nghia": "Sức lôi cuốn, thu hút",
+    "kanji": "魅力",
+    "reading": "みりょく"
+  },
+  {
+    "id": 542,
+    "nghia": "Toàn lực",
+    "kanji": "全力",
+    "reading": "ぜんりょく"
+  },
+  {
+    "id": 543,
+    "nghia": "Trạng thái, tình trạng, tình hình",
+    "kanji": "様子",
+    "reading": "ようす"
+  },
+  {
+    "id": 544,
+    "nghia": "Sức mạnh, quyền lực",
+    "kanji": "勢",
+    "reading": "いきおい"
+  },
+  {
+    "id": 545,
+    "nghia": "Từ trước đến giờ",
+    "kanji": "従来",
+    "reading": "じゅうらい"
+  },
+  {
+    "id": 546,
+    "nghia": "Suốt cả năm",
+    "kanji": "年中",
+    "reading": "ねんじゅう"
+  },
+  {
+    "id": 547,
+    "nghia": "Tư tưởng",
+    "kanji": "思想",
+    "reading": "しそう"
+  },
+  {
+    "id": 548,
+    "nghia": "Việc gấp",
+    "kanji": "急用",
+    "reading": "きゅうよう"
+  },
+  {
+    "id": 549,
+    "nghia": "Vẻ bề ngoài",
+    "kanji": "恰好",
+    "reading": "かっこう"
+  },
+  {
+    "id": 550,
+    "nghia": "Bi kịch",
+    "kanji": "悲劇",
+    "reading": "ひげき"
+  },
+  {
+    "id": 551,
+    "nghia": "- Cảm xúc, tâm trạng, tinh thần - Bầu không khí",
+    "kanji": "情緒",
+    "reading": "じょうちょ"
+  },
+  {
+    "id": 552,
+    "nghia": "Ý nghĩ, mong muốn",
+    "kanji": "意思",
+    "reading": "いし"
+  },
+  {
+    "id": 553,
+    "nghia": "Thành quả",
+    "kanji": "成果",
+    "reading": "せいか"
+  },
+  {
+    "id": 554,
+    "nghia": "Ảo thuật",
+    "kanji": "手品",
+    "reading": "てじな"
+  },
+  {
+    "id": 555,
+    "nghia": "Thủ ngữ (ngôn ngữ bằng tay dành cho người khiếm thính)",
+    "kanji": "手話",
+    "reading": "しゅわ"
+  },
+  {
+    "id": 556,
+    "nghia": "Chính sách",
+    "kanji": "政策",
+    "reading": "せいさく"
+  },
+  {
+    "id": 557,
+    "nghia": "Kết luận",
+    "kanji": "結論",
+    "reading": "けつろん"
+  },
+  {
+    "id": 558,
+    "nghia": "Giáo dục, giáo dưỡng",
+    "kanji": "教養",
+    "reading": "きょうよう"
+  },
+  {
+    "id": 559,
+    "nghia": "Kính trọng",
+    "kanji": "敬意",
+    "reading": "けいい"
+  },
+  {
+    "id": 560,
+    "nghia": "Tiền cọc",
+    "kanji": "敷金",
+    "reading": "しききん"
+  },
+  {
+    "id": 561,
+    "nghia": "Bóng râm, chỗ râm",
+    "kanji": "日陰",
+    "reading": "ひかげ"
+  },
+  {
+    "id": 562,
+    "nghia": "Bạo lực",
+    "kanji": "暴力",
+    "reading": "ぼうりょく"
+  },
+  {
+    "id": 563,
+    "nghia": "Có hay không có",
+    "kanji": "有無",
+    "reading": "うむ"
+  },
+  {
+    "id": 564,
+    "nghia": "Thành tựu, thành tích",
+    "kanji": "業績",
+    "reading": "ぎょうせき"
+  },
+  {
+    "id": 565,
+    "nghia": "Đoạn văn",
+    "kanji": "段落",
+    "reading": "だんらく"
+  },
+  {
+    "id": 566,
+    "nghia": "Tiêu chuẩn, mức",
+    "kanji": "水準",
+    "reading": "すいじゅん"
+  },
+  {
+    "id": 567,
+    "nghia": "Thác nước",
+    "kanji": "滝",
+    "reading": "たき"
+  },
+  {
+    "id": 568,
+    "nghia": "Nghề cá, chài lưới",
+    "kanji": "漁業",
+    "reading": "ぎょぎょう"
+  },
+  {
+    "id": 569,
+    "nghia": "Quy luật",
+    "kanji": "法則",
+    "reading": "ほうそく"
+  },
+  {
+    "id": 570,
+    "nghia": "Sôi động, sức sống",
+    "kanji": "活気",
+    "reading": "かっき"
+  },
+  {
+    "id": 571,
+    "nghia": "Bờ biển",
+    "kanji": "海辺",
+    "reading": "うみべ"
+  },
+  {
+    "id": 572,
+    "nghia": "Vở kịch",
+    "kanji": "演劇",
+    "reading": "えんげき"
+  },
+  {
+    "id": 573,
+    "nghia": "Say sưa, đam mê, nhiệt tình",
+    "kanji": "熱意",
+    "reading": "ねつい"
+  },
+  {
+    "id": 574,
+    "nghia": "Năng khiếu, sở trường",
+    "kanji": "特技",
+    "reading": "とくぎ"
+  },
+  {
+    "id": 575,
+    "nghia": "Đặc biệt",
+    "kanji": "特製",
+    "reading": "とくせい"
+  },
+  {
+    "id": 576,
+    "nghia": "Tội phạm",
+    "kanji": "犯罪",
+    "reading": "はんざい"
+  },
+  {
+    "id": 577,
+    "nghia": "Thực đơn",
+    "kanji": "献立",
+    "reading": "こんだて"
+  },
+  {
+    "id": 578,
+    "nghia": "Vải, bột làm bánh",
+    "kanji": "生地",
+    "reading": "きじ"
+  },
+  {
+    "id": 579,
+    "nghia": "Mục tiêu, mục đích, ước tính",
+    "kanji": "目安",
+    "reading": "めやす"
+  },
+  {
+    "id": 580,
+    "nghia": "Ngay sau",
+    "kanji": "直後",
+    "reading": "ちょくご"
+  },
+  {
+    "id": 581,
+    "nghia": "Đường thẳng",
+    "kanji": "直線",
+    "reading": "ちょくせん"
+  },
+  {
+    "id": 582,
+    "nghia": "Khoảnh khắc, phút chốc",
+    "kanji": "瞬間",
+    "reading": "しゅんかん"
+  },
+  {
+    "id": 583,
+    "nghia": "Trí tuệ, khôn ngoan, thông thái",
+    "kanji": "知恵",
+    "reading": "ちえ"
+  },
+  {
+    "id": 584,
+    "nghia": "- Thực chất, nguyên bản - Đồ ngoài đời",
+    "kanji": "実物",
+    "reading": "じつぶつ"
+  },
+  {
+    "id": 585,
+    "nghia": "Hiện thực, thực tế",
+    "kanji": "現実",
+    "reading": "げんじつ"
+  },
+  {
+    "id": 586,
+    "nghia": "Quyền lợi",
+    "kanji": "権利",
+    "reading": "けんり"
+  },
+  {
+    "id": 587,
+    "nghia": "Nghĩa vụ",
+    "kanji": "義務",
+    "reading": "ぎむ"
+  },
+  {
+    "id": 588,
+    "nghia": "Ở giữa",
+    "kanji": "中間",
+    "reading": "ちゅうかん"
+  },
+  {
+    "id": 589,
+    "nghia": "Ngược lại",
+    "kanji": "逆",
+    "reading": "ぎゃく"
+  },
+  {
+    "id": 590,
+    "nghia": "Nơi khác",
+    "kanji_raw": "よそ",
+    "variants": []
+  },
+  {
+    "id": 591,
+    "nghia": "- Cơ hội - Khởi đầu",
+    "kanji_raw": "きっかけ",
+    "variants": []
+  },
+  {
+    "id": 592,
+    "nghia": "Thường, bình thường",
+    "kanji": "普段",
+    "reading": "ふだん"
+  },
+  {
+    "id": 593,
+    "nghia": "Thường nhật",
+    "kanji": "日常",
+    "reading": "にちじょう"
+  },
+  {
+    "id": 594,
+    "nghia": "Cái chung, thông thường",
+    "kanji": "一般",
+    "reading": "いっぱん"
+  },
+  {
+    "id": 595,
+    "nghia": "- Một nửa - Ở giữa",
+    "kanji": "半",
+    "reading": "なかば"
+  },
+  {
+    "id": 596,
+    "nghia": "Thành ngữ",
+    "kanji_raw": "ことわざ",
+    "variants": []
+  },
+  {
+    "id": 597,
+    "nghia": "Thời gian rỗi",
+    "kanji": "余暇",
+    "reading": "よか"
+  },
+  {
+    "id": 598,
+    "nghia": "Sự kiện",
+    "kanji": "行事",
+    "reading": "ぎょうじ"
+  },
+  {
+    "id": 599,
+    "nghia": "Ứng cử, ứng cử viên",
+    "kanji": "候補",
+    "reading": "こうほ"
+  },
+  {
+    "id": 600,
+    "nghia": "Toàn thể",
+    "kanji": "全体",
+    "reading": "ぜんたい"
+  },
+  {
+    "id": 601,
+    "nghia": "Bộ phận",
+    "kanji": "部分",
+    "reading": "ぶぶん"
+  },
+  {
+    "id": 602,
+    "nghia": "Thống nhất",
+    "kanji": "統一",
+    "reading": "とういつ"
+  },
+  {
+    "id": 603,
+    "nghia": "Giới hạn, kỳ hạn",
+    "kanji": "期限",
+    "reading": "きげん"
+  },
+  {
+    "id": 604,
+    "nghia": "Cấm kỵ, không nên, kiêng kỵ",
+    "kanji": "禁物",
+    "reading": "きんもつ"
+  },
+  {
+    "id": 605,
+    "nghia": "Phương hướng",
+    "kanji": "方向",
+    "reading": "ほうこう"
+  },
+  {
+    "id": 606,
+    "nghia": "Ghế trống, chỗ còn trống",
+    "kanji": "空席",
+    "reading": "くうせき"
+  },
+  {
+    "id": 607,
+    "nghia": "Thảm họa",
+    "kanji": "災害",
+    "reading": "さいがい"
+  },
+  {
+    "id": 608,
+    "nghia": "Thời tiết",
+    "kanji": "天候",
+    "reading": "てんこう"
+  },
+  {
+    "id": 609,
+    "nghia": "Bảo hiểm",
+    "kanji": "保険",
+    "reading": "ほけん"
+  },
+  {
+    "id": 610,
+    "nghia": "Bầu không khí, phong thái",
+    "kanji_raw": "雰ふん囲い気き",
+    "variants": [
+      {
+        "kanji": "雰ふん",
+        "reading": "ふん"
+      },
+      {
+        "kanji": "囲い",
+        "reading": "い"
+      },
+      {
+        "kanji": "気き",
+        "reading": "き"
+      }
+    ]
+  },
+  {
+    "id": 611,
+    "nghia": "Chỗ; nơi; địa điểm; điểm",
+    "kanji": "箇所",
+    "reading": "かしょ"
+  },
+  {
+    "id": 612,
+    "nghia": "Hình ảnh",
+    "kanji": "映像",
+    "reading": "えいぞう"
+  },
+  {
+    "id": 613,
+    "nghia": "Bối cảnh, phông nền, lý do",
+    "kanji": "背景",
+    "reading": "はいけい"
+  },
+  {
+    "id": 614,
+    "nghia": "Khoảng cách, khoảng giữa",
+    "kanji": "間隔",
+    "reading": "かんかく"
+  },
+  {
+    "id": 615,
+    "nghia": "Nghiệp dư",
+    "kanji": "素人",
+    "reading": "しろうと"
+  },
+  {
+    "id": 616,
+    "nghia": "- Tình huống, trường hợp - Sự tình, nguyên do",
+    "kanji": "事情",
+    "reading": "じじょう"
+  },
+  {
+    "id": 617,
+    "nghia": "Tình hình sự việc",
+    "kanji": "事態",
+    "reading": "じたい"
+  },
+  {
+    "id": 618,
+    "nghia": "Nguyên liệu, vật chất",
+    "kanji": "素材",
+    "reading": "そざい"
+  },
+  {
+    "id": 619,
+    "nghia": "Vi khuẩn",
+    "kanji": "細菌",
+    "reading": "さいきん"
+  },
+  {
+    "id": 620,
+    "nghia": "Kiến thiết, xây dựng",
+    "kanji": "建築",
+    "reading": "けんちく"
+  },
+  {
+    "id": 621,
+    "nghia": "Kí tên, chữ ký",
+    "kanji": "署名",
+    "reading": "しょめい"
+  },
+  {
+    "id": 622,
+    "nghia": "Trang thiết bị",
+    "kanji": "設備",
+    "reading": "せつび"
+  },
+  {
+    "id": 623,
+    "nghia": "Hỏa tốc, ngay lập tức",
+    "kanji": "至急",
+    "reading": "しきゅう"
+  },
+  {
+    "id": 624,
+    "nghia": "Màu sắc",
+    "kanji": "色彩",
+    "reading": "しきさい"
+  },
+  {
+    "id": 625,
+    "nghia": "Đau đớn, nỗi khổ",
+    "kanji": "苦痛",
+    "reading": "くつう"
+  },
+  {
+    "id": 626,
+    "nghia": "Tác giả",
+    "kanji": "著者",
+    "reading": "ちょしゃ"
+  },
+  {
+    "id": 627,
+    "nghia": "- Cản trở, khó khăn - Khuyết tật",
+    "kanji": "障害",
+    "reading": "しょうがい"
+  },
+  {
+    "id": 628,
+    "nghia": "Huyết áp",
+    "kanji": "血圧",
+    "reading": "けつあつ"
+  },
+  {
+    "id": 629,
+    "nghia": "Mạch máu",
+    "kanji": "血管",
+    "reading": "けっかん"
+  },
+  {
+    "id": 630,
+    "nghia": "Hành vi, hành động",
+    "kanji": "行為",
+    "reading": "こうい"
+  },
+  {
+    "id": 631,
+    "nghia": "Phần/ Điểm quan trọng",
+    "kanji": "要旨",
+    "reading": "ようし"
+  },
+  {
+    "id": 632,
+    "nghia": "Yếu tố",
+    "kanji": "要素",
+    "reading": "ようそ"
+  },
+  {
+    "id": 633,
+    "nghia": "Ước tính, dự tính",
+    "kanji": "見当",
+    "reading": "けんとう"
+  },
+  {
+    "id": 634,
+    "nghia": "Lập trường",
+    "kanji": "立場",
+    "reading": "たちば"
+  },
+  {
+    "id": 635,
+    "nghia": "Vai trò",
+    "kanji": "役割",
+    "reading": "やくわり"
+  },
+  {
+    "id": 636,
+    "nghia": "Nhìn nhận, suy nghĩ",
+    "kanji": "見解",
+    "reading": "けんかい"
+  },
+  {
+    "id": 637,
+    "nghia": "Tầm ngắm, tầm nhìn",
+    "kanji": "視野",
+    "reading": "しや"
+  },
+  {
+    "id": 638,
+    "nghia": "Khán giả",
+    "kanji": "観客",
+    "reading": "かんきゃく"
+  },
+  {
+    "id": 639,
+    "nghia": "Đại diện",
+    "kanji": "代理",
+    "reading": "だいり"
+  },
+  {
+    "id": 640,
+    "nghia": "Hiểu lầm",
+    "kanji": "誤解",
+    "reading": "ごかい"
+  },
+  {
+    "id": 641,
+    "nghia": "Giảng viên",
+    "kanji": "講師",
+    "reading": "こうし"
+  },
+  {
+    "id": 642,
+    "nghia": "Nghị sĩ",
+    "kanji": "議員",
+    "reading": "ぎいん"
+  },
+  {
+    "id": 643,
+    "nghia": "Không cho phép",
+    "kanji": "無断",
+    "reading": "むだん"
+  },
+  {
+    "id": 644,
+    "nghia": "Cho thuê",
+    "kanji": "賃貸",
+    "reading": "ちんたい"
+  },
+  {
+    "id": 645,
+    "nghia": "Nghi vấn, thắc mắc",
+    "kanji": "疑問",
+    "reading": "ぎもん"
+  },
+  {
+    "id": 646,
+    "nghia": "Tiền vốn; vốn",
+    "kanji": "資本",
+    "reading": "しほん"
+  },
+  {
+    "id": 647,
+    "nghia": "Ngoại ô, Vùng lân cận",
+    "kanji": "近郊",
+    "reading": "きんこう"
+  },
+  {
+    "id": 648,
+    "nghia": "- Thẩm phám, trọng tài - Đánh giá",
+    "kanji": "審判",
+    "reading": "しんぱん"
+  },
+  {
+    "id": 649,
+    "nghia": "Thường lệ, thông thường",
+    "kanji": "通常",
+    "reading": "つうじょう"
+  },
+  {
+    "id": 650,
+    "nghia": "Cước phí vận chuyển",
+    "kanji": "運賃",
+    "reading": "うんちん"
+  },
+  {
+    "id": 651,
+    "nghia": "Sơ suất, lơ đễnh",
+    "kanji": "過失",
+    "reading": "かしつ"
+  },
+  {
+    "id": 652,
+    "nghia": "Quá trình",
+    "kanji": "過程",
+    "reading": "かてい"
+  },
+  {
+    "id": 653,
+    "nghia": "Tham khảo",
+    "kanji": "参考",
+    "reading": "さんこう"
+  },
+  {
+    "id": 654,
+    "nghia": "Giữ chức vụ quan trọng, quan chức",
+    "kanji": "重役",
+    "reading": "じゅうやく"
+  },
+  {
+    "id": 655,
+    "nghia": "Chống tội phạm",
+    "kanji": "防犯",
+    "reading": "ぼうはん"
+  },
+  {
+    "id": 656,
+    "nghia": "Tiếng ồn",
+    "kanji": "騒音",
+    "reading": "そうおん"
+  },
+  {
+    "id": 657,
+    "nghia": "Trình độ mức độ",
+    "kanji": "程度",
+    "reading": "ていど"
+  },
+  {
+    "id": 658,
+    "nghia": "Danh tiếng",
+    "kanji": "評判",
+    "reading": "ひょうばん"
+  },
+  {
+    "id": 659,
+    "nghia": "Tựa đề, đầu đề",
+    "kanji": "見出",
+    "reading": "みだし"
+  },
+  {
+    "id": 660,
+    "nghia": "Sơ đồ (nhà)",
+    "kanji": "間取",
+    "reading": "まどり"
+  },
+  {
+    "id": 661,
+    "nghia": "Thuế tiêu dùng",
+    "kanji_raw": "消しょう費ひ税ぜい",
+    "variants": [
+      {
+        "kanji": "消しょう",
+        "reading": "しょう"
+      },
+      {
+        "kanji": "費ひ",
+        "reading": "ひ"
+      },
+      {
+        "kanji": "税ぜい",
+        "reading": "ぜい"
+      }
+    ]
+  },
+  {
+    "id": 662,
+    "nghia": "Say nắng",
+    "kanji_raw": "熱ねっ中ちゅう症しょう",
+    "variants": [
+      {
+        "kanji": "熱ねっ",
+        "reading": "ねっ"
+      },
+      {
+        "kanji": "中ちゅう",
+        "reading": "ちゅう"
+      },
+      {
+        "kanji": "症しょう",
+        "reading": "しょう"
+      }
+    ]
+  },
+  {
+    "id": 663,
+    "nghia": "Khoảng trống, khe hở",
+    "kanji": "間",
+    "reading": "ま"
+  },
+  {
+    "id": 664,
+    "nghia": "Phí sử dụng dịch vụ",
+    "kanji_raw": "手て数すう料りょう",
+    "variants": [
+      {
+        "kanji": "手て",
+        "reading": "て"
+      },
+      {
+        "kanji": "数すう",
+        "reading": "すう"
+      },
+      {
+        "kanji": "料りょう",
+        "reading": "りょう"
+      }
+    ]
+  },
+  {
+    "id": 665,
+    "nghia": "Tổng hợp",
+    "kanji": "総合",
+    "reading": "そうごう"
+  },
+  {
+    "id": 666,
+    "nghia": "Nước phát triển",
+    "kanji_raw": "先せん進しん国こく",
+    "variants": [
+      {
+        "kanji": "先せん",
+        "reading": "せん"
+      },
+      {
+        "kanji": "進しん",
+        "reading": "しん"
+      },
+      {
+        "kanji": "国こく",
+        "reading": "こく"
+      }
+    ]
+  },
+  {
+    "id": 667,
+    "nghia": "Áp lực",
+    "kanji": "圧力",
+    "reading": "あつりょく"
+  },
+  {
+    "id": 668,
+    "nghia": "Nhân tạo",
+    "kanji": "人工",
+    "reading": "じんこう"
+  },
+  {
+    "id": 669,
+    "nghia": "Đồ không dùng đến",
+    "kanji_raw": "不ふ用よう品ひん",
+    "variants": [
+      {
+        "kanji": "不ふ",
+        "reading": "ふ"
+      },
+      {
+        "kanji": "用よう",
+        "reading": "よう"
+      },
+      {
+        "kanji": "品ひん",
+        "reading": "ひん"
+      }
+    ]
+  },
+  {
+    "id": 670,
+    "nghia": "Nhân vật chính",
+    "kanji_raw": "主しゅ人じん公こう",
+    "variants": [
+      {
+        "kanji": "主しゅ",
+        "reading": "しゅ"
+      },
+      {
+        "kanji": "人じん",
+        "reading": "じん"
+      },
+      {
+        "kanji": "公こう",
+        "reading": "こう"
+      }
+    ]
+  },
+  {
+    "id": 671,
+    "nghia": "Quan tâm, chu đáo",
+    "kanji": "気配",
+    "reading": "きくばり"
+  },
+  {
+    "id": 672,
+    "nghia": "Độc thoại, nói chuyện 1 mình",
+    "kanji": "独言",
+    "reading": "ひとりごと"
+  },
+  {
+    "id": 673,
+    "nghia": "Ý kiến dư luận",
+    "kanji": "世論",
+    "reading": "よろん"
+  },
+  {
+    "id": 674,
+    "nghia": "Dân tộc",
+    "kanji": "民族",
+    "reading": "みんぞく"
+  },
+  {
+    "id": 675,
+    "nghia": "Phúc lợi",
+    "kanji": "福祉",
+    "reading": "ふくし"
+  },
+  {
+    "id": 676,
+    "nghia": "Thực phẩm",
+    "kanji_raw": "食しょく料りょう食しょく糧りょう",
+    "variants": [
+      {
+        "kanji": "食しょく",
+        "reading": "しょく"
+      },
+      {
+        "kanji": "料りょう",
+        "reading": "りょう"
+      },
+      {
+        "kanji": "食しょく",
+        "reading": "しょく"
+      },
+      {
+        "kanji": "糧りょう",
+        "reading": "りょう"
+      }
+    ]
+  },
+  {
+    "id": 677,
+    "nghia": "Đất đai",
+    "kanji": "土地",
+    "reading": "とち"
+  },
+  {
+    "id": 678,
+    "nghia": "Nhà kho",
+    "kanji": "倉庫",
+    "reading": "そうこ"
+  },
+  {
+    "id": 679,
+    "nghia": "Cảm giác khi ngủ",
+    "kanji_raw": "寝ね心ごこ地ち",
+    "variants": [
+      {
+        "kanji": "寝ね",
+        "reading": "ね"
+      },
+      {
+        "kanji": "心ごこ",
+        "reading": "ごこ"
+      },
+      {
+        "kanji": "地ち",
+        "reading": "ち"
+      }
+    ]
+  },
+  {
+    "id": 680,
+    "nghia": "Chuẩn bị tâm lý",
+    "kanji": "心構",
+    "reading": "こころがまえ"
+  },
+  {
+    "id": 681,
+    "nghia": "Nơi sản xuất",
+    "kanji": "産地",
+    "reading": "さんち"
+  },
+  {
+    "id": 682,
+    "nghia": "Cảm giác cảm nhận được khi ở 1 nơi nào đó",
+    "kanji_raw": "居い心ごこ地ち",
+    "variants": [
+      {
+        "kanji": "居い",
+        "reading": "い"
+      },
+      {
+        "kanji": "心ごこ",
+        "reading": "ごこ"
+      },
+      {
+        "kanji": "地ち",
+        "reading": "ち"
+      }
+    ]
+  },
+  {
+    "id": 683,
+    "nghia": "Vụn rác, đồ bỏ đi",
+    "kanji_raw": "くず",
+    "variants": []
+  },
+  {
+    "id": 684,
+    "nghia": "Để làm sau",
+    "kanji": "後回",
+    "reading": "あとまわし"
+  },
+  {
+    "id": 685,
+    "nghia": "Ánh nắng mặt trời",
+    "kanji": "日差",
+    "reading": "ひざし"
+  },
+  {
+    "id": 686,
+    "nghia": "Nếp nhăn",
+    "kanji_raw": "しわ",
+    "variants": []
+  },
+  {
+    "id": 687,
+    "nghia": "Quần áo, trang phục",
+    "kanji": "服装",
+    "reading": "ふくそう"
+  },
+  {
+    "id": 688,
+    "nghia": "Nơi có ánh sáng chiếu vào",
+    "kanji": "日当",
+    "reading": "ひあたり"
+  },
+  {
+    "id": 689,
+    "nghia": "Hơi, khí hơi nước",
+    "kanji": "湯気",
+    "reading": "ゆげ"
+  },
+  {
+    "id": 690,
+    "nghia": "Ban ngày",
+    "kanji": "日中",
+    "reading": "にっちゅう"
+  },
+  {
+    "id": 691,
+    "nghia": "Nghiêng nghiêng, chếch chếch",
+    "kanji": "斜",
+    "reading": "ななめ"
+  },
+  {
+    "id": 692,
+    "nghia": "Cửa bán vé, tiếp tân",
+    "kanji": "窓口",
+    "reading": "まどぐち"
+  },
+  {
+    "id": 693,
+    "nghia": "Thủ tục, quá trình",
+    "kanji": "手続",
+    "reading": "てつづき"
+  },
+  {
+    "id": 694,
+    "nghia": "Người đi bộ",
+    "kanji_raw": "歩ほ行こう者しゃ",
+    "variants": [
+      {
+        "kanji": "歩ほ",
+        "reading": "ほ"
+      },
+      {
+        "kanji": "行こう",
+        "reading": "こう"
+      },
+      {
+        "kanji": "者しゃ",
+        "reading": "しゃ"
+      }
+    ]
+  },
+  {
+    "id": 695,
+    "nghia": "Cảm xúc",
+    "kanji": "感情",
+    "reading": "かんじょう"
+  },
+  {
+    "id": 696,
+    "nghia": "Nguyên liệu, cơ sở",
+    "kanji": "材料",
+    "reading": "ざいりょう"
+  },
+  {
+    "id": 697,
+    "nghia": "Sợi dây",
+    "kanji_raw": "ひも",
+    "variants": []
+  },
+  {
+    "id": 698,
+    "nghia": "Giải trí, tiêu khiển",
+    "kanji": "娯楽",
+    "reading": "ごらく"
+  },
+  {
+    "id": 699,
+    "nghia": "Thế hệ",
+    "kanji": "世代",
+    "reading": "せだい"
+  },
+  {
+    "id": 700,
+    "nghia": "Văn minh",
+    "kanji": "文明",
+    "reading": "ぶんめい"
+  },
+  {
+    "id": 701,
+    "nghia": "Một giai đoạn khoảng 10 năm",
+    "kanji": "年代",
+    "reading": "ねんだい"
+  },
+  {
+    "id": 702,
+    "nghia": "Người sở hữu",
+    "kanji": "持主",
+    "reading": "もちぬし"
+  },
+  {
+    "id": 703,
+    "nghia": "Nhân vật",
+    "kanji": "人物",
+    "reading": "じんぶつ"
+  },
+  {
+    "id": 704,
+    "nghia": "Mỗi người",
+    "kanji": "各自",
+    "reading": "かくじ"
+  },
+  {
+    "id": 705,
+    "nghia": "Tinh thần",
+    "kanji": "精神",
+    "reading": "せいしん"
+  },
+  {
+    "id": 706,
+    "nghia": "Tâm tư, tinh thần, tâm trạng",
+    "kanji": "気分",
+    "reading": "きぶん"
+  },
+  {
+    "id": 707,
+    "nghia": "- Tư thế - Thái độ",
+    "kanji": "姿勢",
+    "reading": "しせい"
+  },
+  {
+    "id": 708,
+    "nghia": "Phàn nàn",
+    "kanji": "苦情",
+    "reading": "くじょう"
+  },
+  {
+    "id": 709,
+    "nghia": "Giễu cợt, mỉa mai",
+    "kanji": "皮肉",
+    "reading": "ひにく"
+  },
+  {
+    "id": 710,
+    "nghia": "Tác phong, cách cư xử",
+    "kanji": "行儀",
+    "reading": "ぎょうぎ"
+  },
+  {
+    "id": 711,
+    "nghia": "Ngoại hình",
+    "kanji": "見",
+    "reading": "みかけ"
+  },
+  {
+    "id": 712,
+    "nghia": "Giả vờ",
+    "kanji_raw": "ふり",
+    "variants": []
+  },
+  {
+    "id": 713,
+    "nghia": "Ý nghĩa",
+    "kanji": "意義",
+    "reading": "いぎ"
+  },
+  {
+    "id": 714,
+    "nghia": "Nguyên tắc, chủ nghĩa",
+    "kanji": "主義",
+    "reading": "しゅぎ"
+  },
+  {
+    "id": 715,
+    "nghia": "Điển hình",
+    "kanji": "典型",
+    "reading": "てんけい"
+  },
+  {
+    "id": 716,
+    "nghia": "Tiếng địa phương",
+    "kanji": "方言",
+    "reading": "ほうげん"
+  },
+  {
+    "id": 717,
+    "nghia": "Dấu hiệu, cảm giác",
+    "kanji": "気配",
+    "reading": "けはい"
+  },
+  {
+    "id": 718,
+    "nghia": "Mục đích sống, lẽ sống",
+    "kanji": "生",
+    "reading": "いきがい"
+  },
+  {
+    "id": 719,
+    "nghia": "Lấy cớ",
+    "kanji": "口実",
+    "reading": "こうじつ"
+  },
+  {
+    "id": 720,
+    "nghia": "Động cơ, lý do",
+    "kanji": "動機",
+    "reading": "どうき"
+  },
+  {
+    "id": 721,
+    "nghia": "Mức độ",
+    "kanji": "限度",
+    "reading": "げんど"
+  },
+  {
+    "id": 722,
+    "nghia": "Giới hạn, ranh giới",
+    "kanji": "限界",
+    "reading": "げんかい"
+  },
+  {
+    "id": 723,
+    "nghia": "- Phụ cấp, - (chữa trị) xử lý vết thương",
+    "kanji": "手当",
+    "reading": "てあて"
+  },
+  {
+    "id": 724,
+    "nghia": "Cơ bản",
+    "kanji": "基礎",
+    "reading": "きそ"
+  },
+  {
+    "id": 725,
+    "nghia": "Tiêu chí chuẩn",
+    "kanji": "基準",
+    "reading": "きじゅん"
+  },
+  {
+    "id": 726,
+    "nghia": "Tiêu chuẩn",
+    "kanji": "標準",
+    "reading": "ひょうじゅん"
+  },
+  {
+    "id": 727,
+    "nghia": "Người viết",
+    "kanji": "書手",
+    "reading": "かきて"
+  },
+  {
+    "id": 728,
+    "nghia": "Công cốc, vô nghĩa, vô ích",
+    "kanji": "台無",
+    "reading": "だいなし"
+  },
+  {
+    "id": 729,
+    "nghia": "Doanh thu, doanh số",
+    "kanji": "売上",
+    "reading": "うりあげ"
+  },
+  {
+    "id": 730,
+    "nghia": "Kén chọn, kén ăn",
+    "kanji": "好嫌",
+    "reading": "すききらい"
+  },
+  {
+    "id": 731,
+    "nghia": "Đối sách, biện pháp đối phó",
+    "kanji": "対策",
+    "reading": "たいさく"
+  },
+  {
+    "id": 732,
+    "nghia": "Xổ số",
+    "kanji": "宝",
+    "reading": "たからくじ"
+  },
+  {
+    "id": 733,
+    "nghia": "Chút kí ức về ~",
+    "kanji": "心当",
+    "reading": "こころあたり"
+  },
+  {
+    "id": 734,
+    "nghia": "Đi lẫn về",
+    "kanji": "行帰",
+    "reading": "ゆきかえり"
+  },
+  {
+    "id": 735,
+    "nghia": "Để chắc chắn",
+    "kanji": "念",
+    "reading": "ねんのため"
+  },
+  {
+    "id": 736,
+    "nghia": "Đi vào giấc ngủ",
+    "kanji": "寝",
+    "reading": "ねつき"
+  },
+  {
+    "id": 737,
+    "nghia": "Ấm áp",
+    "kanji": "温",
+    "reading": "ぬくもり"
+  },
+  {
+    "id": 738,
+    "nghia": "Hiệu quả, năng suất",
+    "kanji": "能率",
+    "reading": "のうりつ"
+  },
+  {
+    "id": 739,
+    "nghia": "Tính năng, hiệu suất",
+    "kanji": "性能",
+    "reading": "せいのう"
+  },
+  {
+    "id": 740,
+    "nghia": "Niềm tự hào",
+    "kanji": "誇",
+    "reading": "ほこり"
+  },
+  {
+    "id": 741,
+    "nghia": "Thời gian, công sức",
+    "kanji": "手間",
+    "reading": "てま"
+  },
+  {
+    "id": 742,
+    "nghia": "Lồi lõm",
+    "kanji_raw": "でこぼこ",
+    "variants": []
+  },
+  {
+    "id": 743,
+    "nghia": "Khuynh hướng",
+    "kanji": "傾向",
+    "reading": "けいこう"
+  },
+  {
+    "id": 744,
+    "nghia": "Phương châm, chính sách",
+    "kanji": "方針",
+    "reading": "ほうしん"
+  },
+  {
+    "id": 745,
+    "nghia": "Chế độ, hệ thống",
+    "kanji": "制度",
+    "reading": "せいど"
+  },
+  {
+    "id": 746,
+    "nghia": "Trạng thái, tình trạng, tình hình",
+    "kanji": "状況",
+    "reading": "じょうきょう"
+  },
+  {
+    "id": 747,
+    "nghia": "Hình thức, định dạng",
+    "kanji": "形式",
+    "reading": "けいしき"
+  },
+  {
+    "id": 748,
+    "nghia": "Đỉnh, điểm, đứng đầu, đứng top",
+    "kanji": "頂点",
+    "reading": "ちょうてん"
+  },
+  {
+    "id": 749,
+    "nghia": "Dự bị, dự trữ",
+    "kanji": "予備",
+    "reading": "よび"
+  },
+  {
+    "id": 750,
+    "nghia": "Vật tư",
+    "kanji": "物資",
+    "reading": "ぶっし"
+  },
+  {
+    "id": 751,
+    "nghia": "Công dụng, tiện ích, hữu dụng",
+    "kanji": "用途",
+    "reading": "ようと"
+  },
+  {
+    "id": 752,
+    "nghia": "Lĩnh vực",
+    "kanji": "分野",
+    "reading": "ぶんや"
+  },
+  {
+    "id": 753,
+    "nghia": "Nhu cầu",
+    "kanji": "需要",
+    "reading": "じゅよう"
+  },
+  {
+    "id": 754,
+    "nghia": "Xung quanh",
+    "kanji": "周辺",
+    "reading": "しゅうへん"
+  },
+  {
+    "id": 755,
+    "nghia": "Hiện trường, công trường",
+    "kanji": "現場",
+    "reading": "げんば"
+  },
+  {
+    "id": 756,
+    "nghia": "Tung tích, nơi ở",
+    "kanji": "行方",
+    "reading": "ゆくえ"
+  },
+  {
+    "id": 757,
+    "nghia": "Khuyết điểm, hỏng",
+    "kanji": "欠陥",
+    "reading": "けっかん"
+  },
+  {
+    "id": 758,
+    "nghia": "Tai nạn, thiên tai, khốn khổ",
+    "kanji": "災難",
+    "reading": "さいなん"
+  },
+  {
+    "id": 759,
+    "nghia": "- Địa điểm/ Bối cảnh - Trường hợp",
+    "kanji": "場",
+    "reading": "ば"
+  },
+  {
+    "id": 760,
+    "nghia": "Nguyên, ban đầu",
+    "kanji": "元",
+    "reading": "もと"
+  },
+  {
+    "id": 761,
+    "nghia": "Dấu vết",
+    "kanji": "跡",
+    "reading": "あと"
+  },
+  {
+    "id": 762,
+    "nghia": "Biên giới, ngăn cách",
+    "kanji": "境",
+    "reading": "さかい"
+  },
+  {
+    "id": 763,
+    "nghia": "- Cạnh bên - Điểm đầu, điểm cuối",
+    "kanji": "端",
+    "reading": "はし"
+  },
+  {
+    "id": 764,
+    "nghia": "Hông, nách",
+    "kanji": "脇",
+    "reading": "わき"
+  },
+  {
+    "id": 765,
+    "nghia": "Số, vận mệnh",
+    "kanji": "運",
+    "reading": "うん"
+  },
+  {
+    "id": 766,
+    "nghia": "Kẻ thù",
+    "kanji": "敵",
+    "reading": "てき"
+  },
+  {
+    "id": 767,
+    "nghia": "Người (khác), ngoài ra",
+    "kanji": "他",
+    "reading": "ほか"
+  },
+  {
+    "id": 768,
+    "nghia": "Người, kẻ",
+    "kanji": "者",
+    "reading": "もの"
+  },
+  {
+    "id": 769,
+    "nghia": "Trực giác, linh cảm",
+    "kanji": "勘",
+    "reading": "かん"
+  },
+  {
+    "id": 770,
+    "nghia": "Thuyết",
+    "kanji": "説",
+    "reading": "せつ"
+  },
+  {
+    "id": 771,
+    "nghia": "Sai khác, khác biệt, chênh lệch",
+    "kanji": "差",
+    "reading": "さ"
+  },
+  {
+    "id": 772,
+    "nghia": "Thời gian, thời điểm, phòng",
+    "kanji": "間",
+    "reading": "ま"
+  },
+  {
+    "id": 773,
+    "nghia": "Kim",
+    "kanji": "針",
+    "reading": "はり"
+  },
+  {
+    "id": 774,
+    "nghia": "Nút, nắp",
+    "kanji": "栓",
+    "reading": "せん"
+  },
+  {
+    "id": 775,
+    "nghia": "Trống rỗng",
+    "kanji": "空",
+    "reading": "から"
+  },
+  {
+    "id": 776,
+    "nghia": "Thư, xe thư Chuyến bay",
+    "kanji": "便",
+    "reading": "びん"
+  },
+  {
+    "id": 777,
+    "nghia": "Thuận tiện",
+    "kanji": "便",
+    "reading": "べん"
+  },
+  {
+    "id": 778,
+    "nghia": "Vé",
+    "kanji": "券",
+    "reading": "けん"
+  },
+  {
+    "id": 779,
+    "nghia": "Bảng biểu",
+    "kanji": "表",
+    "reading": "ひょう"
+  },
+  {
+    "id": 780,
+    "nghia": "Phần, lượng",
+    "kanji": "分",
+    "reading": "ぶん"
+  },
+  {
+    "id": 781,
+    "nghia": "- Cốt truyện, nguồn - Gân",
+    "kanji": "筋",
+    "reading": "すじ"
+  },
+  {
+    "id": 782,
+    "nghia": "Hạt, viên",
+    "kanji": "粒",
+    "reading": "つぶ"
+  },
+  {
+    "id": 783,
+    "nghia": "Lợi ích, lãi",
+    "kanji": "得",
+    "reading": "とく"
+  },
+  {
+    "id": 784,
+    "nghia": "Lỗ, tổn thất",
+    "kanji": "損",
+    "reading": "そん"
+  },
+  {
+    "id": 785,
+    "nghia": "Vòng tròn, vòng",
+    "kanji": "輪",
+    "reading": "わ"
+  },
+  {
+    "id": 786,
+    "nghia": "Thiệt hại, tổn hại",
+    "kanji": "害",
+    "reading": "がい"
+  },
+  {
+    "id": 787,
+    "nghia": "- Hàng hóa - Phẩm cách/ Phẩm giá",
+    "kanji": "品",
+    "reading": "ひん"
+  },
+  {
+    "id": 788,
+    "nghia": "々 Ồn ào, sôi nổi",
+    "kanji": "騒",
+    "reading": "そうぞうしい"
+  },
+  {
+    "id": 789,
+    "nghia": "Vội vã, cuống cuồng",
+    "kanji": "慌",
+    "reading": "あわただしい"
+  },
+  {
+    "id": 790,
+    "nghia": "Cẩu thả",
+    "kanji_raw": "そそっかしい",
+    "variants": []
+  },
+  {
+    "id": 791,
+    "nghia": "Tào lao, nhảm nhí, vớ vẩn",
+    "kanji_raw": "ばかばかしい",
+    "variants": []
+  },
+  {
+    "id": 792,
+    "nghia": "Mặt dày, vô liêm sỉ, không biết xấu hổ",
+    "kanji_raw": "ずうずうしい",
+    "variants": []
+  },
+  {
+    "id": 793,
+    "nghia": "Đáng ghét, ganh tị",
+    "kanji": "憎",
+    "reading": "にくらしい"
+  },
+  {
+    "id": 794,
+    "nghia": "Căm thù, ghét",
+    "kanji": "憎",
+    "reading": "にくい"
+  },
+  {
+    "id": 795,
+    "nghia": "- Không trung thực, xảo quyệt - Không công bằng",
+    "kanji_raw": "ずるい",
+    "variants": []
+  },
+  {
+    "id": 796,
+    "nghia": "- Nghiêm khắc, hung dữ - Hiểm trở",
+    "kanji": "険",
+    "reading": "けわしい"
+  },
+  {
+    "id": 797,
+    "nghia": "Phiền toái, rắc rối, khó chịu",
+    "kanji": "面倒",
+    "reading": "めんどうくさい"
+  },
+  {
+    "id": 798,
+    "nghia": "- Cố chấp, lằng nhằng - Đậm (vị, màu, mùi)",
+    "kanji_raw": "しつこい",
+    "variants": []
+  },
+  {
+    "id": 799,
+    "nghia": "- Dài dòng, lắm lời, lòe loẹt - Đậm (vị, màu, mùi)",
+    "kanji_raw": "くどい",
+    "variants": []
+  },
+  {
+    "id": 800,
+    "nghia": "Khói mù mịt",
+    "kanji": "煙",
+    "reading": "けむい"
+  },
+  {
+    "id": 801,
+    "nghia": "- Khó khăn, mệt, vất vả - Nghiêm khắc",
+    "kanji_raw": "きつい",
+    "variants": []
+  },
+  {
+    "id": 802,
+    "nghia": "- Lỏng, rộng - Thoai thoải (dốc)",
+    "kanji": "緩",
+    "reading": "ゆるい"
+  },
+  {
+    "id": 803,
+    "nghia": "Cùn, đần độn, kém",
+    "kanji": "鈍",
+    "reading": "にぶい"
+  },
+  {
+    "id": 804,
+    "nghia": "- Nhọn, sắc - Sắc sảo",
+    "kanji": "鋭",
+    "reading": "するどい"
+  },
+  {
+    "id": 805,
+    "nghia": "Đáng tiếc, yêu quý, quý trọng",
+    "kanji": "惜",
+    "reading": "おしい"
+  },
+  {
+    "id": 806,
+    "nghia": "Không ngờ đến",
+    "kanji": "思",
+    "reading": "おもいがけない"
+  },
+  {
+    "id": 807,
+    "nghia": "Ngẫu nhiên, tình cờ, không cố ý",
+    "kanji": "何気",
+    "reading": "なにげない"
+  },
+  {
+    "id": 808,
+    "nghia": "- Không gọn gàng, luộm thuộm - Vô kỉ luật",
+    "kanji_raw": "だらしない",
+    "variants": []
+  },
+  {
+    "id": 809,
+    "nghia": "- Ngoài sức tưởng tượng/ Lố bịch, vớ vẩn, nhảm nhí - Không có gì đâu",
+    "kanji_raw": "とんでもない",
+    "variants": []
+  },
+  {
+    "id": 810,
+    "nghia": "Vô giá trị, vô nghĩa",
+    "kanji_raw": "くだらない",
+    "variants": []
+  },
+  {
+    "id": 811,
+    "nghia": "（が） ない Vô phương, bó tay",
+    "kanji": "仕方",
+    "reading": "しかた"
+  },
+  {
+    "id": 812,
+    "nghia": "Không tránh khỏi, bất đắc dĩ",
+    "kanji": "得",
+    "reading": "えない"
+  },
+  {
+    "id": 813,
+    "nghia": "Xin lỗi",
+    "kanji": "申訳",
+    "reading": "もうしわけない"
+  },
+  {
+    "id": 814,
+    "nghia": "Nhớ",
+    "kanji": "恋",
+    "reading": "こいしい"
+  },
+  {
+    "id": 815,
+    "nghia": "Nhớ, hoài niệm Thân thuộc, thân quen",
+    "kanji": "懐",
+    "reading": "なつかしい"
+  },
+  {
+    "id": 816,
+    "nghia": "Cảm ơn",
+    "kanji": "有難",
+    "reading": "ありがたい"
+  },
+  {
+    "id": 817,
+    "nghia": "Đáng mừng, tốt lành",
+    "kanji_raw": "めでたい",
+    "variants": []
+  },
+  {
+    "id": 818,
+    "nghia": "Non nớt, bé, ngây thơ",
+    "kanji": "幼",
+    "reading": "おさない"
+  },
+  {
+    "id": 819,
+    "nghia": "Bất an",
+    "kanji": "心細",
+    "reading": "こころぼそい"
+  },
+  {
+    "id": 820,
+    "nghia": "- Bạo lực, khốc liệt, hung tợn - Thô, qua loa, sơ sài",
+    "kanji": "荒粗",
+    "reading": "あらいあらい"
+  },
+  {
+    "id": 821,
+    "nghia": "Đáng nghi, nghi ngờ, không chắc chắn",
+    "kanji": "怪",
+    "reading": "あやしい"
+  },
+  {
+    "id": 822,
+    "nghia": "Vĩ đại, chức cao",
+    "kanji": "偉",
+    "reading": "えらい"
+  },
+  {
+    "id": 823,
+    "nghia": "Sẵn lòng, vui vẻ",
+    "kanji": "快",
+    "reading": "こころよい"
+  },
+  {
+    "id": 824,
+    "nghia": "Bằng nhau, giống nhau",
+    "kanji": "等",
+    "reading": "ひとしい"
+  },
+  {
+    "id": 825,
+    "nghia": "Nghiêm trọng",
+    "kanji": "深刻",
+    "reading": "しんこくな"
+  },
+  {
+    "id": 826,
+    "nghia": "Thoải mái, nhàn hạ",
+    "kanji": "気楽",
+    "reading": "きらくな"
+  },
+  {
+    "id": 827,
+    "nghia": "Dễ dàng",
+    "kanji": "安易",
+    "reading": "あんいな"
+  },
+  {
+    "id": 828,
+    "nghia": "Tự tin, mạnh mẽ",
+    "kanji": "強気",
+    "reading": "つよきな"
+  },
+  {
+    "id": 829,
+    "nghia": "Bảo thủ, cứng đầu",
+    "kanji": "頑固",
+    "reading": "がんこな"
+  },
+  {
+    "id": 830,
+    "nghia": "Cưỡng bức, bắt buộc, bảo thủ",
+    "kanji": "強引",
+    "reading": "ごういんな"
+  },
+  {
+    "id": 831,
+    "nghia": "Độc đoán, ích kỷ",
+    "kanji": "勝手",
+    "reading": "かってな"
+  },
+  {
+    "id": 832,
+    "nghia": "Vượt quá, dư thừa",
+    "kanji": "過剰",
+    "reading": "かじょうな"
+  },
+  {
+    "id": 833,
+    "nghia": "Nghiêm trọng, quan trọng",
+    "kanji": "重大",
+    "reading": "じゅうたいな"
+  },
+  {
+    "id": 834,
+    "nghia": "Bừa bãi, vớ vẩn, nhảm nhí",
+    "kanji_raw": "でたらめな",
+    "variants": []
+  },
+  {
+    "id": 835,
+    "nghia": "Vướng víu, làm phiền",
+    "kanji": "邪魔",
+    "reading": "じゃまな"
+  },
+  {
+    "id": 836,
+    "nghia": "Tội nghiệp, đáng thương",
+    "kanji_raw": "かわいそうな",
+    "variants": []
+  },
+  {
+    "id": 837,
+    "nghia": "Đáng tiếc, đáng thương",
+    "kanji": "気毒",
+    "reading": "のどくな"
+  },
+  {
+    "id": 838,
+    "nghia": "May, hân hạnh",
+    "kanji": "幸",
+    "reading": "さいわいな"
+  },
+  {
+    "id": 839,
+    "nghia": "Xịn, thượng hạng",
+    "kanji": "上等",
+    "reading": "じょうとうな"
+  },
+  {
+    "id": 840,
+    "nghia": "Thanh lịch, quý phái",
+    "kanji": "上品",
+    "reading": "じょうひんな"
+  },
+  {
+    "id": 841,
+    "nghia": "- Xa hoa - Dùng nhiều",
+    "kanji_raw": "ぜいたくな",
+    "variants": []
+  },
+  {
+    "id": 842,
+    "nghia": "Xa xỉ, hoành tráng",
+    "kanji": "豪華",
+    "reading": "ごうかな"
+  },
+  {
+    "id": 843,
+    "nghia": "Cao cấp",
+    "kanji": "高級",
+    "reading": "こうきゅうな"
+  },
+  {
+    "id": 844,
+    "nghia": "Đắt",
+    "kanji": "高価",
+    "reading": "こうかな"
+  },
+  {
+    "id": 845,
+    "nghia": "Hợp lý, phù hợp",
+    "kanji": "手",
+    "reading": "てごろな"
+  },
+  {
+    "id": 846,
+    "nghia": "Hợp lý, logic",
+    "kanji_raw": "合ごう理り的てきな",
+    "variants": [
+      {
+        "kanji": "合ごう",
+        "reading": "ごう"
+      },
+      {
+        "kanji": "理り",
+        "reading": "り"
+      },
+      {
+        "kanji": "的てきな",
+        "reading": "てきな"
+      }
+    ]
+  },
+  {
+    "id": 847,
+    "nghia": "Thích hợp, vừa phải",
+    "kanji": "適度",
+    "reading": "てきどな"
+  },
+  {
+    "id": 848,
+    "nghia": "Cao độ, cấp cao",
+    "kanji": "高度",
+    "reading": "こうどな"
+  },
+  {
+    "id": 849,
+    "nghia": "Khéo léo, tinh xảo",
+    "kanji": "器用",
+    "reading": "きような"
+  },
+  {
+    "id": 850,
+    "nghia": "Nhẹ nhàng, đơn giản",
+    "kanji": "手軽",
+    "reading": "てがるな"
+  },
+  {
+    "id": 851,
+    "nghia": "Hoạt bát",
+    "kanji": "活発",
+    "reading": "かっぱつな"
+  },
+  {
+    "id": 852,
+    "nghia": "Kỳ lạ, kỳ dị",
+    "kanji": "奇妙",
+    "reading": "きみょうな"
+  },
+  {
+    "id": 853,
+    "nghia": "Lạ thường",
+    "kanji": "妙",
+    "reading": "みょうな"
+  },
+  {
+    "id": 854,
+    "nghia": "Bất thường, dị thường",
+    "kanji": "異常",
+    "reading": "いじょうな"
+  },
+  {
+    "id": 855,
+    "nghia": "Mới, được làm mới",
+    "kanji": "新",
+    "reading": "あらたな"
+  },
+  {
+    "id": 856,
+    "nghia": "Cẩn thận, cẩn trọng",
+    "kanji": "慎重",
+    "reading": "しんちょうな"
+  },
+  {
+    "id": 857,
+    "nghia": "Điềm tĩnh, yên lặng",
+    "kanji": "穏",
+    "reading": "おだやかな"
+  },
+  {
+    "id": 858,
+    "nghia": "Thật thà",
+    "kanji": "誠実",
+    "reading": "せいじつな"
+  },
+  {
+    "id": 859,
+    "nghia": "Khiêm tốn",
+    "kanji": "謙虚",
+    "reading": "けんきょな"
+  },
+  {
+    "id": 860,
+    "nghia": "Chân thành, ngoan",
+    "kanji": "素直",
+    "reading": "すなおな"
+  },
+  {
+    "id": 861,
+    "nghia": "Trực tính, thẳng thắn",
+    "kanji": "率直",
+    "reading": "そっちょくな"
+  },
+  {
+    "id": 862,
+    "nghia": "Nghiêm túc, nghiêm trang",
+    "kanji": "真剣",
+    "reading": "しんけんな"
+  },
+  {
+    "id": 863,
+    "nghia": "Chính thức/ Trang trọng",
+    "kanji": "正式",
+    "reading": "せいしきな"
+  },
+  {
+    "id": 864,
+    "nghia": "Trong suốt, trong trẻo",
+    "kanji": "透明",
+    "reading": "とうめいな"
+  },
+  {
+    "id": 865,
+    "nghia": "Sảng khoái",
+    "kanji_raw": "さわやかな",
+    "variants": []
+  },
+  {
+    "id": 866,
+    "nghia": "Đơn giản, đơn thuần",
+    "kanji": "単純",
+    "reading": "たんじゅん"
+  },
+  {
+    "id": 867,
+    "nghia": "- Tinh khiết - Trong sáng",
+    "kanji": "純粋",
+    "reading": "じゅんすいな"
+  },
+  {
+    "id": 868,
+    "nghia": "Quý giá",
+    "kanji": "貴重",
+    "reading": "きちょうな"
+  },
+  {
+    "id": 869,
+    "nghia": "Vĩ đại",
+    "kanji": "偉大",
+    "reading": "いだいな"
+  },
+  {
+    "id": 870,
+    "nghia": "Độc nhất, đặc biệt",
+    "kanji": "独特",
+    "reading": "どくとくな"
+  },
+  {
+    "id": 871,
+    "nghia": "Đặc trưng, riêng biệt",
+    "kanji": "特殊",
+    "reading": "とくしゅな"
+  },
+  {
+    "id": 872,
+    "nghia": "Dễ chịu, sảng khoái, thoải mái",
+    "kanji": "快適",
+    "reading": "かいてきな"
+  },
+  {
+    "id": 873,
+    "nghia": "Thuận lợi",
+    "kanji": "順調",
+    "reading": "じゅんちょな"
+  },
+  {
+    "id": 874,
+    "nghia": "Chính, chủ yếu",
+    "kanji": "主",
+    "reading": "おもな"
+  },
+  {
+    "id": 875,
+    "nghia": "Chủ chốt, quan trọng",
+    "kanji": "主要",
+    "reading": "しゅような"
+  },
+  {
+    "id": 876,
+    "nghia": "Rõ ràng, hiển nhiên",
+    "kanji": "明",
+    "reading": "あきらかな"
+  },
+  {
+    "id": 877,
+    "nghia": "Mơ hồ, không rõ ràng",
+    "kanji_raw": "あいまいな",
+    "variants": []
+  },
+  {
+    "id": 878,
+    "nghia": "Chính xác, xác đáng",
+    "kanji": "的確",
+    "reading": "てきかくな"
+  },
+  {
+    "id": 879,
+    "nghia": "Chắc chắn, đáng tin cậy",
+    "kanji": "確実",
+    "reading": "かくじつな"
+  },
+  {
+    "id": 880,
+    "nghia": "Trừu tượng",
+    "kanji_raw": "抽ちゅう象しょう的てきな",
+    "variants": [
+      {
+        "kanji": "抽ちゅう",
+        "reading": "ちゅう"
+      },
+      {
+        "kanji": "象しょう",
+        "reading": "しょう"
+      },
+      {
+        "kanji": "的てきな",
+        "reading": "てきな"
+      }
+    ]
+  },
+  {
+    "id": 881,
+    "nghia": "Công bằng",
+    "kanji": "公平",
+    "reading": "こうへいな"
+  },
+  {
+    "id": 882,
+    "nghia": "Dần dần, từng chút một",
+    "kanji": "次第",
+    "reading": "しだいに"
+  },
+  {
+    "id": 883,
+    "nghia": "々 Dần dần, từng chút",
+    "kanji": "徐",
+    "reading": "じょじょに"
+  },
+  {
+    "id": 884,
+    "nghia": "Gần như",
+    "kanji_raw": "ほぼ",
+    "variants": []
+  },
+  {
+    "id": 885,
+    "nghia": "Khá, tương đối",
+    "kanji": "相当",
+    "reading": "そうとう"
+  },
+  {
+    "id": 886,
+    "nghia": "Ngay lập tức, đột nhiên",
+    "kanji_raw": "たちまち",
+    "variants": []
+  },
+  {
+    "id": 887,
+    "nghia": "Hơn hẳn, thêm nữa",
+    "kanji": "一層",
+    "reading": "いっそう"
+  },
+  {
+    "id": 888,
+    "nghia": "Hơn hẳn",
+    "kanji": "一段",
+    "reading": "いちだんと"
+  },
+  {
+    "id": 889,
+    "nghia": "Hơn, thêm nữa",
+    "kanji_raw": "より",
+    "variants": []
+  },
+  {
+    "id": 890,
+    "nghia": "Sắp, chẳng bao lâu",
+    "kanji_raw": "まもなく",
+    "variants": []
+  },
+  {
+    "id": 891,
+    "nghia": "(に) Chẳng mấy chốc",
+    "kanji_raw": "そのうち",
+    "variants": []
+  },
+  {
+    "id": 892,
+    "nghia": "Chẳng mấy mà, hầu hết, cuối cùng",
+    "kanji_raw": "やがて",
+    "variants": []
+  },
+  {
+    "id": 893,
+    "nghia": "Lần tới, lần này",
+    "kanji": "今度",
+    "reading": "こんど"
+  },
+  {
+    "id": 894,
+    "nghia": "Từ nay về sau, trong tương lai",
+    "kanji": "今後",
+    "reading": "こんご"
+  },
+  {
+    "id": 895,
+    "nghia": "(に) Sau đó, kể từ đó",
+    "kanji": "後",
+    "reading": "のち"
+  },
+  {
+    "id": 896,
+    "nghia": "Cuối cùng",
+    "kanji_raw": "ようやく",
+    "variants": []
+  },
+  {
+    "id": 897,
+    "nghia": "Lại, lại một lần nữa",
+    "kanji": "再",
+    "reading": "ふたたび"
+  },
+  {
+    "id": 898,
+    "nghia": "Vừa mới đây, lúc nãy",
+    "kanji": "先",
+    "reading": "さきほど"
+  },
+  {
+    "id": 899,
+    "nghia": "Lâu rồi, một thời gian trước",
+    "kanji_raw": "とっくに",
+    "variants": []
+  },
+  {
+    "id": 900,
+    "nghia": "Lúc đó, khi ấy",
+    "kanji": "当時",
+    "reading": "とうじ"
+  },
+  {
+    "id": 901,
+    "nghia": "Giây lát, tạm thời",
+    "kanji": "一時",
+    "reading": "いちじ"
+  },
+  {
+    "id": 902,
+    "nghia": "Một lúc nào đó",
+    "kanji_raw": "いずれ",
+    "variants": []
+  },
+  {
+    "id": 903,
+    "nghia": "Luôn luôn, lúc nào cũng",
+    "kanji": "常",
+    "reading": "つねに"
+  },
+  {
+    "id": 904,
+    "nghia": "Liên tục, không ngừng",
+    "kanji": "絶",
+    "reading": "たえず"
+  },
+  {
+    "id": 905,
+    "nghia": "Hay, thường xuyên, luôn luôn",
+    "kanji_raw": "しばしば",
+    "variants": []
+  },
+  {
+    "id": 906,
+    "nghia": "Thường xuyên",
+    "kanji_raw": "たびたび",
+    "variants": []
+  },
+  {
+    "id": 907,
+    "nghia": "Thường xuyên (văn nói)",
+    "kanji_raw": "しょっちゅう",
+    "variants": []
+  },
+  {
+    "id": 908,
+    "nghia": "Khẩn cấp, ngay lập tức",
+    "kanji": "至急",
+    "reading": "しきゅう"
+  },
+  {
+    "id": 909,
+    "nghia": "Ngay lập tức (cách nói cứng)",
+    "kanji": "直",
+    "reading": "ただちに"
+  },
+  {
+    "id": 910,
+    "nghia": "Nhanh chóng, không chần chờ gì nữa",
+    "kanji": "早速",
+    "reading": "さっそく"
+  },
+  {
+    "id": 911,
+    "nghia": "Bất ngờ, đột nhiên",
+    "kanji_raw": "いきなり",
+    "variants": []
+  },
+  {
+    "id": 912,
+    "nghia": "Thi thoảng, đôi khi",
+    "kanji_raw": "たまに",
+    "variants": []
+  },
+  {
+    "id": 913,
+    "nghia": "Hiếm khi",
+    "kanji_raw": "めったに",
+    "variants": []
+  },
+  {
+    "id": 914,
+    "nghia": "Đã rồi, sẵn có",
+    "kanji_raw": "すでに",
+    "variants": []
+  },
+  {
+    "id": 915,
+    "nghia": "Trước, từ trước",
+    "kanji": "事前",
+    "reading": "じぜんに"
+  },
+  {
+    "id": 916,
+    "nghia": "Ngày đó, hôm đó",
+    "kanji": "当日",
+    "reading": "とうじつ"
+  },
+  {
+    "id": 917,
+    "nghia": "Tương đối",
+    "kanji_raw": "割わりと・割わり合あい",
+    "variants": [
+      {
+        "kanji": "割わりと",
+        "reading": "わりと"
+      },
+      {
+        "kanji": "割わり",
+        "reading": "わり"
+      },
+      {
+        "kanji": "合あい",
+        "reading": "あい"
+      }
+    ]
+  },
+  {
+    "id": 918,
+    "nghia": "Một chút, ít nhiều, phần nào",
+    "kanji": "多少",
+    "reading": "たしょう"
+  },
+  {
+    "id": 919,
+    "nghia": "Toàn bộ, mọi thứ",
+    "kanji": "何",
+    "reading": "なにもかも"
+  },
+  {
+    "id": 920,
+    "nghia": "Đủ, nhiều, dư giả",
+    "kanji_raw": "たっぷり",
+    "variants": []
+  },
+  {
+    "id": 921,
+    "nghia": "Và sau đây, thế thì, giờ thì (để chuyển chủ đề)",
+    "kanji_raw": "さて",
+    "variants": []
+  },
+  {
+    "id": 922,
+    "nghia": "Được, vậy thì",
+    "kanji_raw": "では",
+    "variants": []
+  },
+  {
+    "id": 923,
+    "nghia": "Nhưng, tuy nhiên",
+    "kanji_raw": "だが",
+    "variants": []
+  },
+  {
+    "id": 924,
+    "nghia": "Nhưng (diễn tả 1 việc diễn ra ngoài dự tính)",
+    "kanji_raw": "ところが",
+    "variants": []
+  },
+  {
+    "id": 925,
+    "nghia": "Nhân tiện",
+    "kanji_raw": "ところで",
+    "variants": []
+  },
+  {
+    "id": 926,
+    "nghia": "Vì thế, do đó",
+    "kanji": "従",
+    "reading": "したがって"
+  },
+  {
+    "id": 927,
+    "nghia": "Bên cạnh đó, hơn nữa",
+    "kanji_raw": "しかも",
+    "variants": []
+  },
+  {
+    "id": 928,
+    "nghia": "Ngay sau đó",
+    "kanji_raw": "すると",
+    "variants": []
+  },
+  {
+    "id": 929,
+    "nghia": "Bởi vì",
+    "kanji_raw": "だって",
+    "variants": []
+  },
+  {
+    "id": 930,
+    "nghia": "Vì, bởi vì",
+    "kanji_raw": "なぜなら",
+    "variants": []
+  },
+  {
+    "id": 931,
+    "nghia": "Nhắc mới nhớ",
+    "kanji": "言",
+    "reading": "いえば"
+  },
+  {
+    "id": 932,
+    "nghia": "Tóm lại là",
+    "kanji_raw": "ようするに",
+    "variants": []
+  },
+  {
+    "id": 933,
+    "nghia": "Có nghĩa là, chính là, nói cách khác",
+    "kanji_raw": "すなわち",
+    "variants": []
+  },
+  {
+    "id": 934,
+    "nghia": "Hoặc",
+    "kanji_raw": "あるいは",
+    "variants": []
+  },
+  {
+    "id": 935,
+    "nghia": "Lảng vảng, loanh qua loanh quanh",
+    "kanji_raw": "うろうろ",
+    "variants": []
+  },
+  {
+    "id": 936,
+    "nghia": "Chậm rãi, chậm như sên",
+    "kanji_raw": "のろのろ",
+    "variants": []
+  },
+  {
+    "id": 937,
+    "nghia": "- Choáng váng, lảo đảo - Không biết đường nào mà lần",
+    "kanji_raw": "ふらふら",
+    "variants": []
+  },
+  {
+    "id": 938,
+    "nghia": "Nóng ruột, lo lắng, lả tả (rơi)",
+    "kanji_raw": "はらはら",
+    "variants": []
+  },
+  {
+    "id": 939,
+    "nghia": "Nổi giận, nóng nảy",
+    "kanji_raw": "かんかん",
+    "variants": []
+  },
+  {
+    "id": 940,
+    "nghia": "Cười nhếch mép, cười đểu",
+    "kanji_raw": "にやにや・にやりと",
+    "variants": []
+  },
+  {
+    "id": 941,
+    "nghia": "Hồi hộp",
+    "kanji_raw": "どきどき・どきりと",
+    "variants": []
+  },
+  {
+    "id": 942,
+    "nghia": "Ướt sũng",
+    "kanji_raw": "びしょ・びっしょり",
+    "variants": []
+  },
+  {
+    "id": 943,
+    "nghia": "- Bằng cách nào đó - Cách này hay cách khác",
+    "kanji_raw": "どうにか",
+    "variants": []
+  },
+  {
+    "id": 944,
+    "nghia": "Chẳng thể làm gì",
+    "kanji_raw": "どうにも",
+    "variants": []
+  },
+  {
+    "id": 945,
+    "nghia": "Không có mục đích, không hiểu sao",
+    "kanji": "何",
+    "reading": "となく"
+  },
+  {
+    "id": 946,
+    "nghia": "Chả hiểu sao",
+    "kanji": "何",
+    "reading": "だか"
+  },
+  {
+    "id": 947,
+    "nghia": "Điều gì đó, bằng cách nào đó",
+    "kanji": "何",
+    "reading": "とか"
+  },
+  {
+    "id": 948,
+    "nghia": "Không… một chút nào",
+    "kanji": "何",
+    "reading": "とも"
+  },
+  {
+    "id": 949,
+    "nghia": "- Hoàn toàn (~ không) - Sảng khoái, thoải mái - Vị mát",
+    "kanji_raw": "さっぱり",
+    "variants": []
+  },
+  {
+    "id": 950,
+    "nghia": "- Sảng khoái, dễ chịu - Đơn giản, gọn gàng",
+    "kanji_raw": "すっきり",
+    "variants": []
+  },
+  {
+    "id": 951,
+    "nghia": "Lèn chặt, đầy chặt, kín lịch",
+    "kanji_raw": "ぎっしり",
+    "variants": []
+  },
+  {
+    "id": 952,
+    "nghia": "- Vị nhạt, thanh đạm - Dễ dàng, nhanh chóng",
+    "kanji_raw": "あっさり",
+    "variants": []
+  },
+  {
+    "id": 953,
+    "nghia": "Bí mật, lén lút",
+    "kanji_raw": "こっそり",
+    "variants": []
+  },
+  {
+    "id": 954,
+    "nghia": "- Lờ mờ, mờ ảo, không rõ - Không tập trung",
+    "kanji_raw": "ぼんやり",
+    "variants": []
+  },
+  {
+    "id": 955,
+    "nghia": "Siêng năng, cần cù",
+    "kanji_raw": "せっせと",
+    "variants": []
+  },
+  {
+    "id": 956,
+    "nghia": "Đột nhiên, đột ngột, tình cờ",
+    "kanji_raw": "ばったり",
+    "variants": []
+  },
+  {
+    "id": 957,
+    "nghia": "Nhanh chóng",
+    "kanji_raw": "さっさと",
+    "variants": []
+  },
+  {
+    "id": 958,
+    "nghia": "Nhanh, đột ngột",
+    "kanji_raw": "さっと",
+    "variants": []
+  },
+  {
+    "id": 959,
+    "nghia": "- (Đứng) thẳng dậy, phắt dậy - Khoan khoái, sảng khoái",
+    "kanji_raw": "すっと",
+    "variants": []
+  },
+  {
+    "id": 960,
+    "nghia": "- (Cười) phá lên - Cùng một lúc, bất chợt ùn tới",
+    "kanji_raw": "どっと",
+    "variants": []
+  },
+  {
+    "id": 961,
+    "nghia": "Khoảng/ Nháp/ Qua",
+    "kanji_raw": "ざっと",
+    "variants": []
+  },
+  {
+    "id": 962,
+    "nghia": "Đột nhiên, bất chợt",
+    "kanji_raw": "ふと",
+    "variants": []
+  },
+  {
+    "id": 963,
+    "nghia": "Cố ý, cố tình",
+    "kanji_raw": "わざと",
+    "variants": []
+  },
+  {
+    "id": 964,
+    "nghia": "Cất công",
+    "kanji_raw": "わざわざ",
+    "variants": []
+  },
+  {
+    "id": 965,
+    "nghia": "Đã mất công, chẳng mấy khi",
+    "kanji_raw": "せっかく",
+    "variants": []
+  },
+  {
+    "id": 966,
+    "nghia": "Dù sao, Dù thế nào",
+    "kanji_raw": "とにかく",
+    "variants": []
+  },
+  {
+    "id": 967,
+    "nghia": "Đáng tiếc; không may",
+    "kanji_raw": "あいにく",
+    "variants": []
+  },
+  {
+    "id": 968,
+    "nghia": "Thực sự là, vô cùng, quả thực...",
+    "kanji": "実",
+    "reading": "じつに"
+  },
+  {
+    "id": 969,
+    "nghia": "Hết sức, hết cỡ",
+    "kanji": "思切",
+    "reading": "おもいきり"
+  },
+  {
+    "id": 970,
+    "nghia": "Quả là, như dự đoán, thật đúng là",
+    "kanji_raw": "さすが",
+    "variants": []
+  },
+  {
+    "id": 971,
+    "nghia": "Đúng như dự đoán, quả nhiên",
+    "kanji": "案定",
+    "reading": "あんのじょう"
+  },
+  {
+    "id": 972,
+    "nghia": "Cuối cùng, đã đến lúc, càng ngày càng",
+    "kanji_raw": "いよいよ",
+    "variants": []
+  },
+  {
+    "id": 973,
+    "nghia": "Đầy dãy, hàng loạt, một loạt",
+    "kanji_raw": "ずらりと",
+    "variants": []
+  },
+  {
+    "id": 974,
+    "nghia": "Yên lặng, lặng lẽ, im phăng phắc",
+    "kanji_raw": "しんと・しいんと",
+    "variants": []
+  },
+  {
+    "id": 975,
+    "nghia": "Nghiêm túc, cẩn thận",
+    "kanji_raw": "ちゃんと",
+    "variants": []
+  },
+  {
+    "id": 976,
+    "nghia": "々 Hết cái này đến cái kia, người này đến người khác",
+    "kanji": "続",
+    "reading": "ぞくぞく"
+  },
+  {
+    "id": 977,
+    "nghia": "Trực tiếp",
+    "kanji_raw": "じかに",
+    "variants": []
+  },
+  {
+    "id": 978,
+    "nghia": "Một lần, cùng lúc",
+    "kanji": "一度",
+    "reading": "いちどに"
+  },
+  {
+    "id": 979,
+    "nghia": "Cùng lúc, đồng loạt",
+    "kanji": "一斉",
+    "reading": "いっせいに"
+  },
+  {
+    "id": 980,
+    "nghia": "Cùng với",
+    "kanji": "共",
+    "reading": "ともに"
+  },
+  {
+    "id": 981,
+    "nghia": "Lẫn nhau, cùng nhau",
+    "kanji": "相互",
+    "reading": "そうごに"
+  },
+  {
+    "id": 982,
+    "nghia": "Ít nhất, tối thiểu là",
+    "kanji_raw": "せめて",
+    "variants": []
+  },
+  {
+    "id": 983,
+    "nghia": "Tối đa, nhiều nhất có thể",
+    "kanji_raw": "せいぜい",
+    "variants": []
+  },
+  {
+    "id": 984,
+    "nghia": "Dù cho, đằng nào thì",
+    "kanji_raw": "どうせ",
+    "variants": []
+  },
+  {
+    "id": 985,
+    "nghia": "Vẫn chưa",
+    "kanji_raw": "いまだに",
+    "variants": []
+  },
+  {
+    "id": 986,
+    "nghia": "Nhân tiện",
+    "kanji_raw": "ついでに",
+    "variants": []
+  },
+  {
+    "id": 987,
+    "nghia": "Từng người một, lần lượt",
+    "kanji_raw": "一ひと人り一ひと人り",
+    "variants": [
+      {
+        "kanji": "一ひと",
+        "reading": "ひと"
+      },
+      {
+        "kanji": "人り",
+        "reading": "り"
+      },
+      {
+        "kanji": "一ひと",
+        "reading": "ひと"
+      },
+      {
+        "kanji": "人り",
+        "reading": "り"
+      }
+    ]
+  },
+  {
+    "id": 988,
+    "nghia": "Từng thứ một, chi tiết, mọi thứ",
+    "kanji_raw": "いちいち",
+    "variants": []
+  },
+  {
+    "id": 989,
+    "nghia": "Làm ơn",
+    "kanji_raw": "どうか",
+    "variants": []
+  },
+  {
+    "id": 990,
+    "nghia": "Nếu có thể",
+    "kanji_raw": "できれば・できたら",
+    "variants": []
+  },
+  {
+    "id": 991,
+    "nghia": "Đầu tiên, tạm thời",
+    "kanji_raw": "とりあえず",
+    "variants": []
+  },
+  {
+    "id": 992,
+    "nghia": "Nhỡ đâu, trường hợp xấu",
+    "kanji_raw": "万まん一いち・万がいち",
+    "variants": [
+      {
+        "kanji": "万まん",
+        "reading": "まん"
+      },
+      {
+        "kanji": "一いち",
+        "reading": "いち"
+      },
+      {
+        "kanji": "万がいち",
+        "reading": "がいち"
+      }
+    ]
+  },
+  {
+    "id": 993,
+    "nghia": "Ngược lại, ai ngờ, ai dè...",
+    "kanji_raw": "かえって",
+    "variants": []
+  },
+  {
+    "id": 994,
+    "nghia": "～ Không hẳn, không cần thiết",
+    "kanji": "必",
+    "reading": "ずしもない"
+  },
+  {
+    "id": 995,
+    "nghia": "Chỉ, đơn giản",
+    "kanji": "単",
+    "reading": "たんに"
+  },
+  {
+    "id": 996,
+    "nghia": "～ない Không ~ lắm",
+    "kanji_raw": "たいして",
+    "variants": []
+  },
+  {
+    "id": 997,
+    "nghia": "Có lẽ",
+    "kanji": "恐",
+    "reading": "おそらく"
+  },
+  {
+    "id": 998,
+    "nghia": "Thay vào đó, ngược lại, đúng ra thì...",
+    "kanji_raw": "むしろ",
+    "variants": []
+  },
+  {
+    "id": 999,
+    "nghia": "Quả nhiên, liệu rằng",
+    "kanji": "果",
+    "reading": "はたして"
+  },
+  {
+    "id": 1000,
+    "nghia": "々 Đây đó",
+    "kanji": "所",
+    "reading": "ところどころ"
+  },
+  {
+    "id": 1001,
+    "nghia": "Ngẫu nhiên, tình cờ",
+    "kanji": "偶然",
+    "reading": "ぐうぜん"
+  },
+  {
+    "id": 1002,
+    "nghia": "- Thỉnh thoảng - Ngẫu nhiên, ăn may",
+    "kanji_raw": "たまたま",
+    "variants": []
+  },
+  {
+    "id": 1003,
+    "nghia": "Sinh động, đầy sức sống, hăng hái",
+    "kanji": "生生",
+    "reading": "いきいき"
+  },
+  {
+    "id": 1004,
+    "nghia": "- Có - Một số",
+    "kanji_raw": "ある",
+    "variants": []
+  },
+  {
+    "id": 1005,
+    "nghia": "Tất cả",
+    "kanji_raw": "あらゆる",
+    "variants": []
+  },
+  {
+    "id": 1006,
+    "nghia": "々 Ban đầu, vốn dĩ",
+    "kanji": "元",
+    "reading": "もともと"
+  },
+  {
+    "id": 1007,
+    "nghia": "Từ đầu, nguyên bản, vốn dĩ",
+    "kanji": "本来",
+    "reading": "ほんらい"
+  },
+  {
+    "id": 1008,
+    "nghia": "Quan trọng, to lớn",
+    "kanji_raw": "たいした",
+    "variants": []
+  },
+  {
+    "id": 1009,
+    "nghia": "Cái được gọi là, nói nôm na là",
+    "kanji_raw": "いわゆる",
+    "variants": []
+  },
+  {
+    "id": 1010,
+    "nghia": "Thực tế, thực sự",
+    "kanji": "実際",
+    "reading": "じっさい"
+  },
+  {
+    "id": 1011,
+    "nghia": "Giống như",
+    "kanji": "同様",
+    "reading": "どうよう"
+  },
+  {
+    "id": 1012,
+    "nghia": "Chất vấn, hỏi ra",
+    "kanji": "聞出",
+    "reading": "ききだす"
+  },
+  {
+    "id": 1013,
+    "nghia": "Dẫn ra ngoài",
+    "kanji": "連出",
+    "reading": "つれだす"
+  },
+  {
+    "id": 1014,
+    "nghia": "Ném đi, từ bỏ, ngồi gác chéo chân",
+    "kanji": "投出",
+    "reading": "なげだす"
+  },
+  {
+    "id": 1015,
+    "nghia": "Buông bỏ, quẳng ra",
+    "kanji": "放出",
+    "reading": "ほうりだす"
+  },
+  {
+    "id": 1016,
+    "nghia": "- Mang ra ngoài - Mang một vấn đề, chủ đề ra nói",
+    "kanji": "持出",
+    "reading": "もちだす"
+  },
+  {
+    "id": 1017,
+    "nghia": "Đuổi cổ, đuổi đi",
+    "kanji": "追出",
+    "reading": "おいだす"
+  },
+  {
+    "id": 1018,
+    "nghia": "Lôi ra, bới móc ra",
+    "kanji_raw": "引ひっ張ぱり出だす",
+    "variants": [
+      {
+        "kanji": "引ひっ",
+        "reading": "ひっ"
+      },
+      {
+        "kanji": "張ぱり",
+        "reading": "ぱり"
+      },
+      {
+        "kanji": "出だす",
+        "reading": "だす"
+      }
+    ]
+  },
+  {
+    "id": 1019,
+    "nghia": "Tìm ra, tìm thấy",
+    "kanji": "見出",
+    "reading": "みつけだす"
+  },
+  {
+    "id": 1020,
+    "nghia": "Tìm thấy được",
+    "kanji": "探出",
+    "reading": "さがしだす"
+  },
+  {
+    "id": 1021,
+    "nghia": "Viết ra",
+    "kanji": "書出",
+    "reading": "かきだす"
+  },
+  {
+    "id": 1022,
+    "nghia": "Cho mượn",
+    "kanji": "貸出",
+    "reading": "かしだす"
+  },
+  {
+    "id": 1023,
+    "nghia": "Bỏ trốn, chạy trốn",
+    "kanji": "逃出",
+    "reading": "にげだす"
+  },
+  {
+    "id": 1024,
+    "nghia": "Nhảy vào, lao vào",
+    "kanji": "飛込",
+    "reading": "とびこむ"
+  },
+  {
+    "id": 1025,
+    "nghia": "Chạy lao vào",
+    "kanji": "駆込",
+    "reading": "かけこむ"
+  },
+  {
+    "id": 1026,
+    "nghia": "Nhét vào, nhồi nhét",
+    "kanji": "詰込",
+    "reading": "つめこむ"
+  },
+  {
+    "id": 1027,
+    "nghia": "- Hiểu/ Thành thục - Nuốt vào",
+    "kanji": "飲込",
+    "reading": "のみこむ"
+  },
+  {
+    "id": 1028,
+    "nghia": "Viết vào, nhập vào",
+    "kanji": "書込",
+    "reading": "かきこむ"
+  },
+  {
+    "id": 1029,
+    "nghia": "- Cuộn vào - Dính líu",
+    "kanji": "巻込",
+    "reading": "まきこむ"
+  },
+  {
+    "id": 1030,
+    "nghia": "Mời gọi, lôi kéo, thu hút",
+    "kanji": "呼込",
+    "reading": "よびこむ"
+  },
+  {
+    "id": 1031,
+    "nghia": "Ngồi bệt xuống",
+    "kanji": "座込",
+    "reading": "すわりこむ"
+  },
+  {
+    "id": 1032,
+    "nghia": "Ngủ say, ngủ li bì, nằm liệt giường",
+    "kanji": "寝込",
+    "reading": "ねこむ"
+  },
+  {
+    "id": 1033,
+    "nghia": "Trọ lại, ở lại",
+    "kanji": "泊込",
+    "reading": "とまりこむ"
+  },
+  {
+    "id": 1034,
+    "nghia": "Chuyển vào sống",
+    "kanji": "住込",
+    "reading": "すみこむ"
+  },
+  {
+    "id": 1035,
+    "nghia": "Chen vào; xen ngang",
+    "kanji": "割込",
+    "reading": "わりこむ"
+  },
+  {
+    "id": 1036,
+    "nghia": "- (ánh sáng) Chiếu vào - Cắm vào",
+    "kanji": "差込",
+    "reading": "さしこむ"
+  },
+  {
+    "id": 1037,
+    "nghia": "Thấm, ngấm",
+    "kanji": "染込",
+    "reading": "しみこむ"
+  },
+  {
+    "id": 1038,
+    "nghia": "Co lại, lui về",
+    "kanji": "引込",
+    "reading": "ひっこむ"
+  },
+  {
+    "id": 1039,
+    "nghia": "Lôi kéo, dẫn vào",
+    "kanji": "引込",
+    "reading": "ひきこむ"
+  },
+  {
+    "id": 1040,
+    "nghia": "Mang vào, đem vào",
+    "kanji": "運込",
+    "reading": "はこびこむ"
+  },
+  {
+    "id": 1041,
+    "nghia": "Đổ vào trong",
+    "kanji": "注込",
+    "reading": "そそぎこむ"
+  },
+  {
+    "id": 1042,
+    "nghia": "Lùa vào, dồn vào",
+    "kanji": "追込",
+    "reading": "おいこむ"
+  },
+  {
+    "id": 1043,
+    "nghia": "Say sưa nói chuyện",
+    "kanji": "話込",
+    "reading": "はなしこむ"
+  },
+  {
+    "id": 1044,
+    "nghia": "Giữ im lặng",
+    "kanji": "黙込",
+    "reading": "だまりこむ"
+  },
+  {
+    "id": 1045,
+    "nghia": "- Nhập vào, gõ - Cống hiến hết mình ~ - Tập trung, đắm chìm",
+    "kanji": "打込",
+    "reading": "うちこむ"
+  },
+  {
+    "id": 1046,
+    "nghia": "Nấu; ninh",
+    "kanji": "煮込",
+    "reading": "にこむ"
+  },
+  {
+    "id": 1047,
+    "nghia": "Tiếp thị, mời gọi",
+    "kanji": "売込",
+    "reading": "うりこむ"
+  },
+  {
+    "id": 1048,
+    "nghia": "Nhờ vả; khẩn khoản xin",
+    "kanji": "頼込",
+    "reading": "たのみこむ"
+  },
+  {
+    "id": 1049,
+    "nghia": "Dạy, huấn luyện",
+    "kanji": "教込",
+    "reading": "おしえこむ"
+  },
+  {
+    "id": 1050,
+    "nghia": "- Nhảy lên - Vượt cấp",
+    "kanji": "飛上",
+    "reading": "とびあがる"
+  },
+  {
+    "id": 1051,
+    "nghia": "Nổi bật lên",
+    "kanji": "浮上",
+    "reading": "うかびがる"
+  },
+  {
+    "id": 1052,
+    "nghia": "Cuộn lên, bay lên, phấn khích",
+    "kanji": "舞上",
+    "reading": "まいあがる"
+  },
+  {
+    "id": 1053,
+    "nghia": "Được hoàn thành; làm xong",
+    "kanji_raw": "出で来き上あがる",
+    "variants": [
+      {
+        "kanji": "出で",
+        "reading": "で"
+      },
+      {
+        "kanji": "来き",
+        "reading": "き"
+      },
+      {
+        "kanji": "上あがる",
+        "reading": "あがる"
+      }
+    ]
+  },
+  {
+    "id": 1054,
+    "nghia": "Viết xong, hoàn thành",
+    "kanji": "書上",
+    "reading": "かきあげる"
+  },
+  {
+    "id": 1055,
+    "nghia": "Co rúm lại",
+    "kanji": "縮上",
+    "reading": "ちぢみあがる"
+  },
+  {
+    "id": 1056,
+    "nghia": "Khô, cạn",
+    "kanji": "干上",
+    "reading": "ひあがる"
+  },
+  {
+    "id": 1057,
+    "nghia": "Đứng dậy; đứng lên",
+    "kanji": "立上",
+    "reading": "たちあがる"
+  },
+  {
+    "id": 1058,
+    "nghia": "Hào hứng, sôi nổi",
+    "kanji": "盛上",
+    "reading": "もりあがる"
+  },
+  {
+    "id": 1059,
+    "nghia": "- Sôi lên - Dâng trào",
+    "kanji": "沸上",
+    "reading": "わきあがる"
+  },
+  {
+    "id": 1060,
+    "nghia": "Nắng lên, sáng sủa ~",
+    "kanji": "晴上",
+    "reading": "はれがる"
+  },
+  {
+    "id": 1061,
+    "nghia": "Run lên cầm cập; run bắn lên",
+    "kanji": "震上",
+    "reading": "ふるえがる"
+  },
+  {
+    "id": 1062,
+    "nghia": "Bốc cháy",
+    "kanji": "燃上",
+    "reading": "もえがる"
+  },
+  {
+    "id": 1063,
+    "nghia": "Chất đống, chồng lên",
+    "kanji": "積上",
+    "reading": "つみげる"
+  },
+  {
+    "id": 1064,
+    "nghia": "Phóng lên, bắn, báo cáo",
+    "kanji": "打上",
+    "reading": "うちあげる"
+  },
+  {
+    "id": 1065,
+    "nghia": "Đọc lên",
+    "kanji": "読上",
+    "reading": "よみあげる"
+  },
+  {
+    "id": 1066,
+    "nghia": "Liệt kê",
+    "kanji": "数上",
+    "reading": "かぞえげる"
+  },
+  {
+    "id": 1067,
+    "nghia": "Nhấc lên, nâng lên",
+    "kanji": "持上",
+    "reading": "もちあげる"
+  },
+  {
+    "id": 1068,
+    "nghia": "- Ngưỡng mộ - Nhìn lên",
+    "kanji": "見上",
+    "reading": "みあげる"
+  },
+  {
+    "id": 1069,
+    "nghia": "Khởi động (máy tính), bắt đầu",
+    "kanji": "立上",
+    "reading": "たちあげる"
+  },
+  {
+    "id": 1070,
+    "nghia": "- Kết thúc - Làm tròn",
+    "kanji": "切上",
+    "reading": "きりあげる"
+  },
+  {
+    "id": 1071,
+    "nghia": "Đánh bóng, mài giũa",
+    "kanji": "磨上",
+    "reading": "みがきあげる"
+  },
+  {
+    "id": 1072,
+    "nghia": "Rèn luyện, rèn giũa",
+    "kanji": "鍛上",
+    "reading": "きたえげる"
+  },
+  {
+    "id": 1073,
+    "nghia": "Nuôi lớn, nuôi dưỡng",
+    "kanji": "育上",
+    "reading": "そだてげる"
+  },
+  {
+    "id": 1074,
+    "nghia": "Sớm hơn lịch trình",
+    "kanji": "繰上",
+    "reading": "くりげる"
+  },
+  {
+    "id": 1075,
+    "nghia": "Xem lại, suy nghĩ lại",
+    "kanji": "考直",
+    "reading": "かんがえなおす"
+  },
+  {
+    "id": 1076,
+    "nghia": "Đổi ý",
+    "kanji": "思直",
+    "reading": "おもいなおす"
+  },
+  {
+    "id": 1077,
+    "nghia": "Nghe lại, hỏi lại",
+    "kanji": "聞直",
+    "reading": "ききなおす"
+  },
+  {
+    "id": 1078,
+    "nghia": "Làm lại",
+    "kanji": "直",
+    "reading": "なおす"
+  },
+  {
+    "id": 1079,
+    "nghia": "Gọi lại",
+    "kanji": "直",
+    "reading": "す"
+  },
+  {
+    "id": 1080,
+    "nghia": "Ra ngoài lần nữa/ Làm lại từ đầu",
+    "kanji": "出直",
+    "reading": "でなおす"
+  },
+  {
+    "id": 1081,
+    "nghia": "- Đổi tay xách - Chuyển biến tốt",
+    "kanji": "持直",
+    "reading": "もちなおす"
+  },
+  {
+    "id": 1082,
+    "nghia": "Bàn bạc, thảo luận",
+    "kanji": "話合",
+    "reading": "はなしあう"
+  },
+  {
+    "id": 1083,
+    "nghia": "Tranh luận, cãi cọ",
+    "kanji": "言合",
+    "reading": "いいあう"
+  },
+  {
+    "id": 1084,
+    "nghia": "Tâm sự, hàn huyên",
+    "kanji": "語合",
+    "reading": "かたりう"
+  },
+  {
+    "id": 1085,
+    "nghia": "Chia sẻ",
+    "kanji": "分合",
+    "reading": "わけう"
+  },
+  {
+    "id": 1086,
+    "nghia": "Cùng đóng góp; chia sẻ chung",
+    "kanji": "出合",
+    "reading": "だしあう"
+  },
+  {
+    "id": 1087,
+    "nghia": "Nhìn chằm chằm nhau",
+    "kanji": "見合",
+    "reading": "みつめう"
+  },
+  {
+    "id": 1088,
+    "nghia": "Đối diện với nhau",
+    "kanji": "向合",
+    "reading": "むかいう"
+  },
+  {
+    "id": 1089,
+    "nghia": "Giúp dỡ lẫn nhau",
+    "kanji": "助合",
+    "reading": "たすけう"
+  },
+  {
+    "id": 1090,
+    "nghia": "Đóng gói, đóng hộp",
+    "kanji": "詰合",
+    "reading": "つめめあわせる"
+  },
+  {
+    "id": 1091,
+    "nghia": "Chồng lên",
+    "kanji": "重合",
+    "reading": "かさねあわせる"
+  },
+  {
+    "id": 1092,
+    "nghia": "Hỏi đáp, tư vấn (không trực tiếp)",
+    "kanji": "問合",
+    "reading": "といあわせる"
+  },
+  {
+    "id": 1093,
+    "nghia": "So sánh, đối chiếu",
+    "kanji": "照合",
+    "reading": "てらしあわせる"
+  },
+  {
+    "id": 1094,
+    "nghia": "- Sắp đặt - Thống nhất",
+    "kanji": "申合",
+    "reading": "もうしあわせる"
+  },
+  {
+    "id": 1095,
+    "nghia": "Rủ nhau",
+    "kanji": "誘合",
+    "reading": "さそいあわせる"
+  },
+  {
+    "id": 1096,
+    "nghia": "Ở bên cạnh",
+    "kanji": "隣合",
+    "reading": "となりあわせる"
+  },
+  {
+    "id": 1097,
+    "nghia": "- Kết hợp; - Liên kết lại, - Lắp ghép",
+    "kanji": "組合",
+    "reading": "くみわせる"
+  },
+  {
+    "id": 1098,
+    "nghia": "Tình cờ gặp",
+    "kanji": "居合",
+    "reading": "いあわせる"
+  },
+  {
+    "id": 1099,
+    "nghia": "Đi cùng chuyến",
+    "kanji": "乗合",
+    "reading": "のりあわせる"
+  },
+  {
+    "id": 1100,
+    "nghia": "Có mang sẵn trong người",
+    "kanji": "持合",
+    "reading": "もちわせる"
+  },
+  {
+    "id": 1101,
+    "nghia": "- Trọng âm - Điểm nhấn",
+    "kanji": "アクセント",
+    "reading": "アクセント"
+  },
+  {
+    "id": 1102,
+    "nghia": "Địa chỉ",
+    "kanji": "アドレス",
+    "reading": "アドレス"
+  },
+  {
+    "id": 1103,
+    "nghia": "Biểu diễn lại, hát thêm",
+    "kanji": "アンコール",
+    "reading": "アンコール"
+  },
+  {
+    "id": 1104,
+    "nghia": "Ăng ten",
+    "kanji": "アンテナ",
+    "reading": "アンテナ"
+  },
+  {
+    "id": 1105,
+    "nghia": "Chứng cứ ngoại phạm",
+    "kanji": "アリバイ",
+    "reading": "アリバイ"
+  },
+  {
+    "id": 1106,
+    "nghia": "Cồn, đồ có cồn",
+    "kanji": "アルコール",
+    "reading": "アルコール"
+  },
+  {
+    "id": 1107,
+    "nghia": "Bảng chữ cái",
+    "kanji": "アルファベット",
+    "reading": "アルファベット"
+  },
+  {
+    "id": 1108,
+    "nghia": "Minh họa",
+    "kanji": "イラスト",
+    "reading": "イラスト"
+  },
+  {
+    "id": 1109,
+    "nghia": "- Nội thất - Trang trí",
+    "kanji": "インテリア",
+    "reading": "インテリア"
+  },
+  {
+    "id": 1110,
+    "nghia": "Thông tin",
+    "kanji": "インフォメーション",
+    "reading": "インフォメーション"
+  },
+  {
+    "id": 1111,
+    "nghia": "Lạm phát",
+    "kanji": "インフレ",
+    "reading": "インフレ"
+  },
+  {
+    "id": 1112,
+    "nghia": "Eo, vòng eo",
+    "kanji": "ウエスト",
+    "reading": "ウエスト"
+  },
+  {
+    "id": 1113,
+    "nghia": "Ngày trong tuần",
+    "kanji": "ウイークデー",
+    "reading": "ウイークデー"
+  },
+  {
+    "id": 1114,
+    "nghia": "- Nền kinh tế - Hạng thường, hạng phổ thông",
+    "kanji": "エコノミー",
+    "reading": "エコノミー"
+  },
+  {
+    "id": 1115,
+    "nghia": "Hệ sinh thái",
+    "kanji": "エコロジー",
+    "reading": "エコロジー"
+  },
+  {
+    "id": 1116,
+    "nghia": "Lỗi",
+    "kanji": "エラー",
+    "reading": "エラー"
+  },
+  {
+    "id": 1117,
+    "nghia": "Câu chuyện, tập, chương",
+    "kanji": "エピソード",
+    "reading": "エピソード"
+  },
+  {
+    "id": 1118,
+    "nghia": "Quá",
+    "kanji": "オーバー",
+    "reading": "オーバー"
+  },
+  {
+    "id": 1119,
+    "nghia": "Mở, mở cửa, khai trương",
+    "kanji": "オープン",
+    "reading": "オープン"
+  },
+  {
+    "id": 1120,
+    "nghia": "Buổi định hướng, giới thiệu",
+    "kanji": "オリエンテーション",
+    "reading": "オリエンテーション"
+  },
+  {
+    "id": 1121,
+    "nghia": "Quầy",
+    "kanji": "カウンター",
+    "reading": "カウンター"
+  },
+  {
+    "id": 1122,
+    "nghia": "Tư vấn, khuyến cáo",
+    "kanji": "カウンセリング",
+    "reading": "カウンセリング"
+  },
+  {
+    "id": 1123,
+    "nghia": "Cắt bớt, giảm bớt",
+    "kanji": "カット",
+    "reading": "カット"
+  },
+  {
+    "id": 1124,
+    "nghia": "Shock văn hóa",
+    "kanji": "カルチャーショック",
+    "reading": "カルチャーショック"
+  },
+  {
+    "id": 1125,
+    "nghia": "Calo",
+    "kanji": "カロリー",
+    "reading": "カロリー"
+  },
+  {
+    "id": 1126,
+    "nghia": "Khúc cua, cong",
+    "kanji": "カーブ",
+    "reading": "カーブ"
+  },
+  {
+    "id": 1127,
+    "nghia": "Giáo án",
+    "kanji": "カリキュラム",
+    "reading": "カリキュラム"
+  },
+  {
+    "id": 1128,
+    "nghia": "- Bao che/ Che phủ - Bù cho",
+    "kanji": "カバー",
+    "reading": "カバー"
+  },
+  {
+    "id": 1129,
+    "nghia": "Chìa khóa",
+    "kanji": "キー",
+    "reading": "キー"
+  },
+  {
+    "id": 1130,
+    "nghia": "Nhân vật, tính cách",
+    "kanji": "キャラクター",
+    "reading": "キャラクター"
+  },
+  {
+    "id": 1131,
+    "nghia": "Đội trưởng",
+    "kanji": "キャプテン",
+    "reading": "キャプテン"
+  },
+  {
+    "id": 1132,
+    "nghia": "- Khuôn viên - Phân hiệu",
+    "kanji": "キャンパス",
+    "reading": "キャンパス"
+  },
+  {
+    "id": 1133,
+    "nghia": "Bắt",
+    "kanji": "キャッチ",
+    "reading": "キャッチ"
+  },
+  {
+    "id": 1134,
+    "nghia": "Sự nghiệp; kinh nghiệm",
+    "kanji": "キャリア",
+    "reading": "キャリア"
+  },
+  {
+    "id": 1135,
+    "nghia": "Hủy bỏ",
+    "kanji": "キャンセル",
+    "reading": "キャンセル"
+  },
+  {
+    "id": 1136,
+    "nghia": "Tiền mặt",
+    "kanji": "キャッシュ",
+    "reading": "キャッシュ"
+  },
+  {
+    "id": 1137,
+    "nghia": "Phàn nàn, phản đối",
+    "kanji": "クレーム",
+    "reading": "クレーム"
+  },
+  {
+    "id": 1138,
+    "nghia": "- Trường hợp - Bao, hộp",
+    "kanji": "ケース",
+    "reading": "ケース"
+  },
+  {
+    "id": 1139,
+    "nghia": "Dây (điện)",
+    "kanji": "コード",
+    "reading": "コード"
+  },
+  {
+    "id": 1140,
+    "nghia": "Huấn luyện viên",
+    "kanji": "コーチ",
+    "reading": "コーチ"
+  },
+  {
+    "id": 1141,
+    "nghia": "Khóa học, quá trình, con đường",
+    "kanji": "コース",
+    "reading": "コース"
+  },
+  {
+    "id": 1142,
+    "nghia": "Góc, phần, mục",
+    "kanji": "コーナー",
+    "reading": "コーナー"
+  },
+  {
+    "id": 1143,
+    "nghia": "Chuyên mục",
+    "kanji": "コラム",
+    "reading": "コラム"
+  },
+  {
+    "id": 1144,
+    "nghia": "Bê tông",
+    "kanji": "コンクリート",
+    "reading": "コンクリート"
+  },
+  {
+    "id": 1145,
+    "nghia": "Kiểm soát, điều khiển",
+    "kanji": "コントロール",
+    "reading": "コントロール"
+  },
+  {
+    "id": 1146,
+    "nghia": "Còi",
+    "kanji": "サイレン",
+    "reading": "サイレン"
+  },
+  {
+    "id": 1147,
+    "nghia": "Chữ kí, dấu hiệu",
+    "kanji": "サイン",
+    "reading": "サイン"
+  },
+  {
+    "id": 1148,
+    "nghia": "Nhóm, câu lạc bộ",
+    "kanji": "サークル",
+    "reading": "サークル"
+  },
+  {
+    "id": 1149,
+    "nghia": "Dịch vụ, hỗ trợ, tặng kèm",
+    "kanji": "サービス",
+    "reading": "サービス"
+  },
+  {
+    "id": 1150,
+    "nghia": "Hàng mẫu, vật mẫu",
+    "kanji": "サンプル",
+    "reading": "サンプル"
+  },
+  {
+    "id": 1151,
+    "nghia": "Hệ thống",
+    "kanji": "システム",
+    "reading": "システム"
+  },
+  {
+    "id": 1152,
+    "nghia": "Mùa; kỳ",
+    "kanji": "シーズン",
+    "reading": "シーズン"
+  },
+  {
+    "id": 1153,
+    "nghia": "Loạt, chuỗi, series",
+    "kanji": "シリーズ",
+    "reading": "シリーズ"
+  },
+  {
+    "id": 1154,
+    "nghia": "Ngôi sao nổi tiếng",
+    "kanji": "スター",
+    "reading": "スター"
+  },
+  {
+    "id": 1155,
+    "nghia": "Kiểu cách, phong cách",
+    "kanji": "スタイル",
+    "reading": "スタイル"
+  },
+  {
+    "id": 1156,
+    "nghia": "Khoảng trống, chỗ",
+    "kanji": "スペース",
+    "reading": "スペース"
+  },
+  {
+    "id": 1157,
+    "nghia": "Dừng lại",
+    "kanji": "ストップ",
+    "reading": "ストップ"
+  },
+  {
+    "id": 1158,
+    "nghia": "Trung tâm",
+    "kanji": "センター",
+    "reading": "センター"
+  },
+  {
+    "id": 1159,
+    "nghia": "Giác quan, cảm nhận",
+    "kanji": "センス",
+    "reading": "センス"
+  },
+  {
+    "id": 1160,
+    "nghia": "Đầu bảng",
+    "kanji": "トップ",
+    "reading": "トップ"
+  },
+  {
+    "id": 1161,
+    "nghia": "Rắc rối",
+    "kanji": "トラブル",
+    "reading": "トラブル"
+  },
+  {
+    "id": 1162,
+    "nghia": "Tự do; miễn phí",
+    "kanji": "フリー",
+    "reading": "フリー"
+  },
+  {
+    "id": 1163,
+    "nghia": "Đánh dấu",
+    "kanji": "マーク",
+    "reading": "マーク"
+  },
+  {
+    "id": 1164,
+    "nghia": "Bậc thầy, giỏi, thành thạo",
+    "kanji": "マスター",
+    "reading": "マスター"
+  },
+  {
+    "id": 1165,
+    "nghia": "Đồng hồ đo",
+    "kanji": "メーター",
+    "reading": "メーター"
+  },
+  {
+    "id": 1166,
+    "nghia": "Công ty chế tạo, nhà sản xuất, nhà máy",
+    "kanji": "メーカー",
+    "reading": "メーカー"
+  },
+  {
+    "id": 1167,
+    "nghia": "Truyền thông",
+    "kanji": "メディア",
+    "reading": "メディア"
+  },
+  {
+    "id": 1168,
+    "nghia": "- Màn hình - Theo dõi, giám sát",
+    "kanji": "モニター",
+    "reading": "モニター"
+  },
+  {
+    "id": 1169,
+    "nghia": "Mẫu, đồ mẫu, người mẫu",
+    "kanji": "モデル",
+    "reading": "モデル"
+  },
+  {
+    "id": 1170,
+    "nghia": "Độc nhất, đặc biệt",
+    "kanji_raw": "ユニークな",
+    "variants": []
+  },
+  {
+    "id": 1171,
+    "nghia": "Phục hồi chức năng",
+    "kanji": "リハビリ",
+    "reading": "リハビリ"
+  },
+  {
+    "id": 1172,
+    "nghia": "Dẫn đầu, dẫn trước",
+    "kanji": "リード",
+    "reading": "リード"
+  },
+  {
+    "id": 1173,
+    "nghia": "Nhịp điệu, âm tiết",
+    "kanji": "リズム",
+    "reading": "リズム"
+  },
+  {
+    "id": 1174,
+    "nghia": "- Luộm thuộm - Không đúng giờ - Lỏng lẻo",
+    "kanji_raw": "ルーズな",
+    "variants": []
+  },
+  {
+    "id": 1175,
+    "nghia": "Hoạt động giải trí",
+    "kanji": "レクリエーション",
+    "reading": "レクリエーション"
+  },
+  {
+    "id": 1176,
+    "nghia": "Bài học",
+    "kanji": "レッスン",
+    "reading": "レッスン"
+  },
+  {
+    "id": 1177,
+    "nghia": "Cuộc đua",
+    "kanji": "レース",
+    "reading": "レース"
+  },
+  {
+    "id": 1178,
+    "nghia": "Nghỉ ngơi, giải trí",
+    "kanji": "レジャー",
+    "reading": "レジャー"
+  },
+  {
+    "id": 1179,
+    "nghia": "- Phổ thông - Chính thức - Đều đặn",
+    "kanji": "レギュラー",
+    "reading": "レギュラー"
+  },
+  {
+    "id": 1180,
+    "nghia": "Lãng mạn",
+    "kanji_raw": "ロマンチックな",
+    "variants": []
+  },
+  {
+    "id": 1181,
+    "nghia": "Hướng dẫn viên",
+    "kanji": "ガイド",
+    "reading": "ガイド"
+  },
+  {
+    "id": 1182,
+    "nghia": "Đạt thành tích, ghi bàn",
+    "kanji": "ゴール",
+    "reading": "ゴール"
+  },
+  {
+    "id": 1183,
+    "nghia": "- Lịch trình - Kim cương",
+    "kanji": "ダイヤ",
+    "reading": "ダイヤ"
+  },
+  {
+    "id": 1184,
+    "nghia": "Đập",
+    "kanji": "ダム",
+    "reading": "ダム"
+  },
+  {
+    "id": 1185,
+    "nghia": "Trang trí",
+    "kanji": "デコレーション",
+    "reading": "デコレーション"
+  },
+  {
+    "id": 1186,
+    "nghia": "Biểu tình, phản đối",
+    "kanji": "デモ",
+    "reading": "デモ"
+  },
+  {
+    "id": 1187,
+    "nghia": "Kinh doanh",
+    "kanji": "ビジネス",
+    "reading": "ビジネス"
+  },
+  {
+    "id": 1188,
+    "nghia": "Bùng nổ, thịnh hành",
+    "kanji": "ブーム",
+    "reading": "ブーム"
+  },
+  {
+    "id": 1189,
+    "nghia": "Chuyên gia, có kinh nghiệm",
+    "kanji": "ベテラン",
+    "reading": "ベテラン"
+  },
+  {
+    "id": 1190,
+    "nghia": "Tốt nhất",
+    "kanji": "ベスト",
+    "reading": "ベスト"
+  },
+  {
+    "id": 1191,
+    "nghia": "Kiểu, mẫu, họa tiết",
+    "kanji": "パターン",
+    "reading": "パターン"
+  },
+  {
+    "id": 1192,
+    "nghia": "Qua, đỗ, bỏ qua",
+    "kanji": "パス",
+    "reading": "パス"
+  },
+  {
+    "id": 1193,
+    "nghia": "Kế hoạch",
+    "kanji": "プラン",
+    "reading": "プラン"
+  },
+  {
+    "id": 1194,
+    "nghia": "Áp lực",
+    "kanji": "プレシャー",
+    "reading": "プレシャー"
+  },
+  {
+    "id": 1195,
+    "nghia": "Chương trình",
+    "kanji": "プログラム",
+    "reading": "プログラム"
+  },
+  {
+    "id": 1196,
+    "nghia": "Cặp",
+    "kanji": "ペア",
+    "reading": "ペア"
+  },
+  {
+    "id": 1197,
+    "nghia": "Điểm, mấu chốt",
+    "kanji": "ポイント",
+    "reading": "ポイント"
+  },
+  {
+    "id": 1198,
+    "nghia": "Sự thay đổi; Sự chỉnh sửa",
+    "kanji": "改正",
+    "reading": "かいせい"
+  },
+  {
+    "id": 1199,
+    "nghia": "Sửa đổi",
+    "kanji": "改定",
+    "reading": "かいてい"
+  },
+  {
+    "id": 1200,
+    "nghia": "Cải tiến; nâng cấp; sự cải tạo",
+    "kanji": "改修",
+    "reading": "かいしゅう"
+  },
+  {
+    "id": 1201,
+    "nghia": "Cải cách",
+    "kanji": "改革",
+    "reading": "かいかく"
+  },
+  {
+    "id": 1202,
+    "nghia": "Sự cải thiện",
+    "kanji": "改善",
+    "reading": "かいぜん"
+  },
+  {
+    "id": 1203,
+    "nghia": "Sự cải thiện, Cải tiến",
+    "kanji": "改良",
+    "reading": "かいりょう"
+  },
+  {
+    "id": 1204,
+    "nghia": "Bắt đầu kinh doanh, khai trương",
+    "kanji": "開業",
+    "reading": "かいぎょう"
+  },
+  {
+    "id": 1205,
+    "nghia": "Sự phát triển",
+    "kanji": "開発",
+    "reading": "かいはつ"
+  },
+  {
+    "id": 1206,
+    "nghia": "Sự mở cửa hàng",
+    "kanji": "開店",
+    "reading": "かいてん"
+  },
+  {
+    "id": 1207,
+    "nghia": "Sự tổ chức; tổ chức",
+    "kanji": "開催",
+    "reading": "かいさい"
+  },
+  {
+    "id": 1208,
+    "nghia": "Sự mở cửa; sự tự do hoá",
+    "kanji": "開放",
+    "reading": "かいほう"
+  },
+  {
+    "id": 1209,
+    "nghia": "Sự phong bế; Sự phong tỏa",
+    "kanji": "閉鎖",
+    "reading": "へいさ"
+  },
+  {
+    "id": 1210,
+    "nghia": "Kín mít/ Niêm phong",
+    "kanji": "密閉",
+    "reading": "みっぺい"
+  },
+  {
+    "id": 1211,
+    "nghia": "Sự tăng thuế",
+    "kanji": "増税",
+    "reading": "ぞうぜい"
+  },
+  {
+    "id": 1212,
+    "nghia": "Sự mở rộng; Sự tăng thêm",
+    "kanji": "増大",
+    "reading": "ぞうだい"
+  },
+  {
+    "id": 1213,
+    "nghia": "Tăng số lượng người",
+    "kanji": "増員",
+    "reading": "ぞういん"
+  },
+  {
+    "id": 1214,
+    "nghia": "Sự tăng về lượng",
+    "kanji": "増量",
+    "reading": "ぞうりょう"
+  },
+  {
+    "id": 1215,
+    "nghia": "Giảm cân; giảm trọng lượng, hao hụt",
+    "kanji": "減量",
+    "reading": "げんりょう"
+  },
+  {
+    "id": 1216,
+    "nghia": "Giảm điểm số",
+    "kanji": "減点",
+    "reading": "げんてん"
+  },
+  {
+    "id": 1217,
+    "nghia": "Sự giảm sút, sự suy yếu",
+    "kanji": "減退",
+    "reading": "げんたい"
+  },
+  {
+    "id": 1218,
+    "nghia": "Hạng nhất; hàng đầu; cao cấp",
+    "kanji": "一流",
+    "reading": "いちりゅう"
+  },
+  {
+    "id": 1219,
+    "nghia": "Cố định; nhất định",
+    "kanji": "一定",
+    "reading": "いってい"
+  },
+  {
+    "id": 1220,
+    "nghia": "Sự nhất trí; sự giống nhau; sự thống nhất",
+    "kanji": "一致",
+    "reading": "いっち"
+  },
+  {
+    "id": 1221,
+    "nghia": "Một mặt, mặt khác",
+    "kanji": "一方",
+    "reading": "いっぽう"
+  },
+  {
+    "id": 1222,
+    "nghia": "Người trưởng thành, khẩu phần một người",
+    "kanji_raw": "一いち人にん前まえ",
+    "variants": [
+      {
+        "kanji": "一いち",
+        "reading": "いち"
+      },
+      {
+        "kanji": "人にん",
+        "reading": "にん"
+      },
+      {
+        "kanji": "前まえ",
+        "reading": "まえ"
+      }
+    ]
+  },
+  {
+    "id": 1223,
+    "nghia": "trả lời cho có lệ",
+    "kanji": "相槌を打つ",
+    "reading": "あいづちをうつ"
+  },
+  {
+    "id": 1224,
+    "nghia": "mệt rã rời",
+    "kanji": "顎を出す",
+    "reading": "あごをだす"
+  },
+  {
+    "id": 1225,
+    "nghia": "cái giếng",
+    "kanji": "井戸",
+    "reading": "いど"
+  }
+]
