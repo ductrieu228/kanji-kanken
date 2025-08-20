@@ -1,0 +1,63 @@
+[
+  { "id": 1, "nghia": "vĩ tuyến", "kanji": "緯線", "reading": "いせん" },
+  { "id": 2, "nghia": "vĩ độ", "kanji": "緯度", "reading": "いど" },
+  { "id": 3, "nghia": "kinh độ và vĩ độ; ngữ cảnh: chi tiết", "kanji": "経緯", "reading": "けいい" },
+  { "id": 4, "nghia": "vĩ độ nam", "kanji": "南緯", "reading": "なんい" },
+  { "id": 5, "nghia": "vĩ độ bắc", "kanji": "北緯", "reading": "ほくい" },
+
+  { "id": 6, "nghia": "1 vạn yên", "kanji": "壱万円", "reading": "いちまんえん" },
+
+  { "id": 7, "nghia": "bản in khoai", "kanji": "芋版", "reading": "いもばん" },
+  { "id": 8, "nghia": "đào khoai", "kanji": "芋掘り", "reading": "いもほり" },
+  { "id": 9, "nghia": "khoai mẹ", "kanji": "親芋", "reading": "おやいも" },
+  { "id": 10, "nghia": "khoai địa phương", "kanji": "里芋", "reading": "さといも" },
+  { "id": 11, "nghia": "khoai nướng", "kanji": "焼き芋", "reading": "やきいも" },
+
+  { "id": 12, "nghia": "bóng tối và ánh sáng", "kanji": "陰影", "reading": "いんえい" },
+  { "id": 13, "nghia": "âm khí, u ám", "kanji": "陰気", "reading": "いんき" },
+  { "id": 14, "nghia": "tính âm", "kanji": "陰性", "reading": "いんせい" },
+  { "id": 15, "nghia": "thời gian trôi qua", "kanji": "光陰", "reading": "こういん" },
+  { "id": 16, "nghia": "nói xấu sau lưng", "kanji": "陰口", "reading": "かげぐち" },
+  { "id": 17, "nghia": "bóng râm của cây", "kanji": "木陰", "reading": "こかげ" },
+  { "id": 18, "nghia": "bóng râm dưới ánh nắng", "kanji": "日陰", "reading": "ひかげ" },
+
+  { "id": 19, "nghia": "ẩn cư", "kanji": "隠居", "reading": "いんきょ" },
+  { "id": 20, "nghia": "thầm lặng, kín đáo", "kanji": "隠然", "reading": "いんぜん" },
+  { "id": 21, "nghia": "ẩn nấp, giấu giếm", "kanji": "隠匿", "reading": "いんとく" },
+  { "id": 22, "nghia": "nhẫn nhịn, tự trọng", "kanji": "隠忍自重", "reading": "いんにんじちょう" },
+  { "id": 23, "nghia": "gia vị bí mật", "kanji": "隠し味", "reading": "かくしあじ" },
+  { "id": 24, "nghia": "ẩn núp trong mây", "kanji": "雲隠れ", "reading": "くもがくれ" },
+
+  { "id": 25, "nghia": "ảnh hưởng", "kanji": "影響", "reading": "えいきょう" },
+  { "id": 26, "nghia": "hình ảnh", "kanji": "影像", "reading": "えいぞう" },
+  { "id": 27, "nghia": "bóng tối và ánh sáng", "kanji": "陰影", "reading": "いんえい" },
+  { "id": 28, "nghia": "chụp ảnh", "kanji": "撮影", "reading": "さつえい" },
+  { "id": 29, "nghia": "chiếu (project)", "kanji": "投影", "reading": "とうえい" },
+  { "id": 30, "nghia": "bóng hình minh họa", "kanji": "影絵", "reading": "かげえ" },
+  { "id": 31, "nghia": "bóng người", "kanji": "影法師", "reading": "かげぼうし" },
+  { "id": 32, "nghia": "bóng người", "kanji": "人影", "reading": "ひとかげ" },
+
+  { "id": 33, "nghia": "chăm chỉ, tận tâm", "kanji": "鋭意", "reading": "えいい" },
+  { "id": 34, "nghia": "góc nhọn", "kanji": "鋭角", "reading": "えいかく" },
+  { "id": 35, "nghia": "nhạy bén", "kanji": "鋭敏", "reading": "えいびん" },
+  { "id": 36, "nghia": "sắc bén", "kanji": "鋭利", "reading": "えいり" },
+  { "id": 37, "nghia": "tân binh xuất sắc", "kanji": "新鋭", "reading": "しんえい" },
+  { "id": 38, "nghia": "thành phần tài năng mới nổi", "kanji": "新進気鋭", "reading": "しんしんきえい" },
+  { "id": 39, "nghia": "tinh nhuệ", "kanji": "精鋭", "reading": "せいえい" },
+
+  { "id": 40, "nghia": "vượt biên giới", "kanji": "越境", "reading": "えっきょう" },
+  { "id": 41, "nghia": "vượt quyền hạn", "kanji": "越権", "reading": "えっけん" },
+  { "id": 42, "nghia": "trải qua mùa đông", "kanji": "越冬", "reading": "えっとう" },
+  { "id": 43, "nghia": "hòa hợp kẻ thù", "kanji": "呉越同舟", "reading": "ごえつどうしゅう" },
+  { "id": 44, "nghia": "ưu việt, vượt trội", "kanji": "優越", "reading": "ゆうえつ" },
+  { "id": 45, "nghia": "vượt đèo", "kanji": "峠を越す", "reading": "とうげをこす" },
+
+  { "id": 46, "nghia": "quân viện trợ", "kanji": "援軍", "reading": "えんぐん" },
+  { "id": 47, "nghia": "hỗ trợ bảo vệ", "kanji": "援護", "reading": "えんご" },
+  { "id": 48, "nghia": "hỗ trợ giúp đỡ", "kanji": "援助", "reading": "えんじょ" },
+  { "id": 49, "nghia": "cổ vũ", "kanji": "応援", "reading": "おうえん" },
+  { "id": 50, "nghia": "cứu viện", "kanji": "救援", "reading": "きゅうえん" },
+  { "id": 51, "nghia": "hậu thuẫn", "kanji": "後援", "reading": "こうえん" },
+  { "id": 52, "nghia": "hỗ trợ", "kanji": "支援", "reading": "しえん" },
+  { "id": 53, "nghia": "cổ vũ tinh thần", "kanji": "声援", "reading": "せいえん" }
+]

@@ -208,7 +208,8 @@ class KanjiGameGUI:
 
 if __name__ == "__main__":
     # filename = "./clear_data.json"
-    filename = "./output.json"
+    # filename = "./output.json"
+    filename = "./4-1.json"
     data = load_data(filename)
 
     root = tk.Tk()
